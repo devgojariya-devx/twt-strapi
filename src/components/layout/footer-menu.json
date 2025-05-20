@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_layout_footer_menus",
+  "info": {
+    "displayName": "Footer Menu",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "menu_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.link-text"
+    }
+  }
+}

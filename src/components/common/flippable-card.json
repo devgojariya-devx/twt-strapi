@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_common_flippable_cards",
+  "info": {
+    "displayName": "Flippable Card",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "card_item_front": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.image",
+      "required": true
+    },
+    "card_item_back": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.image",
+      "required": true
+    }
+  }
+}

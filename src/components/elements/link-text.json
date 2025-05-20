@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_elements_link_texts",
+  "info": {
+    "displayName": "Link Text"
+  },
+  "options": {},
+  "attributes": {
+    "link": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    }
+  }
+}

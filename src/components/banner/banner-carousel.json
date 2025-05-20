@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_banner_banner_carousels",
+  "info": {
+    "displayName": "Banner Carousel",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.image",
+      "required": true
+    }
+  }
+}

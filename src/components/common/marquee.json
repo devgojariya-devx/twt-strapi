@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_common_marquees",
+  "info": {
+    "displayName": "Marquee"
+  },
+  "options": {},
+  "attributes": {
+    "titles": {
+      "displayName": "titles",
+      "type": "component",
+      "repeatable": true,
+      "component": "common.titles"
+    }
+  }
+}

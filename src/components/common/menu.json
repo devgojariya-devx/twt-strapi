@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_common_menus",
+  "info": {
+    "displayName": "Menu",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "layout.footer-menu"
+    }
+  }
+}

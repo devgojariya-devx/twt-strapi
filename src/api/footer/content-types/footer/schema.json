@@ -1,0 +1,51 @@
+{
+  "kind": "singleType",
+  "collectionName": "footers",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "Footer",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "newsletter_title": {
+      "type": "string"
+    },
+    "newsletter_description": {
+      "type": "text"
+    },
+    "social_media": {
+      "displayName": "social_media",
+      "type": "component",
+      "repeatable": true,
+      "component": "common.social-media"
+    },
+    "newsletter_icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "footer_links": {
+      "type": "component",
+      "repeatable": true,
+      "component": "layout.footer-menu"
+    }
+  }
+}

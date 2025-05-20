@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "Pages",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "handle": {
+      "type": "string",
+      "unique": true,
+      "required": true
+    },
+    "page_type": {
+      "type": "enumeration",
+      "enum": [
+        "PAGE",
+        "INDEX",
+        "COLLECTION",
+        "PRODUCT"
+      ],
+      "required": true
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "common.flippable-card-carousel",
+        "banner.single-banner",
+        "banner.banner-carousel",
+        "common.marquee"
+      ]
+    }
+  }
+}
