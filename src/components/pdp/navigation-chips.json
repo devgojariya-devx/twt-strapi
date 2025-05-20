@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_pdp_navigation_chips",
+  "info": {
+    "displayName": "Navigation Chips"
+  },
+  "options": {},
+  "attributes": {
+    "show_component": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

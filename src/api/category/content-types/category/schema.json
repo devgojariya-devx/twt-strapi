@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "categories",
+  "info": {
+    "singularName": "category",
+    "pluralName": "categories",
+    "displayName": "category",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "systemId": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "handle": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    }
+  }
+}
