@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_pdp_ingredient_details",
+  "info": {
+    "displayName": "Ingredient Details",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    },
+    "description": {
+      "type": "string"
+    }
+  }
+}

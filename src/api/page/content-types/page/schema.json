@@ -18,12 +18,7 @@
     },
     "page_type": {
       "type": "enumeration",
-      "enum": [
-        "PAGE",
-        "INDEX",
-        "COLLECTION",
-        "PRODUCT"
-      ],
+      "enum": ["PAGE", "INDEX", "COLLECTION", "PRODUCT"],
       "required": true
     },
     "blocks": {

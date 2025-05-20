@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_pdp_basic_informations",
+  "info": {
+    "displayName": "Basic Information"
+  },
+  "options": {},
+  "attributes": {
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

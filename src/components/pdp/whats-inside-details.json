@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_pdp_whats_inside_details",
+  "info": {
+    "displayName": "Whats Inside Details",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "details": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.key-value"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_pdp_review_navigations",
+  "info": {
+    "displayName": "Review Navigation"
+  },
+  "options": {},
+  "attributes": {
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}
