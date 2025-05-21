@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "templates",
+  "info": {
+    "singularName": "template",
+    "pluralName": "templates",
+    "displayName": "Template",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "page_type": {
+      "type": "enumeration",
+      "enum": [
+        "PRODUCT",
+        "CATEGORY"
+      ],
+      "required": true
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "pdp-templates.basic-information-template",
+        "pdp-templates.ingredient-details-template",
+        "pdp-templates.review-navigation-template",
+        "pdp-templates.whats-inside-template",
+        "media.image",
+        "pdp-templates.review-template",
+        "pdp-templates.product-details-extra-template",
+        "pdp-templates.product-additional-description-template",
+        "pdp-templates.nutritional-facts-template",
+        "pdp-templates.got-a-question-template"
+      ]
+    },
+    "products": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product",
+      "mappedBy": "template"
+    }
+  }
+}

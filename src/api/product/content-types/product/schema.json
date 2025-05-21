@@ -72,6 +72,12 @@
       "type": "component",
       "repeatable": false,
       "component": "pdp.nutritional-facts"
+    },
+    "template": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::template.template",
+      "inversedBy": "products"
     }
   }
 }

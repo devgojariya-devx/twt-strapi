@@ -212,16 +212,93 @@ export interface MediaImage extends Struct.ComponentSchema {
   };
 }
 
-export interface PdpBasicInformation extends Struct.ComponentSchema {
-  collectionName: 'components_pdp_basic_informations';
+export interface PdpTemplatesBasicInformationTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_basic_information_templates';
   info: {
-    displayName: 'Basic Information';
+    description: '';
+    displayName: 'Basic Information Template';
   };
-  attributes: {
-    show_component: Schema.Attribute.Boolean &
-      Schema.Attribute.Required &
-      Schema.Attribute.DefaultTo<true>;
+  attributes: {};
+}
+
+export interface PdpTemplatesGotAQuestionTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_got_a_question_templates';
+  info: {
+    description: '';
+    displayName: 'Got A Question Template';
   };
+  attributes: {};
+}
+
+export interface PdpTemplatesIngredientDetailsTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_ingredient_details_templates';
+  info: {
+    description: '';
+    displayName: 'Ingredient Details Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesNutritionalFactsTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_nutritional_facts_templates';
+  info: {
+    description: '';
+    displayName: 'Nutritional Facts Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesProductAdditionalDescriptionTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_product_additional_description_templates';
+  info: {
+    description: '';
+    displayName: 'Product Additional Description Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesProductDetailsExtraTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_product_details_extra_templates';
+  info: {
+    description: '';
+    displayName: 'Product Details Extra Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesReviewNavigationTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_review_navigation_templates';
+  info: {
+    description: '';
+    displayName: 'Review Navigation Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesReviewTemplate extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_review_templates';
+  info: {
+    description: '';
+    displayName: 'Review Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesWhatsInsideTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_whats_inside_templates';
+  info: {
+    description: '';
+    displayName: 'Whats Inside Template';
+  };
+  attributes: {};
 }
 
 export interface PdpDeliveryOptions extends Struct.ComponentSchema {
@@ -392,7 +469,15 @@ declare module '@strapi/strapi' {
       'header.menu-items': HeaderMenuItems;
       'layout.footer-menu': LayoutFooterMenu;
       'media.image': MediaImage;
-      'pdp.basic-information': PdpBasicInformation;
+      'pdp-templates.basic-information-template': PdpTemplatesBasicInformationTemplate;
+      'pdp-templates.got-a-question-template': PdpTemplatesGotAQuestionTemplate;
+      'pdp-templates.ingredient-details-template': PdpTemplatesIngredientDetailsTemplate;
+      'pdp-templates.nutritional-facts-template': PdpTemplatesNutritionalFactsTemplate;
+      'pdp-templates.product-additional-description-template': PdpTemplatesProductAdditionalDescriptionTemplate;
+      'pdp-templates.product-details-extra-template': PdpTemplatesProductDetailsExtraTemplate;
+      'pdp-templates.review-navigation-template': PdpTemplatesReviewNavigationTemplate;
+      'pdp-templates.review-template': PdpTemplatesReviewTemplate;
+      'pdp-templates.whats-inside-template': PdpTemplatesWhatsInsideTemplate;
       'pdp.delivery-options': PdpDeliveryOptions;
       'pdp.ingredient-details': PdpIngredientDetails;
       'pdp.navigation-chips': PdpNavigationChips;

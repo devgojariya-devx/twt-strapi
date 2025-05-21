@@ -4,10 +4,12 @@ import { ProductVariant } from '../../../product-variant/content-types/product-v
 import { NavigationChips } from '../../../../components/pdp/interfaces/NavigationChips';
 import { WhatsInside } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts } from '../../../../components/pdp/interfaces/NutritionalFacts';
+import { Template } from '../../../template/content-types/template/template';
 import { ProductVariant_Plain } from '../../../product-variant/content-types/product-variant/product-variant';
 import { NavigationChips_Plain } from '../../../../components/pdp/interfaces/NavigationChips';
 import { WhatsInside_Plain } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_Plain } from '../../../../components/pdp/interfaces/NutritionalFacts';
+import { Template_Plain } from '../../../template/content-types/template/template';
 import { NavigationChips_NoRelations } from '../../../../components/pdp/interfaces/NavigationChips';
 import { WhatsInside_NoRelations } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_NoRelations } from '../../../../components/pdp/interfaces/NutritionalFacts';
@@ -26,6 +28,7 @@ export interface Product {
   bg_color: any;
   whats_inside?: WhatsInside;
   nutritional_facts?: NutritionalFacts;
+  template?: { data: Template };
   locale: string;
   localizations?: { data: Product[] };
 }
@@ -42,6 +45,7 @@ export interface Product_Plain {
   bg_color: any;
   whats_inside?: WhatsInside_Plain;
   nutritional_facts?: NutritionalFacts_Plain;
+  template?: Template_Plain;
   locale: string;
   localizations?: Product_Plain[];
 }
@@ -59,6 +63,7 @@ export interface Product_NoRelations {
   bg_color: any;
   whats_inside?: WhatsInside_NoRelations;
   nutritional_facts?: NutritionalFacts_NoRelations;
+  template?: number;
   locale: string;
   localizations?: Product[];
 }
@@ -76,6 +81,7 @@ export interface Product_AdminPanelLifeCycle {
   bg_color: any;
   whats_inside?: WhatsInside_Plain;
   nutritional_facts?: NutritionalFacts_Plain;
+  template?: AdminPanelRelationPropertyModification<Template_Plain>;
   locale: string;
   localizations?: Product[];
 }
