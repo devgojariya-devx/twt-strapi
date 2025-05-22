@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_certificates_certificate_managers",
+  "info": {
+    "displayName": "Certificate Manager",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "bg_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    },
+    "certificate_items": {
+      "displayName": "Certificate Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "certificates.certificate-items"
+    },
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

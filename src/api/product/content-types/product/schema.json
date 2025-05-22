@@ -46,11 +46,6 @@
       "target": "api::product-variant.product-variant",
       "mappedBy": "product"
     },
-    "navigation_visibility": {
-      "type": "component",
-      "repeatable": false,
-      "component": "pdp.navigation-chips"
-    },
     "primary_color": {
       "type": "customField",
       "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
@@ -78,6 +73,62 @@
       "relation": "manyToOne",
       "target": "api::template.template",
       "inversedBy": "products"
+    },
+    "show_certificates": {
+      "type": "boolean",
+      "default": false,
+      "required": false
+    },
+    "show_real_people_reviews": {
+      "type": "boolean",
+      "default": false
+    },
+    "banner_images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "media.image"
+    },
+    "why_section": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pdp.why-section"
+    },
+    "faqs": {
+      "type": "component",
+      "repeatable": false,
+      "component": "faqs.faqs"
+    },
+    "quickly_added_category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::category.category"
+    },
+    "show_navigation_chips": {
+      "type": "boolean",
+      "default": false
+    },
+    "key_features": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pdp.key-features"
+    },
+    "show_review_navigation": {
+      "type": "boolean",
+      "default": true,
+      "required": false
+    },
+    "short_description": {
+      "type": "text"
+    },
+    "product_detail_extra": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pdp.product-details-extra"
+    },
+    "additional_description": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pdp.product-additional-description"
     }
   }
 }

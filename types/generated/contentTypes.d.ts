@@ -373,7 +373,7 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
   collectionName: 'categories';
   info: {
     description: '';
-    displayName: 'category';
+    displayName: 'Category';
     pluralName: 'categories';
     singularName: 'category';
   };
@@ -471,6 +471,42 @@ export interface ApiFooterFooter extends Struct.SingleTypeSchema {
   };
 }
 
+export interface ApiGlobalSettingGlobalSetting extends Struct.SingleTypeSchema {
+  collectionName: 'global_settings';
+  info: {
+    description: '';
+    displayName: 'Global Settings';
+    pluralName: 'global-settings';
+    singularName: 'global-setting';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    certificates: Schema.Attribute.Component<
+      'certificates.certificate-manager',
+      false
+    >;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::global-setting.global-setting'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    real_people_reviews: Schema.Attribute.Component<
+      'reviews.real-people-reviews',
+      false
+    >;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiHeaderHeader extends Struct.SingleTypeSchema {
   collectionName: 'headers';
   info: {
@@ -516,12 +552,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
   };
   attributes: {
     blocks: Schema.Attribute.DynamicZone<
-      [
-        'common.flippable-card-carousel',
-        'banner.single-banner',
-        'banner.banner-carousel',
-        'common.marquee',
-      ]
+      ['banner.single-banner', 'banner.banner-carousel', 'common.marquee']
     >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -595,21 +626,24 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     };
   };
   attributes: {
+    additional_description: Schema.Attribute.Component<
+      'pdp.product-additional-description',
+      false
+    >;
+    banner_images: Schema.Attribute.Component<'media.image', true>;
     bg_color: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    faqs: Schema.Attribute.Component<'faqs.faqs', false>;
     handle: Schema.Attribute.String;
+    key_features: Schema.Attribute.Component<'pdp.key-features', false>;
     locale: Schema.Attribute.String;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
       'api::product.product'
-    >;
-    navigation_visibility: Schema.Attribute.Component<
-      'pdp.navigation-chips',
-      false
     >;
     nutritional_facts: Schema.Attribute.Component<
       'pdp.nutritional-facts',
@@ -618,8 +652,25 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     primary_color: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    product_detail_extra: Schema.Attribute.Component<
+      'pdp.product-details-extra',
+      false
+    >;
     productType: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
+    quickly_added_category: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::category.category'
+    >;
+    short_description: Schema.Attribute.Text;
+    show_certificates: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<false>;
+    show_navigation_chips: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<false>;
+    show_real_people_reviews: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<false>;
+    show_review_navigation: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<true>;
     systemId: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.Unique &
@@ -643,6 +694,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'api::product-variant.product-variant'
     >;
     whats_inside: Schema.Attribute.Component<'pdp.whats-inside', false>;
+    why_section: Schema.Attribute.Component<'pdp.why-section', false>;
   };
 }
 
@@ -662,14 +714,20 @@ export interface ApiTemplateTemplate extends Struct.CollectionTypeSchema {
       [
         'pdp-templates.basic-information-template',
         'pdp-templates.ingredient-details-template',
-        'pdp-templates.review-navigation-template',
         'pdp-templates.whats-inside-template',
-        'media.image',
         'pdp-templates.review-template',
         'pdp-templates.product-details-extra-template',
         'pdp-templates.product-additional-description-template',
         'pdp-templates.nutritional-facts-template',
         'pdp-templates.got-a-question-template',
+        'media-templates.image-template',
+        'pdp-templates.certificate-banner-template',
+        'review-templates.real-people-reviews-template',
+        'pdp-templates.why-section-template',
+        'pdp-templates.quickly-added-template',
+        'review-templates.verified-reviews-template',
+        'pdp-templates.key-features-template',
+        'faqs.faq-template',
       ]
     >;
     createdAt: Schema.Attribute.DateTime;
@@ -1204,6 +1262,7 @@ declare module '@strapi/strapi' {
       'api::category.category': ApiCategoryCategory;
       'api::collection.collection': ApiCollectionCollection;
       'api::footer.footer': ApiFooterFooter;
+      'api::global-setting.global-setting': ApiGlobalSettingGlobalSetting;
       'api::header.header': ApiHeaderHeader;
       'api::page.page': ApiPagePage;
       'api::product-variant.product-variant': ApiProductVariantProductVariant;

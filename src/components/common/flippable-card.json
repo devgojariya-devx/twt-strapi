@@ -5,18 +5,5 @@
     "description": ""
   },
   "options": {},
-  "attributes": {
-    "card_item_front": {
-      "type": "component",
-      "repeatable": false,
-      "component": "elements.image",
-      "required": true
-    },
-    "card_item_back": {
-      "type": "component",
-      "repeatable": false,
-      "component": "elements.image",
-      "required": true
-    }
-  }
+  "attributes": {}
 }

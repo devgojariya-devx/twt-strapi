@@ -7,19 +7,51 @@ export interface BannerBannerCarousel extends Struct.ComponentSchema {
     displayName: 'Banner Carousel';
   };
   attributes: {
-    images: Schema.Attribute.Component<'elements.image', true> &
-      Schema.Attribute.Required;
+    images: Schema.Attribute.Component<'media.image', true>;
   };
 }
 
 export interface BannerSingleBanner extends Struct.ComponentSchema {
   collectionName: 'components_banner_single_banners';
   info: {
+    description: '';
     displayName: 'Single Banner';
   };
   attributes: {
-    image: Schema.Attribute.Component<'elements.image', false> &
-      Schema.Attribute.Required;
+    image: Schema.Attribute.Component<'media.image', false>;
+    show_component: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<true>;
+  };
+}
+
+export interface CertificatesCertificateItems extends Struct.ComponentSchema {
+  collectionName: 'components_certificates_certificate_items';
+  info: {
+    description: '';
+    displayName: 'Certificate Items';
+  };
+  attributes: {
+    image: Schema.Attribute.Component<'media.image', false>;
+    redirect_link: Schema.Attribute.Text;
+  };
+}
+
+export interface CertificatesCertificateManager extends Struct.ComponentSchema {
+  collectionName: 'components_certificates_certificate_managers';
+  info: {
+    description: '';
+    displayName: 'Certificate Manager';
+  };
+  attributes: {
+    bg_image: Schema.Attribute.Component<'media.image', false>;
+    certificate_items: Schema.Attribute.Component<
+      'certificates.certificate-items',
+      true
+    >;
+    show_component: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<true>;
   };
 }
 
@@ -29,28 +61,7 @@ export interface CommonFlippableCard extends Struct.ComponentSchema {
     description: '';
     displayName: 'Flippable Card';
   };
-  attributes: {
-    card_item_back: Schema.Attribute.Component<'elements.image', false> &
-      Schema.Attribute.Required;
-    card_item_front: Schema.Attribute.Component<'elements.image', false> &
-      Schema.Attribute.Required;
-  };
-}
-
-export interface CommonFlippableCardCarousel extends Struct.ComponentSchema {
-  collectionName: 'components_common_flippable_card_carousels';
-  info: {
-    description: '';
-    displayName: 'Flippable Card Carousel';
-  };
-  attributes: {
-    flippable_card_item: Schema.Attribute.Component<
-      'common.flippable-card',
-      true
-    > &
-      Schema.Attribute.Required;
-    header: Schema.Attribute.Component<'elements.title', false>;
-  };
+  attributes: {};
 }
 
 export interface CommonMarquee extends Struct.ComponentSchema {
@@ -96,22 +107,6 @@ export interface CommonTitles extends Struct.ComponentSchema {
   };
 }
 
-export interface ElementsImage extends Struct.ComponentSchema {
-  collectionName: 'components_elements_images';
-  info: {
-    displayName: 'Image';
-  };
-  attributes: {
-    mweb_image: Schema.Attribute.Media<
-      'images' | 'files' | 'videos' | 'audios'
-    >;
-    web_image: Schema.Attribute.Media<
-      'images' | 'files' | 'videos' | 'audios'
-    > &
-      Schema.Attribute.Required;
-  };
-}
-
 export interface ElementsKeyValue extends Struct.ComponentSchema {
   collectionName: 'components_elements_key_values';
   info: {
@@ -149,6 +144,42 @@ export interface ElementsTitle extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     iconPosition: Schema.Attribute.Enumeration<['left', 'right', 'top']>;
     title: Schema.Attribute.String;
+  };
+}
+
+export interface FaqsFaqItems extends Struct.ComponentSchema {
+  collectionName: 'components_fa_qs_faq_items';
+  info: {
+    displayName: 'FAQ Items';
+  };
+  attributes: {
+    answer: Schema.Attribute.Text;
+    question: Schema.Attribute.Text;
+  };
+}
+
+export interface FaqsFaqTemplate extends Struct.ComponentSchema {
+  collectionName: 'components_fa_qs_faq_templates';
+  info: {
+    description: '';
+    displayName: 'FAQ Template';
+  };
+  attributes: {};
+}
+
+export interface FaqsFaqs extends Struct.ComponentSchema {
+  collectionName: 'components_fa_qs_fa_qs';
+  info: {
+    description: '';
+    displayName: 'FAQs';
+  };
+  attributes: {
+    faq_items: Schema.Attribute.Component<'faqs.faq-items', true>;
+    show_component: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<true>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -200,6 +231,16 @@ export interface LayoutFooterMenu extends Struct.ComponentSchema {
   };
 }
 
+export interface MediaTemplatesImageTemplate extends Struct.ComponentSchema {
+  collectionName: 'components_media_templates_image_templates';
+  info: {
+    displayName: 'Image Template';
+  };
+  attributes: {
+    position: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;
+  };
+}
+
 export interface MediaImage extends Struct.ComponentSchema {
   collectionName: 'components_media_images';
   info: {
@@ -207,6 +248,7 @@ export interface MediaImage extends Struct.ComponentSchema {
     displayName: 'Image';
   };
   attributes: {
+    action_link: Schema.Attribute.Text;
     mobile: Schema.Attribute.Media<'images' | 'files'>;
     web: Schema.Attribute.Media<'images' | 'files'>;
   };
@@ -218,6 +260,16 @@ export interface PdpTemplatesBasicInformationTemplate
   info: {
     description: '';
     displayName: 'Basic Information Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesCertificateBannerTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_certificate_banner_templates';
+  info: {
+    description: '';
+    displayName: 'Certificate Banner Template';
   };
   attributes: {};
 }
@@ -238,6 +290,16 @@ export interface PdpTemplatesIngredientDetailsTemplate
   info: {
     description: '';
     displayName: 'Ingredient Details Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesKeyFeaturesTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_key_features_templates';
+  info: {
+    description: '';
+    displayName: 'Key Features Template';
   };
   attributes: {};
 }
@@ -272,12 +334,12 @@ export interface PdpTemplatesProductDetailsExtraTemplate
   attributes: {};
 }
 
-export interface PdpTemplatesReviewNavigationTemplate
+export interface PdpTemplatesQuicklyAddedTemplate
   extends Struct.ComponentSchema {
-  collectionName: 'components_pdp_templates_review_navigation_templates';
+  collectionName: 'components_pdp_templates_quickly_added_templates';
   info: {
     description: '';
-    displayName: 'Review Navigation Template';
+    displayName: 'Quickly Added Template';
   };
   attributes: {};
 }
@@ -297,6 +359,15 @@ export interface PdpTemplatesWhatsInsideTemplate
   info: {
     description: '';
     displayName: 'Whats Inside Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesWhySectionTemplate extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_why_section_templates';
+  info: {
+    description: '';
+    displayName: 'Why Section Template';
   };
   attributes: {};
 }
@@ -329,13 +400,21 @@ export interface PdpIngredientDetails extends Struct.ComponentSchema {
   };
 }
 
-export interface PdpNavigationChips extends Struct.ComponentSchema {
-  collectionName: 'components_pdp_navigation_chips';
+export interface PdpKeyFeatures extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_key_features';
   info: {
-    displayName: 'Navigation Chips';
+    description: '';
+    displayName: 'Key Features';
   };
   attributes: {
-    show_component: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
+    key_feature_items: Schema.Attribute.Component<
+      'common.flippable-card',
+      true
+    >;
+    show_component: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<true>;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -357,7 +436,7 @@ export interface PdpNutritionalFactItems extends Struct.ComponentSchema {
   collectionName: 'components_pdp_nutritional_fact_items';
   info: {
     description: '';
-    displayName: 'nutritional_fact_items';
+    displayName: 'Nutritional Fact Items';
   };
   attributes: {
     key: Schema.Attribute.Text;
@@ -401,22 +480,36 @@ export interface PdpProductAdditionalDescription
   extends Struct.ComponentSchema {
   collectionName: 'components_pdp_product_additional_descriptions';
   info: {
+    description: '';
     displayName: 'Product Additional Description';
   };
   attributes: {
+    description: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
     show_component: Schema.Attribute.Boolean;
   };
 }
 
-export interface PdpReviewNavigation extends Struct.ComponentSchema {
-  collectionName: 'components_pdp_review_navigations';
+export interface PdpProductDetailsExtra extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_product_details_extras';
   info: {
-    displayName: 'Review Navigation';
+    description: '';
+    displayName: 'Product Details Extra';
   };
   attributes: {
+    product_detail_extra_items: Schema.Attribute.Component<
+      'elements.key-value',
+      true
+    >;
     show_component: Schema.Attribute.Boolean &
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<true>;
+    title: Schema.Attribute.String;
   };
 }
 
@@ -449,46 +542,112 @@ export interface PdpWhatsInsideDetails extends Struct.ComponentSchema {
   };
 }
 
+export interface PdpWhySection extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_why_sections';
+  info: {
+    description: '';
+    displayName: 'Why Section';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    image_carousels: Schema.Attribute.Component<
+      'banner.banner-carousel',
+      false
+    >;
+    primary_image: Schema.Attribute.Component<'media.image', false>;
+    show_component: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<true>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface ReviewTemplatesRealPeopleReviewsTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_review_templates_real_people_reviews_templates';
+  info: {
+    description: '';
+    displayName: 'Real People Reviews Template';
+  };
+  attributes: {};
+}
+
+export interface ReviewTemplatesVerifiedReviewsTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_review_templates_verified_reviews_templates';
+  info: {
+    description: '';
+    displayName: 'Verified Reviews Template';
+  };
+  attributes: {};
+}
+
+export interface ReviewsRealPeopleReviews extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_real_people_reviews';
+  info: {
+    description: '';
+    displayName: 'Real People Reviews';
+  };
+  attributes: {
+    review_items: Schema.Attribute.Component<'common.flippable-card', true>;
+    show_component: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<true>;
+    title: Schema.Attribute.Text;
+  };
+}
+
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
       'banner.banner-carousel': BannerBannerCarousel;
       'banner.single-banner': BannerSingleBanner;
+      'certificates.certificate-items': CertificatesCertificateItems;
+      'certificates.certificate-manager': CertificatesCertificateManager;
       'common.flippable-card': CommonFlippableCard;
-      'common.flippable-card-carousel': CommonFlippableCardCarousel;
       'common.marquee': CommonMarquee;
       'common.menu': CommonMenu;
       'common.social-media': CommonSocialMedia;
       'common.titles': CommonTitles;
-      'elements.image': ElementsImage;
       'elements.key-value': ElementsKeyValue;
       'elements.link-text': ElementsLinkText;
       'elements.title': ElementsTitle;
+      'faqs.faq-items': FaqsFaqItems;
+      'faqs.faq-template': FaqsFaqTemplate;
+      'faqs.faqs': FaqsFaqs;
       'header.external-links': HeaderExternalLinks;
       'header.header-menu': HeaderHeaderMenu;
       'header.menu-items': HeaderMenuItems;
       'layout.footer-menu': LayoutFooterMenu;
+      'media-templates.image-template': MediaTemplatesImageTemplate;
       'media.image': MediaImage;
       'pdp-templates.basic-information-template': PdpTemplatesBasicInformationTemplate;
+      'pdp-templates.certificate-banner-template': PdpTemplatesCertificateBannerTemplate;
       'pdp-templates.got-a-question-template': PdpTemplatesGotAQuestionTemplate;
       'pdp-templates.ingredient-details-template': PdpTemplatesIngredientDetailsTemplate;
+      'pdp-templates.key-features-template': PdpTemplatesKeyFeaturesTemplate;
       'pdp-templates.nutritional-facts-template': PdpTemplatesNutritionalFactsTemplate;
       'pdp-templates.product-additional-description-template': PdpTemplatesProductAdditionalDescriptionTemplate;
       'pdp-templates.product-details-extra-template': PdpTemplatesProductDetailsExtraTemplate;
-      'pdp-templates.review-navigation-template': PdpTemplatesReviewNavigationTemplate;
+      'pdp-templates.quickly-added-template': PdpTemplatesQuicklyAddedTemplate;
       'pdp-templates.review-template': PdpTemplatesReviewTemplate;
       'pdp-templates.whats-inside-template': PdpTemplatesWhatsInsideTemplate;
+      'pdp-templates.why-section-template': PdpTemplatesWhySectionTemplate;
       'pdp.delivery-options': PdpDeliveryOptions;
       'pdp.ingredient-details': PdpIngredientDetails;
-      'pdp.navigation-chips': PdpNavigationChips;
+      'pdp.key-features': PdpKeyFeatures;
       'pdp.nutritional-fact-details': PdpNutritionalFactDetails;
       'pdp.nutritional-fact-items': PdpNutritionalFactItems;
       'pdp.nutritional-fact-sub-items': PdpNutritionalFactSubItems;
       'pdp.nutritional-facts': PdpNutritionalFacts;
       'pdp.product-additional-description': PdpProductAdditionalDescription;
-      'pdp.review-navigation': PdpReviewNavigation;
+      'pdp.product-details-extra': PdpProductDetailsExtra;
       'pdp.whats-inside': PdpWhatsInside;
       'pdp.whats-inside-details': PdpWhatsInsideDetails;
+      'pdp.why-section': PdpWhySection;
+      'review-templates.real-people-reviews-template': ReviewTemplatesRealPeopleReviewsTemplate;
+      'review-templates.verified-reviews-template': ReviewTemplatesVerifiedReviewsTemplate;
+      'reviews.real-people-reviews': ReviewsRealPeopleReviews;
     }
   }
 }

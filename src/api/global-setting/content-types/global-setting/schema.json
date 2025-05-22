@@ -1,0 +1,26 @@
+{
+  "kind": "singleType",
+  "collectionName": "global_settings",
+  "info": {
+    "singularName": "global-setting",
+    "pluralName": "global-settings",
+    "displayName": "Global Settings",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "certificates": {
+      "displayName": "Certificate Manager",
+      "type": "component",
+      "repeatable": false,
+      "component": "certificates.certificate-manager"
+    },
+    "real_people_reviews": {
+      "type": "component",
+      "repeatable": false,
+      "component": "reviews.real-people-reviews"
+    }
+  }
+}

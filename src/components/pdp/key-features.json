@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_pdp_key_features",
+  "info": {
+    "displayName": "Key Features",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "key_feature_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.flippable-card"
+    },
+    "title": {
+      "type": "text"
+    },
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

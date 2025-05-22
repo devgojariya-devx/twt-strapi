@@ -1,14 +1,19 @@
 {
   "collectionName": "components_banner_single_banners",
   "info": {
-    "displayName": "Single Banner"
+    "displayName": "Single Banner",
+    "description": ""
   },
   "options": {},
   "attributes": {
     "image": {
       "type": "component",
       "repeatable": false,
-      "component": "elements.image",
+      "component": "media.image"
+    },
+    "show_component": {
+      "type": "boolean",
+      "default": true,
       "required": true
     }
   }

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_pdp_product_details_extras",
+  "info": {
+    "displayName": "Product Details Extra",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "product_detail_extra_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.key-value"
+    },
+    "title": {
+      "type": "string"
+    },
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

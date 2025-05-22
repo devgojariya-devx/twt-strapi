@@ -1,12 +1,20 @@
 {
   "collectionName": "components_pdp_product_additional_descriptions",
   "info": {
-    "displayName": "Product Additional Description"
+    "displayName": "Product Additional Description",
+    "description": ""
   },
   "options": {},
   "attributes": {
     "show_component": {
       "type": "boolean"
+    },
+    "description": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
     }
   }
 }

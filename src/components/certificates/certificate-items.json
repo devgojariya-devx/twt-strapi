@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_certificates_certificate_items",
+  "info": {
+    "displayName": "Certificate Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    },
+    "redirect_link": {
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_reviews_real_people_reviews",
+  "info": {
+    "displayName": "Real People Reviews",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "review_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.flippable-card"
+    },
+    "title": {
+      "type": "text"
+    },
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

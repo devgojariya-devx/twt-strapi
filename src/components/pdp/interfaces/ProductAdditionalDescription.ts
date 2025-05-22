@@ -2,12 +2,15 @@
 
 export interface ProductAdditionalDescription {
   show_component?: boolean;
+  description?: any;
 }
 export interface ProductAdditionalDescription_Plain {
   show_component?: boolean;
+  description?: any;
 }
 
 export interface ProductAdditionalDescription_NoRelations {
   show_component?: boolean;
+  description?: any;
 }
 
