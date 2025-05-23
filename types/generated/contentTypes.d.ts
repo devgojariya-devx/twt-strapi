@@ -483,6 +483,10 @@ export interface ApiGlobalSettingGlobalSetting extends Struct.SingleTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    announcement_bar: Schema.Attribute.Component<
+      'common.announcement-bar',
+      false
+    >;
     cashback: Schema.Attribute.Component<'common.cashback', false>;
     certificates: Schema.Attribute.Component<
       'certificates.certificate-manager',

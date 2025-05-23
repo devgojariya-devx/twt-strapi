@@ -30,6 +30,12 @@
       "type": "component",
       "repeatable": false,
       "component": "common.cashback"
+    },
+    "announcement_bar": {
+      "displayName": "Announcement Bar",
+      "type": "component",
+      "repeatable": false,
+      "component": "common.announcement-bar"
     }
   }
 }

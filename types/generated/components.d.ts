@@ -51,6 +51,18 @@ export interface CertificatesCertificateManager extends Struct.ComponentSchema {
   };
 }
 
+export interface CommonAnnouncementBar extends Struct.ComponentSchema {
+  collectionName: 'components_common_announcement_bars';
+  info: {
+    displayName: 'Announcement Bar';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    titles: Schema.Attribute.Component<'elements.link-text', true>;
+  };
+}
+
 export interface CommonCashback extends Struct.ComponentSchema {
   collectionName: 'components_common_cashbacks';
   info: {
@@ -637,6 +649,7 @@ declare module '@strapi/strapi' {
       'banner.single-banner': BannerSingleBanner;
       'certificates.certificate-items': CertificatesCertificateItems;
       'certificates.certificate-manager': CertificatesCertificateManager;
+      'common.announcement-bar': CommonAnnouncementBar;
       'common.cashback': CommonCashback;
       'common.flippable-card': CommonFlippableCard;
       'common.flippable-card-items': CommonFlippableCardItems;
