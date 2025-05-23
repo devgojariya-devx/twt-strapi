@@ -39,7 +39,9 @@
         "pdp-templates.quickly-added-template",
         "review-templates.verified-reviews-template",
         "pdp-templates.key-features-template",
-        "faqs.faq-template"
+        "faqs.faq-template",
+        "banner.single-banner",
+        "banner.banner-carousel"
       ]
     },
     "products": {

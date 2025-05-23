@@ -733,6 +733,8 @@ export interface ApiTemplateTemplate extends Struct.CollectionTypeSchema {
         'review-templates.verified-reviews-template',
         'pdp-templates.key-features-template',
         'faqs.faq-template',
+        'banner.single-banner',
+        'banner.banner-carousel',
       ]
     >;
     createdAt: Schema.Attribute.DateTime;
