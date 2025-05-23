@@ -483,6 +483,7 @@ export interface ApiGlobalSettingGlobalSetting extends Struct.SingleTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    cashback: Schema.Attribute.Component<'common.cashback', false>;
     certificates: Schema.Attribute.Component<
       'certificates.certificate-manager',
       false
@@ -501,6 +502,7 @@ export interface ApiGlobalSettingGlobalSetting extends Struct.SingleTypeSchema {
       'reviews.real-people-reviews',
       false
     >;
+    tax_description: Schema.Attribute.Text;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -522,7 +524,7 @@ export interface ApiHeaderHeader extends Struct.SingleTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    external_links: Schema.Attribute.Component<'header.menu-items', true>;
+    external_links: Schema.Attribute.Component<'header.external-links', false>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -602,6 +604,7 @@ export interface ApiProductVariantProductVariant
     systemId: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.Unique;
+    tag: Schema.Attribute.String;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -630,7 +633,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'pdp.product-additional-description',
       false
     >;
-    banner_images: Schema.Attribute.Component<'media.image', true>;
+    banner_images: Schema.Attribute.Component<'banner.single-banner', true>;
     bg_color: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
@@ -649,6 +652,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'pdp.nutritional-facts',
       false
     >;
+    offer: Schema.Attribute.Component<'pdp.offer', false>;
     primary_color: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
@@ -665,6 +669,9 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     short_description: Schema.Attribute.Text;
     show_certificates: Schema.Attribute.Boolean &
       Schema.Attribute.DefaultTo<false>;
+    show_delievery_option: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<true>;
     show_navigation_chips: Schema.Attribute.Boolean &
       Schema.Attribute.DefaultTo<false>;
     show_real_people_reviews: Schema.Attribute.Boolean &
@@ -712,7 +719,6 @@ export interface ApiTemplateTemplate extends Struct.CollectionTypeSchema {
   attributes: {
     blocks: Schema.Attribute.DynamicZone<
       [
-        'pdp-templates.basic-information-template',
         'pdp-templates.ingredient-details-template',
         'pdp-templates.whats-inside-template',
         'pdp-templates.review-template',
@@ -720,7 +726,6 @@ export interface ApiTemplateTemplate extends Struct.CollectionTypeSchema {
         'pdp-templates.product-additional-description-template',
         'pdp-templates.nutritional-facts-template',
         'pdp-templates.got-a-question-template',
-        'media-templates.image-template',
         'pdp-templates.certificate-banner-template',
         'review-templates.real-people-reviews-template',
         'pdp-templates.why-section-template',

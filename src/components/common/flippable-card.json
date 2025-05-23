@@ -5,5 +5,12 @@
     "description": ""
   },
   "options": {},
-  "attributes": {}
+  "attributes": {
+    "flippable_card_items": {
+      "displayName": "Flippable Card Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "common.flippable-card-items"
+    }
+  }
 }

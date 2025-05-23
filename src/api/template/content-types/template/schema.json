@@ -26,7 +26,6 @@
     "blocks": {
       "type": "dynamiczone",
       "components": [
-        "pdp-templates.basic-information-template",
         "pdp-templates.ingredient-details-template",
         "pdp-templates.whats-inside-template",
         "pdp-templates.review-template",
@@ -34,7 +33,6 @@
         "pdp-templates.product-additional-description-template",
         "pdp-templates.nutritional-facts-template",
         "pdp-templates.got-a-question-template",
-        "media-templates.image-template",
         "pdp-templates.certificate-banner-template",
         "review-templates.real-people-reviews-template",
         "pdp-templates.why-section-template",

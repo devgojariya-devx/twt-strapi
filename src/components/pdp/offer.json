@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_pdp_offers",
+  "info": {
+    "displayName": "Offer",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "code": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

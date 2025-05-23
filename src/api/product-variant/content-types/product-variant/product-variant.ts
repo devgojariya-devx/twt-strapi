@@ -11,6 +11,7 @@ export interface ProductVariant {
   systemId: string;
   sku?: string;
   product?: { data: Product };
+  tag?: string;
 }
 export interface ProductVariant_Plain {
   documentId: string;
@@ -19,6 +20,7 @@ export interface ProductVariant_Plain {
   systemId: string;
   sku?: string;
   product?: Product_Plain;
+  tag?: string;
 }
 
 export interface ProductVariant_NoRelations {
@@ -28,6 +30,7 @@ export interface ProductVariant_NoRelations {
   systemId: string;
   sku?: string;
   product?: number;
+  tag?: string;
 }
 
 export interface ProductVariant_AdminPanelLifeCycle {
@@ -37,4 +40,5 @@ export interface ProductVariant_AdminPanelLifeCycle {
   systemId: string;
   sku?: string;
   product?: AdminPanelRelationPropertyModification<Product_Plain>;
+  tag?: string;
 }

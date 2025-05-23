@@ -3,15 +3,15 @@
 import { HeaderMenu } from '../../../../components/header/interfaces/HeaderMenu';
 import { Image } from '../../../../components/media/interfaces/Image';
 import { SocialMedia } from '../../../../components/common/interfaces/SocialMedia';
-import { MenuItems } from '../../../../components/header/interfaces/MenuItems';
+import { ExternalLinks } from '../../../../components/header/interfaces/ExternalLinks';
 import { HeaderMenu_Plain } from '../../../../components/header/interfaces/HeaderMenu';
 import { Image_Plain } from '../../../../components/media/interfaces/Image';
 import { SocialMedia_Plain } from '../../../../components/common/interfaces/SocialMedia';
-import { MenuItems_Plain } from '../../../../components/header/interfaces/MenuItems';
+import { ExternalLinks_Plain } from '../../../../components/header/interfaces/ExternalLinks';
 import { HeaderMenu_NoRelations } from '../../../../components/header/interfaces/HeaderMenu';
 import { Image_NoRelations } from '../../../../components/media/interfaces/Image';
 import { SocialMedia_NoRelations } from '../../../../components/common/interfaces/SocialMedia';
-import { MenuItems_NoRelations } from '../../../../components/header/interfaces/MenuItems';
+import { ExternalLinks_NoRelations } from '../../../../components/header/interfaces/ExternalLinks';
 
 export interface Header {
   documentId: string;
@@ -19,7 +19,7 @@ export interface Header {
   menu: HeaderMenu[];
   logo?: Image;
   social_media: SocialMedia[];
-  external_links: MenuItems[];
+  external_links?: ExternalLinks;
 }
 export interface Header_Plain {
   documentId: string;
@@ -27,7 +27,7 @@ export interface Header_Plain {
   menu: HeaderMenu_Plain[];
   logo?: Image_Plain;
   social_media: SocialMedia_Plain[];
-  external_links: MenuItems_Plain[];
+  external_links?: ExternalLinks_Plain;
 }
 
 export interface Header_NoRelations {
@@ -36,7 +36,7 @@ export interface Header_NoRelations {
   menu: HeaderMenu_NoRelations[];
   logo?: Image_NoRelations;
   social_media: SocialMedia_NoRelations[];
-  external_links: MenuItems_NoRelations[];
+  external_links?: ExternalLinks_NoRelations;
 }
 
 export interface Header_AdminPanelLifeCycle {
@@ -45,5 +45,5 @@ export interface Header_AdminPanelLifeCycle {
   menu: HeaderMenu_Plain[];
   logo?: Image_Plain;
   social_media: SocialMedia_Plain[];
-  external_links: MenuItems_Plain[];
+  external_links?: ExternalLinks_Plain;
 }

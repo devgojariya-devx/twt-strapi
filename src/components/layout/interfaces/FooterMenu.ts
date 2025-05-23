@@ -5,13 +5,13 @@ import { LinkText_Plain } from '../../elements/interfaces/LinkText';
 import { LinkText_NoRelations } from '../../elements/interfaces/LinkText';
 
 export interface FooterMenu {
-  menu_items: LinkText[];
+  items: LinkText[];
 }
 export interface FooterMenu_Plain {
-  menu_items: LinkText_Plain[];
+  items: LinkText_Plain[];
 }
 
 export interface FooterMenu_NoRelations {
-  menu_items: LinkText_NoRelations[];
+  items: LinkText_NoRelations[];
 }
 

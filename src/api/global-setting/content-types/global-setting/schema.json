@@ -21,6 +21,15 @@
       "type": "component",
       "repeatable": false,
       "component": "reviews.real-people-reviews"
+    },
+    "tax_description": {
+      "type": "text"
+    },
+    "cashback": {
+      "displayName": "Cashback",
+      "type": "component",
+      "repeatable": false,
+      "component": "common.cashback"
     }
   }
 }

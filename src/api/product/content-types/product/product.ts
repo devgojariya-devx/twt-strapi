@@ -4,32 +4,35 @@ import { ProductVariant } from '../../../product-variant/content-types/product-v
 import { WhatsInside } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts } from '../../../../components/pdp/interfaces/NutritionalFacts';
 import { Template } from '../../../template/content-types/template/template';
-import { Image } from '../../../../components/media/interfaces/Image';
 import { WhySection } from '../../../../components/pdp/interfaces/WhySection';
 import { Faqs } from '../../../../components/faqs/interfaces/Faqs';
 import { Category } from '../../../category/content-types/category/category';
 import { KeyFeatures } from '../../../../components/pdp/interfaces/KeyFeatures';
 import { ProductDetailsExtra } from '../../../../components/pdp/interfaces/ProductDetailsExtra';
 import { ProductAdditionalDescription } from '../../../../components/pdp/interfaces/ProductAdditionalDescription';
+import { Offer } from '../../../../components/pdp/interfaces/Offer';
+import { SingleBanner } from '../../../../components/banner/interfaces/SingleBanner';
 import { ProductVariant_Plain } from '../../../product-variant/content-types/product-variant/product-variant';
 import { WhatsInside_Plain } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_Plain } from '../../../../components/pdp/interfaces/NutritionalFacts';
 import { Template_Plain } from '../../../template/content-types/template/template';
-import { Image_Plain } from '../../../../components/media/interfaces/Image';
 import { WhySection_Plain } from '../../../../components/pdp/interfaces/WhySection';
 import { Faqs_Plain } from '../../../../components/faqs/interfaces/Faqs';
 import { Category_Plain } from '../../../category/content-types/category/category';
 import { KeyFeatures_Plain } from '../../../../components/pdp/interfaces/KeyFeatures';
 import { ProductDetailsExtra_Plain } from '../../../../components/pdp/interfaces/ProductDetailsExtra';
 import { ProductAdditionalDescription_Plain } from '../../../../components/pdp/interfaces/ProductAdditionalDescription';
+import { Offer_Plain } from '../../../../components/pdp/interfaces/Offer';
+import { SingleBanner_Plain } from '../../../../components/banner/interfaces/SingleBanner';
 import { WhatsInside_NoRelations } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_NoRelations } from '../../../../components/pdp/interfaces/NutritionalFacts';
-import { Image_NoRelations } from '../../../../components/media/interfaces/Image';
 import { WhySection_NoRelations } from '../../../../components/pdp/interfaces/WhySection';
 import { Faqs_NoRelations } from '../../../../components/faqs/interfaces/Faqs';
 import { KeyFeatures_NoRelations } from '../../../../components/pdp/interfaces/KeyFeatures';
 import { ProductDetailsExtra_NoRelations } from '../../../../components/pdp/interfaces/ProductDetailsExtra';
 import { ProductAdditionalDescription_NoRelations } from '../../../../components/pdp/interfaces/ProductAdditionalDescription';
+import { Offer_NoRelations } from '../../../../components/pdp/interfaces/Offer';
+import { SingleBanner_NoRelations } from '../../../../components/banner/interfaces/SingleBanner';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export interface Product {
@@ -47,7 +50,6 @@ export interface Product {
   template?: { data: Template };
   show_certificates?: boolean;
   show_real_people_reviews?: boolean;
-  banner_images: Image[];
   why_section?: WhySection;
   faqs?: Faqs;
   quickly_added_category?: { data: Category };
@@ -57,6 +59,9 @@ export interface Product {
   short_description?: string;
   product_detail_extra?: ProductDetailsExtra;
   additional_description?: ProductAdditionalDescription;
+  show_delievery_option: boolean;
+  offer?: Offer;
+  banner_images: SingleBanner[];
   locale: string;
   localizations?: { data: Product[] };
 }
@@ -75,7 +80,6 @@ export interface Product_Plain {
   template?: Template_Plain;
   show_certificates?: boolean;
   show_real_people_reviews?: boolean;
-  banner_images: Image_Plain[];
   why_section?: WhySection_Plain;
   faqs?: Faqs_Plain;
   quickly_added_category?: Category_Plain;
@@ -85,6 +89,9 @@ export interface Product_Plain {
   short_description?: string;
   product_detail_extra?: ProductDetailsExtra_Plain;
   additional_description?: ProductAdditionalDescription_Plain;
+  show_delievery_option: boolean;
+  offer?: Offer_Plain;
+  banner_images: SingleBanner_Plain[];
   locale: string;
   localizations?: Product_Plain[];
 }
@@ -104,7 +111,6 @@ export interface Product_NoRelations {
   template?: number;
   show_certificates?: boolean;
   show_real_people_reviews?: boolean;
-  banner_images: Image_NoRelations[];
   why_section?: WhySection_NoRelations;
   faqs?: Faqs_NoRelations;
   quickly_added_category?: number;
@@ -114,6 +120,9 @@ export interface Product_NoRelations {
   short_description?: string;
   product_detail_extra?: ProductDetailsExtra_NoRelations;
   additional_description?: ProductAdditionalDescription_NoRelations;
+  show_delievery_option: boolean;
+  offer?: Offer_NoRelations;
+  banner_images: SingleBanner_NoRelations[];
   locale: string;
   localizations?: Product[];
 }
@@ -133,7 +142,6 @@ export interface Product_AdminPanelLifeCycle {
   template?: AdminPanelRelationPropertyModification<Template_Plain>;
   show_certificates?: boolean;
   show_real_people_reviews?: boolean;
-  banner_images: Image_Plain[];
   why_section?: WhySection_Plain;
   faqs?: Faqs_Plain;
   quickly_added_category?: AdminPanelRelationPropertyModification<Category_Plain>;
@@ -143,6 +151,9 @@ export interface Product_AdminPanelLifeCycle {
   short_description?: string;
   product_detail_extra?: ProductDetailsExtra_Plain;
   additional_description?: ProductAdditionalDescription_Plain;
+  show_delievery_option: boolean;
+  offer?: Offer_Plain;
+  banner_images: SingleBanner_Plain[];
   locale: string;
   localizations?: Product[];
 }

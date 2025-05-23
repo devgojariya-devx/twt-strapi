@@ -29,8 +29,8 @@
     },
     "external_links": {
       "type": "component",
-      "repeatable": true,
-      "component": "header.menu-items"
+      "repeatable": false,
+      "component": "header.external-links"
     }
   }
 }

@@ -2,22 +2,29 @@
 
 import { CertificateManager } from '../../../../components/certificates/interfaces/CertificateManager';
 import { RealPeopleReviews } from '../../../../components/reviews/interfaces/RealPeopleReviews';
+import { Cashback } from '../../../../components/common/interfaces/Cashback';
 import { CertificateManager_Plain } from '../../../../components/certificates/interfaces/CertificateManager';
 import { RealPeopleReviews_Plain } from '../../../../components/reviews/interfaces/RealPeopleReviews';
+import { Cashback_Plain } from '../../../../components/common/interfaces/Cashback';
 import { CertificateManager_NoRelations } from '../../../../components/certificates/interfaces/CertificateManager';
 import { RealPeopleReviews_NoRelations } from '../../../../components/reviews/interfaces/RealPeopleReviews';
+import { Cashback_NoRelations } from '../../../../components/common/interfaces/Cashback';
 
 export interface GlobalSetting {
   documentId: string;
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   certificates?: CertificateManager;
   real_people_reviews?: RealPeopleReviews;
+  tax_description?: string;
+  cashback?: Cashback;
 }
 export interface GlobalSetting_Plain {
   documentId: string;
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   certificates?: CertificateManager_Plain;
   real_people_reviews?: RealPeopleReviews_Plain;
+  tax_description?: string;
+  cashback?: Cashback_Plain;
 }
 
 export interface GlobalSetting_NoRelations {
@@ -25,6 +32,8 @@ export interface GlobalSetting_NoRelations {
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   certificates?: CertificateManager_NoRelations;
   real_people_reviews?: RealPeopleReviews_NoRelations;
+  tax_description?: string;
+  cashback?: Cashback_NoRelations;
 }
 
 export interface GlobalSetting_AdminPanelLifeCycle {
@@ -32,4 +41,6 @@ export interface GlobalSetting_AdminPanelLifeCycle {
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   certificates?: CertificateManager_Plain;
   real_people_reviews?: RealPeopleReviews_Plain;
+  tax_description?: string;
+  cashback?: Cashback_Plain;
 }

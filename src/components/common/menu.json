@@ -6,7 +6,7 @@
   },
   "options": {},
   "attributes": {
-    "items": {
+    "menu_items": {
       "type": "component",
       "repeatable": true,
       "component": "layout.footer-menu"

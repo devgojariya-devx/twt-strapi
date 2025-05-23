@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_common_cashbacks",
+  "info": {
+    "displayName": "Cashback",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "text"
+    },
+    "tooltip": {
+      "type": "text"
+    },
+    "icon": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

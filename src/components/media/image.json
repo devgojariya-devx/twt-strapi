@@ -23,9 +23,6 @@
         "images",
         "files"
       ]
-    },
-    "action_link": {
-      "type": "text"
     }
   }
 }

@@ -1,8 +1,15 @@
 {
   "collectionName": "components_header_external_links",
   "info": {
-    "displayName": "External Links"
+    "displayName": "External Links",
+    "description": ""
   },
   "options": {},
-  "attributes": {}
+  "attributes": {
+    "external_link_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.link-text"
+    }
+  }
 }

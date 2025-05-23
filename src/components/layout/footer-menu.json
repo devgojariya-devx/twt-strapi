@@ -6,7 +6,7 @@
   },
   "options": {},
   "attributes": {
-    "menu_items": {
+    "items": {
       "type": "component",
       "repeatable": true,
       "component": "elements.link-text"

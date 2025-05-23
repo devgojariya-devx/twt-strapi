@@ -7,7 +7,7 @@ export interface BannerBannerCarousel extends Struct.ComponentSchema {
     displayName: 'Banner Carousel';
   };
   attributes: {
-    images: Schema.Attribute.Component<'media.image', true>;
+    images: Schema.Attribute.Component<'banner.single-banner', true>;
   };
 }
 
@@ -18,10 +18,9 @@ export interface BannerSingleBanner extends Struct.ComponentSchema {
     displayName: 'Single Banner';
   };
   attributes: {
-    image: Schema.Attribute.Component<'media.image', false>;
-    show_component: Schema.Attribute.Boolean &
-      Schema.Attribute.Required &
-      Schema.Attribute.DefaultTo<true>;
+    action_link: Schema.Attribute.Text;
+    mobile: Schema.Attribute.Media<'images' | 'files'>;
+    web: Schema.Attribute.Media<'images' | 'files' | 'videos'>;
   };
 }
 
@@ -45,13 +44,23 @@ export interface CertificatesCertificateManager extends Struct.ComponentSchema {
   };
   attributes: {
     bg_image: Schema.Attribute.Component<'media.image', false>;
-    certificate_items: Schema.Attribute.Component<
-      'certificates.certificate-items',
-      true
-    >;
+    certificate_items: Schema.Attribute.Component<'banner.single-banner', true>;
     show_component: Schema.Attribute.Boolean &
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<true>;
+  };
+}
+
+export interface CommonCashback extends Struct.ComponentSchema {
+  collectionName: 'components_common_cashbacks';
+  info: {
+    description: '';
+    displayName: 'Cashback';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    icon: Schema.Attribute.Media<'images'>;
+    tooltip: Schema.Attribute.Text;
   };
 }
 
@@ -61,7 +70,23 @@ export interface CommonFlippableCard extends Struct.ComponentSchema {
     description: '';
     displayName: 'Flippable Card';
   };
-  attributes: {};
+  attributes: {
+    flippable_card_items: Schema.Attribute.Component<
+      'common.flippable-card-items',
+      true
+    >;
+  };
+}
+
+export interface CommonFlippableCardItems extends Struct.ComponentSchema {
+  collectionName: 'components_common_flippable_card_items';
+  info: {
+    displayName: 'Flippable Card Items';
+  };
+  attributes: {
+    back: Schema.Attribute.Component<'media.image', false>;
+    front: Schema.Attribute.Component<'media.image', false>;
+  };
 }
 
 export interface CommonMarquee extends Struct.ComponentSchema {
@@ -81,7 +106,7 @@ export interface CommonMenu extends Struct.ComponentSchema {
     displayName: 'Menu';
   };
   attributes: {
-    items: Schema.Attribute.Component<'layout.footer-menu', true>;
+    menu_items: Schema.Attribute.Component<'layout.footer-menu', true>;
   };
 }
 
@@ -122,11 +147,12 @@ export interface ElementsKeyValue extends Struct.ComponentSchema {
 export interface ElementsLinkText extends Struct.ComponentSchema {
   collectionName: 'components_elements_link_texts';
   info: {
+    description: '';
     displayName: 'Link Text';
   };
   attributes: {
-    link: Schema.Attribute.String;
-    text: Schema.Attribute.String;
+    action_link: Schema.Attribute.String;
+    text: Schema.Attribute.Text;
   };
 }
 
@@ -186,9 +212,12 @@ export interface FaqsFaqs extends Struct.ComponentSchema {
 export interface HeaderExternalLinks extends Struct.ComponentSchema {
   collectionName: 'components_header_external_links';
   info: {
+    description: '';
     displayName: 'External Links';
   };
-  attributes: {};
+  attributes: {
+    external_link_items: Schema.Attribute.Component<'elements.link-text', true>;
+  };
 }
 
 export interface HeaderHeaderMenu extends Struct.ComponentSchema {
@@ -227,17 +256,17 @@ export interface LayoutFooterMenu extends Struct.ComponentSchema {
     displayName: 'Footer Menu';
   };
   attributes: {
-    menu_items: Schema.Attribute.Component<'elements.link-text', true>;
+    items: Schema.Attribute.Component<'elements.link-text', true>;
   };
 }
 
-export interface MediaTemplatesImageTemplate extends Struct.ComponentSchema {
-  collectionName: 'components_media_templates_image_templates';
+export interface MediaIcon extends Struct.ComponentSchema {
+  collectionName: 'components_media_icons';
   info: {
-    displayName: 'Image Template';
+    displayName: 'Icon';
   };
   attributes: {
-    position: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;
+    image: Schema.Attribute.Media<'images'>;
   };
 }
 
@@ -248,20 +277,9 @@ export interface MediaImage extends Struct.ComponentSchema {
     displayName: 'Image';
   };
   attributes: {
-    action_link: Schema.Attribute.Text;
     mobile: Schema.Attribute.Media<'images' | 'files'>;
     web: Schema.Attribute.Media<'images' | 'files'>;
   };
-}
-
-export interface PdpTemplatesBasicInformationTemplate
-  extends Struct.ComponentSchema {
-  collectionName: 'components_pdp_templates_basic_information_templates';
-  info: {
-    description: '';
-    displayName: 'Basic Information Template';
-  };
-  attributes: {};
 }
 
 export interface PdpTemplatesCertificateBannerTemplate
@@ -476,6 +494,21 @@ export interface PdpNutritionalFacts extends Struct.ComponentSchema {
   };
 }
 
+export interface PdpOffer extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_offers';
+  info: {
+    description: '';
+    displayName: 'Offer';
+  };
+  attributes: {
+    code: Schema.Attribute.String;
+    description: Schema.Attribute.Text;
+    show_component: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<true>;
+  };
+}
+
 export interface PdpProductAdditionalDescription
   extends Struct.ComponentSchema {
   collectionName: 'components_pdp_product_additional_descriptions';
@@ -604,7 +637,9 @@ declare module '@strapi/strapi' {
       'banner.single-banner': BannerSingleBanner;
       'certificates.certificate-items': CertificatesCertificateItems;
       'certificates.certificate-manager': CertificatesCertificateManager;
+      'common.cashback': CommonCashback;
       'common.flippable-card': CommonFlippableCard;
+      'common.flippable-card-items': CommonFlippableCardItems;
       'common.marquee': CommonMarquee;
       'common.menu': CommonMenu;
       'common.social-media': CommonSocialMedia;
@@ -619,9 +654,8 @@ declare module '@strapi/strapi' {
       'header.header-menu': HeaderHeaderMenu;
       'header.menu-items': HeaderMenuItems;
       'layout.footer-menu': LayoutFooterMenu;
-      'media-templates.image-template': MediaTemplatesImageTemplate;
+      'media.icon': MediaIcon;
       'media.image': MediaImage;
-      'pdp-templates.basic-information-template': PdpTemplatesBasicInformationTemplate;
       'pdp-templates.certificate-banner-template': PdpTemplatesCertificateBannerTemplate;
       'pdp-templates.got-a-question-template': PdpTemplatesGotAQuestionTemplate;
       'pdp-templates.ingredient-details-template': PdpTemplatesIngredientDetailsTemplate;
@@ -640,6 +674,7 @@ declare module '@strapi/strapi' {
       'pdp.nutritional-fact-items': PdpNutritionalFactItems;
       'pdp.nutritional-fact-sub-items': PdpNutritionalFactSubItems;
       'pdp.nutritional-facts': PdpNutritionalFacts;
+      'pdp.offer': PdpOffer;
       'pdp.product-additional-description': PdpProductAdditionalDescription;
       'pdp.product-details-extra': PdpProductDetailsExtra;
       'pdp.whats-inside': PdpWhatsInside;

@@ -5,13 +5,13 @@ import { FooterMenu_Plain } from '../../layout/interfaces/FooterMenu';
 import { FooterMenu_NoRelations } from '../../layout/interfaces/FooterMenu';
 
 export interface Menu {
-  items: FooterMenu[];
+  menu_items: FooterMenu[];
 }
 export interface Menu_Plain {
-  items: FooterMenu_Plain[];
+  menu_items: FooterMenu_Plain[];
 }
 
 export interface Menu_NoRelations {
-  items: FooterMenu_NoRelations[];
+  menu_items: FooterMenu_NoRelations[];
 }
 

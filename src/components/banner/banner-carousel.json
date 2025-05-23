@@ -9,7 +9,7 @@
     "images": {
       "type": "component",
       "repeatable": true,
-      "component": "media.image"
+      "component": "banner.single-banner"
     }
   }
 }

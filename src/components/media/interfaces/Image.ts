@@ -6,17 +6,14 @@ import { Media_Plain } from '../../../common/schemas-to-ts/Media';
 export interface Image {
   web?: { data: Media };
   mobile?: { data: Media };
-  action_link?: string;
 }
 export interface Image_Plain {
   web?: Media_Plain;
   mobile?: Media_Plain;
-  action_link?: string;
 }
 
 export interface Image_NoRelations {
   web?: number;
   mobile?: number;
-  action_link?: string;
 }
 
