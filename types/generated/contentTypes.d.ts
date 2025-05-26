@@ -384,6 +384,10 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    cross_selling_products: Schema.Attribute.Relation<
+      'manyToMany',
+      'api::product.product'
+    >;
     handle: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.Unique;
@@ -644,6 +648,10 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    cross_selling_categories: Schema.Attribute.Relation<
+      'manyToMany',
+      'api::category.category'
+    >;
     faqs: Schema.Attribute.Component<'faqs.faqs', false>;
     handle: Schema.Attribute.String;
     key_features: Schema.Attribute.Component<'pdp.key-features', false>;
@@ -682,6 +690,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       Schema.Attribute.DefaultTo<false>;
     show_review_navigation: Schema.Attribute.Boolean &
       Schema.Attribute.DefaultTo<true>;
+    single_product_title: Schema.Attribute.Text;
     systemId: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.Unique &

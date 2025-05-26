@@ -62,6 +62,8 @@ export interface Product {
   show_delievery_option: boolean;
   offer?: Offer;
   banner_images: SingleBanner[];
+  single_product_title?: string;
+  cross_selling_categories?: { data: Category[] };
   locale: string;
   localizations?: { data: Product[] };
 }
@@ -92,6 +94,8 @@ export interface Product_Plain {
   show_delievery_option: boolean;
   offer?: Offer_Plain;
   banner_images: SingleBanner_Plain[];
+  single_product_title?: string;
+  cross_selling_categories?: Category_Plain[];
   locale: string;
   localizations?: Product_Plain[];
 }
@@ -123,6 +127,8 @@ export interface Product_NoRelations {
   show_delievery_option: boolean;
   offer?: Offer_NoRelations;
   banner_images: SingleBanner_NoRelations[];
+  single_product_title?: string;
+  cross_selling_categories?: number[];
   locale: string;
   localizations?: Product[];
 }
@@ -154,6 +160,8 @@ export interface Product_AdminPanelLifeCycle {
   show_delievery_option: boolean;
   offer?: Offer_Plain;
   banner_images: SingleBanner_Plain[];
+  single_product_title?: string;
+  cross_selling_categories?: AdminPanelRelationPropertyModification<Category_Plain>;
   locale: string;
   localizations?: Product[];
 }

@@ -21,6 +21,12 @@
       "type": "string",
       "required": true,
       "unique": true
+    },
+    "cross_selling_products": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::product.product",
+      "mappedBy": "cross_selling_categories"
     }
   }
 }
