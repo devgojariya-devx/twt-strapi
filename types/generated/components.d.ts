@@ -279,6 +279,32 @@ export interface ContactUsWorkingHours extends Struct.ComponentSchema {
   };
 }
 
+export interface ElementsButton extends Struct.ComponentSchema {
+  collectionName: 'components_elements_buttons';
+  info: {
+    description: '';
+    displayName: 'Button';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    link: Schema.Attribute.Text;
+    text_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface ElementsHeader extends Struct.ComponentSchema {
+  collectionName: 'components_elements_headers';
+  info: {
+    displayName: 'Header';
+  };
+  attributes: {
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface ElementsHtmlEditor extends Struct.ComponentSchema {
   collectionName: 'components_elements_html_editors';
   info: {
@@ -420,6 +446,18 @@ export interface LayoutFooterMenu extends Struct.ComponentSchema {
   };
   attributes: {
     items: Schema.Attribute.Component<'elements.link-text', true>;
+  };
+}
+
+export interface MediaExternalMediaEmbed extends Struct.ComponentSchema {
+  collectionName: 'components_media_external_media_embeds';
+  info: {
+    description: '';
+    displayName: 'External Media Embed';
+  };
+  attributes: {
+    action_link: Schema.Attribute.Text;
+    thumbnail_image: Schema.Attribute.Media<'images'>;
   };
 }
 
@@ -853,6 +891,8 @@ declare module '@strapi/strapi' {
       'contact-us.faq-section': ContactUsFaqSection;
       'contact-us.faq-section-items': ContactUsFaqSectionItems;
       'contact-us.working-hours': ContactUsWorkingHours;
+      'elements.button': ElementsButton;
+      'elements.header': ElementsHeader;
       'elements.html-editor': ElementsHtmlEditor;
       'elements.key-value': ElementsKeyValue;
       'elements.link-text': ElementsLinkText;
@@ -864,6 +904,7 @@ declare module '@strapi/strapi' {
       'header.header-menu': HeaderHeaderMenu;
       'header.menu-items': HeaderMenuItems;
       'layout.footer-menu': LayoutFooterMenu;
+      'media.external-media-embed': MediaExternalMediaEmbed;
       'media.icon': MediaIcon;
       'media.image': MediaImage;
       'pdp-templates.certificate-banner-template': PdpTemplatesCertificateBannerTemplate;

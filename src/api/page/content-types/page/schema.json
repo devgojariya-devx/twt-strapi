@@ -33,7 +33,9 @@
         "banner.banner-carousel",
         "common.marquee",
         "elements.html-editor",
-        "contact-us.contact-us-page"
+        "contact-us.contact-us-page",
+        "elements.header",
+        "media.external-media-embed"
       ]
     }
   }
