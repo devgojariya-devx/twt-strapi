@@ -31,7 +31,9 @@
       "components": [
         "banner.single-banner",
         "banner.banner-carousel",
-        "common.marquee"
+        "common.marquee",
+        "elements.html-editor",
+        "contact-us.contact-us-page"
       ]
     }
   }

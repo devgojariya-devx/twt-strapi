@@ -144,6 +144,157 @@ export interface CommonTitles extends Struct.ComponentSchema {
   };
 }
 
+export interface ContactUsChatButton extends Struct.ComponentSchema {
+  collectionName: 'components_contact_us_chat_buttons';
+  info: {
+    displayName: 'Chat Button';
+  };
+  attributes: {
+    icon: Schema.Attribute.Media<'images'>;
+    link: Schema.Attribute.Text;
+    text: Schema.Attribute.String;
+  };
+}
+
+export interface ContactUsContactInfo extends Struct.ComponentSchema {
+  collectionName: 'components_contact_us_contact_infos';
+  info: {
+    displayName: 'Contact Info';
+  };
+  attributes: {
+    contact_info_items: Schema.Attribute.Component<
+      'contact-us.contact-info-items',
+      true
+    >;
+  };
+}
+
+export interface ContactUsContactInfoItems extends Struct.ComponentSchema {
+  collectionName: 'components_contact_us_contact_info_items';
+  info: {
+    displayName: 'Contact Info Items';
+  };
+  attributes: {
+    description: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    icon: Schema.Attribute.Media<'images'>;
+  };
+}
+
+export interface ContactUsContactUs extends Struct.ComponentSchema {
+  collectionName: 'components_contact_us_contact_uses';
+  info: {
+    description: '';
+    displayName: 'Contact Us';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    bg_icon: Schema.Attribute.Media<'images'>;
+    chat_button: Schema.Attribute.Component<'contact-us.chat-button', false>;
+    description: Schema.Attribute.Text;
+    primary_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface ContactUsContactUsPage extends Struct.ComponentSchema {
+  collectionName: 'components_contact_us_contact_us_pages';
+  info: {
+    description: '';
+    displayName: 'Contact Us Page';
+  };
+  attributes: {
+    contact_us: Schema.Attribute.Component<'contact-us.contact-us', false>;
+    faqs: Schema.Attribute.Component<'contact-us.fa-qs', false>;
+  };
+}
+
+export interface ContactUsFaQs extends Struct.ComponentSchema {
+  collectionName: 'components_contact_us_fa_qs';
+  info: {
+    description: '';
+    displayName: 'FAQs';
+  };
+  attributes: {
+    contact_info: Schema.Attribute.Component<'contact-us.contact-info', false>;
+    description: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    faq_section: Schema.Attribute.Component<'contact-us.faq-section', false>;
+    title: Schema.Attribute.Text;
+    working_hours: Schema.Attribute.Component<
+      'contact-us.working-hours',
+      false
+    >;
+  };
+}
+
+export interface ContactUsFaqSection extends Struct.ComponentSchema {
+  collectionName: 'components_contact_us_faq_sections';
+  info: {
+    description: '';
+    displayName: 'FAQ Section';
+  };
+  attributes: {
+    faq_section_items: Schema.Attribute.Component<
+      'contact-us.faq-section-items',
+      true
+    >;
+  };
+}
+
+export interface ContactUsFaqSectionItems extends Struct.ComponentSchema {
+  collectionName: 'components_contact_us_faq_section_items';
+  info: {
+    description: '';
+    displayName: 'FAQ Section Items';
+  };
+  attributes: {
+    faq_items: Schema.Attribute.Component<'faqs.faq-items', true>;
+    header: Schema.Attribute.String;
+  };
+}
+
+export interface ContactUsWorkingHours extends Struct.ComponentSchema {
+  collectionName: 'components_contact_us_working_hours';
+  info: {
+    description: '';
+    displayName: 'Working Hours';
+  };
+  attributes: {
+    comment: Schema.Attribute.Text;
+    description: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface ElementsHtmlEditor extends Struct.ComponentSchema {
+  collectionName: 'components_elements_html_editors';
+  info: {
+    displayName: 'HTML Editor';
+  };
+  attributes: {
+    html_editor: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
 export interface ElementsKeyValue extends Struct.ComponentSchema {
   collectionName: 'components_elements_key_values';
   info: {
@@ -172,7 +323,7 @@ export interface ElementsTitle extends Struct.ComponentSchema {
   collectionName: 'components_elements_titles';
   info: {
     description: '';
-    displayName: 'Seaction Heading';
+    displayName: 'Section Heading';
   };
   attributes: {
     color: Schema.Attribute.String &
@@ -657,6 +808,16 @@ declare module '@strapi/strapi' {
       'common.menu': CommonMenu;
       'common.social-media': CommonSocialMedia;
       'common.titles': CommonTitles;
+      'contact-us.chat-button': ContactUsChatButton;
+      'contact-us.contact-info': ContactUsContactInfo;
+      'contact-us.contact-info-items': ContactUsContactInfoItems;
+      'contact-us.contact-us': ContactUsContactUs;
+      'contact-us.contact-us-page': ContactUsContactUsPage;
+      'contact-us.fa-qs': ContactUsFaQs;
+      'contact-us.faq-section': ContactUsFaqSection;
+      'contact-us.faq-section-items': ContactUsFaqSectionItems;
+      'contact-us.working-hours': ContactUsWorkingHours;
+      'elements.html-editor': ElementsHtmlEditor;
       'elements.key-value': ElementsKeyValue;
       'elements.link-text': ElementsLinkText;
       'elements.title': ElementsTitle;

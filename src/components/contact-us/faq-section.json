@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_contact_us_faq_sections",
+  "info": {
+    "displayName": "FAQ Section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "faq_section_items": {
+      "displayName": "FAQ Section Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "contact-us.faq-section-items"
+    }
+  }
+}

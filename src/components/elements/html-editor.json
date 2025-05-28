@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_elements_html_editors",
+  "info": {
+    "displayName": "HTML Editor"
+  },
+  "options": {},
+  "attributes": {
+    "html_editor": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    }
+  }
+}

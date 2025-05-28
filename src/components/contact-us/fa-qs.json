@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_contact_us_fa_qs",
+  "info": {
+    "displayName": "FAQs",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "faq_section": {
+      "displayName": "FAQ Section",
+      "type": "component",
+      "repeatable": false,
+      "component": "contact-us.faq-section"
+    },
+    "contact_info": {
+      "displayName": "Contact Info",
+      "type": "component",
+      "repeatable": false,
+      "component": "contact-us.contact-info"
+    },
+    "working_hours": {
+      "displayName": "Working Hours",
+      "type": "component",
+      "repeatable": false,
+      "component": "contact-us.working-hours"
+    }
+  }
+}

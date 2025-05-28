@@ -562,7 +562,13 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
   };
   attributes: {
     blocks: Schema.Attribute.DynamicZone<
-      ['banner.single-banner', 'banner.banner-carousel', 'common.marquee']
+      [
+        'banner.single-banner',
+        'banner.banner-carousel',
+        'common.marquee',
+        'elements.html-editor',
+        'contact-us.contact-us-page',
+      ]
     >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &

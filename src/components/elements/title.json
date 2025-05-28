@@ -1,7 +1,7 @@
 {
   "collectionName": "components_elements_titles",
   "info": {
-    "displayName": "Seaction Heading",
+    "displayName": "Section Heading",
     "description": ""
   },
   "options": {},
@@ -15,14 +15,15 @@
       "customField": "plugin::color-picker.color"
     },
     "icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
       "allowedTypes": [
         "images",
         "files",
         "videos",
         "audios"
-      ],
-      "type": "media",
-      "multiple": false
+      ]
     },
     "iconColor": {
       "type": "customField",

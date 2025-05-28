@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_contact_us_chat_buttons",
+  "info": {
+    "displayName": "Chat Button"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "icon": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "link": {
+      "type": "text"
+    }
+  }
+}

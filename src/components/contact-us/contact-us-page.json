@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_contact_us_contact_us_pages",
+  "info": {
+    "displayName": "Contact Us Page",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "contact_us": {
+      "displayName": "Contact Us",
+      "type": "component",
+      "repeatable": false,
+      "component": "contact-us.contact-us"
+    },
+    "faqs": {
+      "displayName": "FAQs",
+      "type": "component",
+      "repeatable": false,
+      "component": "contact-us.fa-qs"
+    }
+  }
+}
