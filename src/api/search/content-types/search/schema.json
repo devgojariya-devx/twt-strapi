@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "searches",
+  "info": {
+    "singularName": "search",
+    "pluralName": "searches",
+    "displayName": "Search",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "keywords": {
+      "type": "component",
+      "repeatable": false,
+      "component": "search.search-keywords"
+    },
+    "upsell_categories": {
+      "type": "component",
+      "repeatable": true,
+      "component": "search.search-upsell-collections"
+    }
+  }
+}

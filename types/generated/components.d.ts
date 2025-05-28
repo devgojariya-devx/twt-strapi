@@ -793,6 +793,42 @@ export interface ReviewsRealPeopleReviews extends Struct.ComponentSchema {
   };
 }
 
+export interface SearchSearchKeywords extends Struct.ComponentSchema {
+  collectionName: 'components_search_search_keywords';
+  info: {
+    description: '';
+    displayName: 'Search Keywords';
+  };
+  attributes: {
+    keyword_items: Schema.Attribute.Component<'common.titles', true>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface SearchSearchUpsellCollections extends Struct.ComponentSchema {
+  collectionName: 'components_search_search_upsell_collections';
+  info: {
+    description: '';
+    displayName: 'Search Upsell Collections';
+  };
+  attributes: {
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
@@ -857,6 +893,8 @@ declare module '@strapi/strapi' {
       'review-templates.real-people-reviews-template': ReviewTemplatesRealPeopleReviewsTemplate;
       'review-templates.verified-reviews-template': ReviewTemplatesVerifiedReviewsTemplate;
       'reviews.real-people-reviews': ReviewsRealPeopleReviews;
+      'search.search-keywords': SearchSearchKeywords;
+      'search.search-upsell-collections': SearchSearchUpsellCollections;
     }
   }
 }

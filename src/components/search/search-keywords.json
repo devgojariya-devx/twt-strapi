@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_search_search_keywords",
+  "info": {
+    "displayName": "Search Keywords",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "keyword_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.titles"
+    }
+  }
+}
