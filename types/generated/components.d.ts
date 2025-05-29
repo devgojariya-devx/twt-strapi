@@ -796,6 +796,57 @@ export interface PdpWhySection extends Struct.ComponentSchema {
   };
 }
 
+export interface ReferReferAndEarn extends Struct.ComponentSchema {
+  collectionName: 'components_refer_refer_and_earns';
+  info: {
+    description: '';
+    displayName: 'Refer & Earn';
+  };
+  attributes: {
+    form: Schema.Attribute.Component<'refer.refer-and-earn-form', false>;
+    on_submit: Schema.Attribute.Component<
+      'refer.refer-and-earn-thank-you-page',
+      false
+    >;
+  };
+}
+
+export interface ReferReferAndEarnForm extends Struct.ComponentSchema {
+  collectionName: 'components_refer_refer_and_earn_forms';
+  info: {
+    displayName: 'Refer & Earn Form';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface ReferReferAndEarnThankYouPage extends Struct.ComponentSchema {
+  collectionName: 'components_refer_refer_and_earn_thank_you_pages';
+  info: {
+    description: '';
+    displayName: 'Refer & Earn Thank you Page';
+  };
+  attributes: {
+    description: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    image: Schema.Attribute.Media<'images'>;
+    link: Schema.Attribute.Text;
+  };
+}
+
 export interface ReviewTemplatesRealPeopleReviewsTemplate
   extends Struct.ComponentSchema {
   collectionName: 'components_review_templates_real_people_reviews_templates';
@@ -931,6 +982,9 @@ declare module '@strapi/strapi' {
       'pdp.whats-inside': PdpWhatsInside;
       'pdp.whats-inside-details': PdpWhatsInsideDetails;
       'pdp.why-section': PdpWhySection;
+      'refer.refer-and-earn': ReferReferAndEarn;
+      'refer.refer-and-earn-form': ReferReferAndEarnForm;
+      'refer.refer-and-earn-thank-you-page': ReferReferAndEarnThankYouPage;
       'review-templates.real-people-reviews-template': ReviewTemplatesRealPeopleReviewsTemplate;
       'review-templates.verified-reviews-template': ReviewTemplatesVerifiedReviewsTemplate;
       'reviews.real-people-reviews': ReviewsRealPeopleReviews;

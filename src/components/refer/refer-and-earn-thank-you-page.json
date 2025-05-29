@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_refer_refer_and_earn_thank_you_pages",
+  "info": {
+    "displayName": "Refer & Earn Thank you Page",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "link": {
+      "type": "text"
+    }
+  }
+}
