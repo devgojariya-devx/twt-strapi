@@ -2,9 +2,7 @@
 
 export enum PageTypeEnum {
   Page = 'PAGE',
-  Index = 'INDEX',
-  Collection = 'COLLECTION',
-  Product = 'PRODUCT',}
+  Index = 'INDEX',}
 
 export interface Page {
   documentId: string;

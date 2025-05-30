@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_plp_long_descriptions",
+  "info": {
+    "displayName": "Long Description",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "text"
+    }
+  }
+}

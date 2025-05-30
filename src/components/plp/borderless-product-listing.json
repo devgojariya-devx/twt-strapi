@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_plp_borderless_product_listings",
+  "info": {
+    "displayName": "Borderless Product Listing",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::category.category"
+    }
+  }
+}
