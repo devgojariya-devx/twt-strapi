@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_reviews_truth_sayer_items",
+  "info": {
+    "displayName": "Truth Sayer Items"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "name": {
+      "type": "string"
+    },
+    "username": {
+      "type": "string"
+    }
+  }
+}

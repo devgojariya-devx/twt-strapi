@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_reviews_stars",
+  "info": {
+    "displayName": "Stars"
+  },
+  "options": {},
+  "attributes": {
+    "star_image": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "star_name": {
+      "type": "string"
+    },
+    "star_post": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

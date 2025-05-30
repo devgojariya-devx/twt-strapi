@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_reviews_content_comment_items",
+  "info": {
+    "displayName": "Content Comment Items"
+  },
+  "options": {},
+  "attributes": {
+    "username": {
+      "type": "string"
+    },
+    "comment": {
+      "type": "text"
+    }
+  }
+}

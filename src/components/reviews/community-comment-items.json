@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_reviews_community_comment_items",
+  "info": {
+    "displayName": "Community Comment Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "comment_platform": {
+      "type": "enumeration",
+      "enum": [
+        "INSTAGRAM",
+        "TWITTER",
+        "LINKEDIN"
+      ]
+    },
+    "comment": {
+      "type": "text"
+    }
+  }
+}

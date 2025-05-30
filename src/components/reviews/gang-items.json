@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_reviews_gang_items",
+  "info": {
+    "displayName": "Gang Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "thumbnail_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "platform_name": {
+      "type": "string"
+    },
+    "total_followers": {
+      "type": "string"
+    }
+  }
+}

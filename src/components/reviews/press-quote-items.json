@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_reviews_press_quote_items",
+  "info": {
+    "displayName": "Press Quote Items"
+  },
+  "options": {},
+  "attributes": {
+    "press_logo": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "quote": {
+      "type": "text"
+    }
+  }
+}

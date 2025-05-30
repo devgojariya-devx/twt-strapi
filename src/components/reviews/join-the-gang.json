@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_reviews_join_the_gangs",
+  "info": {
+    "displayName": "Join The Gang",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "title": {
+      "type": "string"
+    },
+    "items": {
+      "displayName": "Gang Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "reviews.gang-items"
+    }
+  }
+}
