@@ -41,7 +41,8 @@
         "pdp-templates.key-features-template",
         "faqs.faq-template",
         "banner.single-banner",
-        "banner.banner-carousel"
+        "banner.banner-carousel",
+        "refer.refer-and-earn"
       ]
     },
     "products": {

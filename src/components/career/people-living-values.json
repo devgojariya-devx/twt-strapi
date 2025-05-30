@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_career_people_living_values",
+  "info": {
+    "displayName": "People Living Values",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "people_value_items": {
+      "displayName": "People Living Value Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "career.people-living-value-items"
+    },
+    "title": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    }
+  }
+}

@@ -35,7 +35,9 @@
         "elements.html-editor",
         "contact-us.contact-us-page",
         "elements.header",
-        "media.external-media-embed"
+        "media.external-media-embed",
+        "refer.refer-and-earn",
+        "career.employee-photo-grid"
       ]
     }
   }

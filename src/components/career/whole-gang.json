@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_career_whole_gangs",
+  "info": {
+    "displayName": "Whole Gang",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.flippable-card-items"
+    },
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    }
+  }
+}

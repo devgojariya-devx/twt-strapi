@@ -603,6 +603,8 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'contact-us.contact-us-page',
         'elements.header',
         'media.external-media-embed',
+        'refer.refer-and-earn',
+        'career.employee-photo-grid',
       ]
     >;
     createdAt: Schema.Attribute.DateTime;
@@ -822,6 +824,7 @@ export interface ApiTemplateTemplate extends Struct.CollectionTypeSchema {
         'faqs.faq-template',
         'banner.single-banner',
         'banner.banner-carousel',
+        'refer.refer-and-earn',
       ]
     >;
     createdAt: Schema.Attribute.DateTime;

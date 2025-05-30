@@ -24,6 +24,178 @@ export interface BannerSingleBanner extends Struct.ComponentSchema {
   };
 }
 
+export interface CareerEmployeeImages extends Struct.ComponentSchema {
+  collectionName: 'components_career_employee_images';
+  info: {
+    displayName: 'Employee Images';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+  };
+}
+
+export interface CareerEmployeePhotoGrid extends Struct.ComponentSchema {
+  collectionName: 'components_career_employee_photo_grids';
+  info: {
+    description: '';
+    displayName: 'Employee Photo Grid';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    description: Schema.Attribute.Text;
+    images: Schema.Attribute.Component<'career.employee-images', true>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface CareerHiringProcess extends Struct.ComponentSchema {
+  collectionName: 'components_career_hiring_processes';
+  info: {
+    description: '';
+    displayName: 'Hiring Process';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    image: Schema.Attribute.Media<'images'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface CareerJobPositions extends Struct.ComponentSchema {
+  collectionName: 'components_career_job_positions';
+  info: {
+    description: '';
+    displayName: 'Job Positions';
+  };
+  attributes: {};
+}
+
+export interface CareerPeopleLivingValueItems extends Struct.ComponentSchema {
+  collectionName: 'components_career_people_living_value_items';
+  info: {
+    description: '';
+    displayName: 'People Living Value Items';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    footer_icon: Schema.Attribute.Media<'images'>;
+    footer_text: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    people_image: Schema.Attribute.Media<'images'>;
+  };
+}
+
+export interface CareerPeopleLivingValues extends Struct.ComponentSchema {
+  collectionName: 'components_career_people_living_values';
+  info: {
+    description: '';
+    displayName: 'People Living Values';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    people_value_items: Schema.Attribute.Component<
+      'career.people-living-value-items',
+      true
+    >;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface CareerValueItems extends Struct.ComponentSchema {
+  collectionName: 'components_career_value_items';
+  info: {
+    description: '';
+    displayName: 'Value Items';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    description: Schema.Attribute.Text;
+    footer_icon: Schema.Attribute.Media<'images'>;
+    footer_text: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    image: Schema.Attribute.Media<'images'>;
+    primary_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
+export interface CareerValues extends Struct.ComponentSchema {
+  collectionName: 'components_career_values';
+  info: {
+    description: '';
+    displayName: 'Values';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    value_items: Schema.Attribute.Component<'career.value-items', true>;
+  };
+}
+
+export interface CareerWholeGang extends Struct.ComponentSchema {
+  collectionName: 'components_career_whole_gangs';
+  info: {
+    description: '';
+    displayName: 'Whole Gang';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    items: Schema.Attribute.Component<'common.flippable-card-items', true>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface CareerYoutubeBanner extends Struct.ComponentSchema {
+  collectionName: 'components_career_youtube_banners';
+  info: {
+    description: '';
+    displayName: 'Youtube Banner';
+  };
+  attributes: {
+    auto_play: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
+    bg_image: Schema.Attribute.Media<'images'>;
+    button_text: Schema.Attribute.String;
+    description: Schema.Attribute.Text;
+    thumbnail_image: Schema.Attribute.Media<'images'>;
+    title: Schema.Attribute.Text;
+    youtube_link: Schema.Attribute.Text;
+  };
+}
+
 export interface CertificatesCertificateItems extends Struct.ComponentSchema {
   collectionName: 'components_certificates_certificate_items';
   info: {
@@ -923,6 +1095,16 @@ declare module '@strapi/strapi' {
     export interface ComponentSchemas {
       'banner.banner-carousel': BannerBannerCarousel;
       'banner.single-banner': BannerSingleBanner;
+      'career.employee-images': CareerEmployeeImages;
+      'career.employee-photo-grid': CareerEmployeePhotoGrid;
+      'career.hiring-process': CareerHiringProcess;
+      'career.job-positions': CareerJobPositions;
+      'career.people-living-value-items': CareerPeopleLivingValueItems;
+      'career.people-living-values': CareerPeopleLivingValues;
+      'career.value-items': CareerValueItems;
+      'career.values': CareerValues;
+      'career.whole-gang': CareerWholeGang;
+      'career.youtube-banner': CareerYoutubeBanner;
       'certificates.certificate-items': CertificatesCertificateItems;
       'certificates.certificate-manager': CertificatesCertificateManager;
       'common.announcement-bar': CommonAnnouncementBar;
