@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_career_stop_the_lies",
+  "info": {
+    "displayName": "Stop the Lies"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "media_images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "media.icon"
+    }
+  }
+}

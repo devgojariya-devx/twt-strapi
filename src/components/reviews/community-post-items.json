@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_reviews_community_post_items",
+  "info": {
+    "displayName": "Community Post Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "thumbnail_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "likes_count": {
+      "type": "integer"
+    },
+    "comments_count": {
+      "type": "integer"
+    },
+    "shared_count": {
+      "type": "integer"
+    },
+    "comment_items": {
+      "displayName": "Community Comment Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "reviews.community-comment-items"
+    }
+  }
+}

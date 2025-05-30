@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_reviews_startup_fams",
+  "info": {
+    "displayName": "Startup Fam",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "title": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "fam_comment_items": {
+      "displayName": "Fam Comment Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "reviews.fam-comment-items"
+    }
+  }
+}

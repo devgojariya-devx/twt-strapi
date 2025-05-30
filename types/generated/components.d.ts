@@ -115,6 +115,23 @@ export interface CareerPeopleLivingValues extends Struct.ComponentSchema {
   };
 }
 
+export interface CareerStopTheLies extends Struct.ComponentSchema {
+  collectionName: 'components_career_stop_the_lies';
+  info: {
+    displayName: 'Stop the Lies';
+  };
+  attributes: {
+    media_images: Schema.Attribute.Component<'media.icon', true>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
 export interface CareerValueItems extends Struct.ComponentSchema {
   collectionName: 'components_career_value_items';
   info: {
@@ -1039,6 +1056,225 @@ export interface ReviewTemplatesVerifiedReviewsTemplate
   attributes: {};
 }
 
+export interface ReviewsCelebrityStars extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_celebrity_stars';
+  info: {
+    description: '';
+    displayName: 'Celebrity Stars';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    stars: Schema.Attribute.Component<'reviews.stars', true>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface ReviewsCommunityCommentItems extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_community_comment_items';
+  info: {
+    description: '';
+    displayName: 'Community Comment Items';
+  };
+  attributes: {
+    comment: Schema.Attribute.Text;
+    comment_platform: Schema.Attribute.Enumeration<
+      ['INSTAGRAM', 'TWITTER', 'LINKEDIN']
+    >;
+  };
+}
+
+export interface ReviewsCommunityPostItems extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_community_post_items';
+  info: {
+    description: '';
+    displayName: 'Community Post Items';
+  };
+  attributes: {
+    comment_items: Schema.Attribute.Component<
+      'reviews.community-comment-items',
+      true
+    >;
+    comments_count: Schema.Attribute.Integer;
+    likes_count: Schema.Attribute.Integer;
+    shared_count: Schema.Attribute.Integer;
+    thumbnail_image: Schema.Attribute.Media<'images'>;
+  };
+}
+
+export interface ReviewsContentCommentItems extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_content_comment_items';
+  info: {
+    displayName: 'Content Comment Items';
+  };
+  attributes: {
+    comment: Schema.Attribute.Text;
+    username: Schema.Attribute.String;
+  };
+}
+
+export interface ReviewsContentItems extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_content_items';
+  info: {
+    description: '';
+    displayName: 'Content Items';
+  };
+  attributes: {
+    comments: Schema.Attribute.Component<'reviews.content-comment-items', true>;
+    ratings: Schema.Attribute.Text;
+    read_more_comment_link: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+    youtube_link: Schema.Attribute.Text;
+  };
+}
+
+export interface ReviewsFamCommentItems extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_fam_comment_items';
+  info: {
+    description: '';
+    displayName: 'Fam Comment Items';
+  };
+  attributes: {
+    company_logo: Schema.Attribute.Media<'images'>;
+    fam_comment: Schema.Attribute.Text;
+    fam_designation: Schema.Attribute.String;
+    fam_image: Schema.Attribute.Media<'images'>;
+    fam_name: Schema.Attribute.String;
+  };
+}
+
+export interface ReviewsGangItems extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_gang_items';
+  info: {
+    description: '';
+    displayName: 'Gang Items';
+  };
+  attributes: {
+    platform_name: Schema.Attribute.String;
+    thumbnail_image: Schema.Attribute.Media<'images'>;
+    total_followers: Schema.Attribute.String;
+  };
+}
+
+export interface ReviewsInfluencerTruth extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_influencer_truths';
+  info: {
+    description: '';
+    displayName: 'Influencer Truth';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    desktop_bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    desktop_description_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    desktop_title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    mobile_bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    mobile_description_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    mobile_text_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.Text;
+    youtube_link: Schema.Attribute.Component<'common.social-media', false>;
+  };
+}
+
+export interface ReviewsJoinTheGang extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_join_the_gangs';
+  info: {
+    description: '';
+    displayName: 'Join The Gang';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    items: Schema.Attribute.Component<'reviews.gang-items', true>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface ReviewsLoveForContent extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_love_for_contents';
+  info: {
+    description: '';
+    displayName: 'Love For Content';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    content_items: Schema.Attribute.Component<'reviews.content-items', true>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface ReviewsLoveWall extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_love_walls';
+  info: {
+    description: '';
+    displayName: 'Love Wall';
+  };
+  attributes: {
+    bg_image: Schema.Attribute.Media<'images'>;
+    image: Schema.Attribute.Media<'images'>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface ReviewsOurCommunity extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_our_communities';
+  info: {
+    description: '';
+    displayName: 'Our Community';
+  };
+  attributes: {
+    bg_image: Schema.Attribute.Media<'images'>;
+    community_post_items: Schema.Attribute.Component<
+      'reviews.community-post-items',
+      true
+    >;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface ReviewsPressQuoteItems extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_press_quote_items';
+  info: {
+    displayName: 'Press Quote Items';
+  };
+  attributes: {
+    press_logo: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    quote: Schema.Attribute.Text;
+  };
+}
+
 export interface ReviewsRealPeopleReviews extends Struct.ComponentSchema {
   collectionName: 'components_reviews_real_people_reviews';
   info: {
@@ -1051,6 +1287,96 @@ export interface ReviewsRealPeopleReviews extends Struct.ComponentSchema {
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<true>;
     title: Schema.Attribute.Text;
+  };
+}
+
+export interface ReviewsStars extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_stars';
+  info: {
+    displayName: 'Stars';
+  };
+  attributes: {
+    star_image: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    star_name: Schema.Attribute.String;
+    star_post: Schema.Attribute.Media<'images'>;
+  };
+}
+
+export interface ReviewsStartupFam extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_startup_fams';
+  info: {
+    description: '';
+    displayName: 'Startup Fam';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    fam_comment_items: Schema.Attribute.Component<
+      'reviews.fam-comment-items',
+      true
+    >;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface ReviewsStopThePress extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_stop_the_presses';
+  info: {
+    description: '';
+    displayName: 'Stop the Press';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    bottom_icon: Schema.Attribute.Media<'images'>;
+    press_quotes: Schema.Attribute.Component<'reviews.press-quote-items', true>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface ReviewsTruthSayerItems extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_truth_sayer_items';
+  info: {
+    displayName: 'Truth Sayer Items';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    name: Schema.Attribute.String;
+    username: Schema.Attribute.String;
+  };
+}
+
+export interface ReviewsTruthSayers extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_truth_sayers';
+  info: {
+    description: '';
+    displayName: 'Truth Sayers';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    items: Schema.Attribute.Component<'reviews.truth-sayer-items', true>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
   };
 }
 
@@ -1101,6 +1427,7 @@ declare module '@strapi/strapi' {
       'career.job-positions': CareerJobPositions;
       'career.people-living-value-items': CareerPeopleLivingValueItems;
       'career.people-living-values': CareerPeopleLivingValues;
+      'career.stop-the-lies': CareerStopTheLies;
       'career.value-items': CareerValueItems;
       'career.values': CareerValues;
       'career.whole-gang': CareerWholeGang;
@@ -1169,7 +1496,25 @@ declare module '@strapi/strapi' {
       'refer.refer-and-earn-thank-you-page': ReferReferAndEarnThankYouPage;
       'review-templates.real-people-reviews-template': ReviewTemplatesRealPeopleReviewsTemplate;
       'review-templates.verified-reviews-template': ReviewTemplatesVerifiedReviewsTemplate;
+      'reviews.celebrity-stars': ReviewsCelebrityStars;
+      'reviews.community-comment-items': ReviewsCommunityCommentItems;
+      'reviews.community-post-items': ReviewsCommunityPostItems;
+      'reviews.content-comment-items': ReviewsContentCommentItems;
+      'reviews.content-items': ReviewsContentItems;
+      'reviews.fam-comment-items': ReviewsFamCommentItems;
+      'reviews.gang-items': ReviewsGangItems;
+      'reviews.influencer-truth': ReviewsInfluencerTruth;
+      'reviews.join-the-gang': ReviewsJoinTheGang;
+      'reviews.love-for-content': ReviewsLoveForContent;
+      'reviews.love-wall': ReviewsLoveWall;
+      'reviews.our-community': ReviewsOurCommunity;
+      'reviews.press-quote-items': ReviewsPressQuoteItems;
       'reviews.real-people-reviews': ReviewsRealPeopleReviews;
+      'reviews.stars': ReviewsStars;
+      'reviews.startup-fam': ReviewsStartupFam;
+      'reviews.stop-the-press': ReviewsStopThePress;
+      'reviews.truth-sayer-items': ReviewsTruthSayerItems;
+      'reviews.truth-sayers': ReviewsTruthSayers;
       'search.search-keywords': SearchSearchKeywords;
       'search.search-upsell-collections': SearchSearchUpsellCollections;
     }

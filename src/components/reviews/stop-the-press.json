@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_reviews_stop_the_presses",
+  "info": {
+    "displayName": "Stop the Press",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "press_quotes": {
+      "displayName": "Press Quote Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "reviews.press-quote-items"
+    },
+    "bottom_icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

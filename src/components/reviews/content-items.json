@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_reviews_content_items",
+  "info": {
+    "displayName": "Content Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "youtube_link": {
+      "type": "text"
+    },
+    "title": {
+      "type": "text"
+    },
+    "ratings": {
+      "type": "text"
+    },
+    "comments": {
+      "displayName": "Content Comment Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "reviews.content-comment-items"
+    },
+    "read_more_comment_link": {
+      "type": "text"
+    }
+  }
+}
