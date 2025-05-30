@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_refer_refer_and_earn_forms",
+  "info": {
+    "displayName": "Refer & Earn Form"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "title": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_pdp_delivery_options",
+  "info": {
+    "displayName": "Delivery Options",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

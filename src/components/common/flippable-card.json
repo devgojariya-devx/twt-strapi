@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_common_flippable_cards",
+  "info": {
+    "displayName": "Flippable Card",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "flippable_card_items": {
+      "displayName": "Flippable Card Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "common.flippable-card-items"
+    }
+  }
+}

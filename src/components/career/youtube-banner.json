@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_career_youtube_banners",
+  "info": {
+    "displayName": "Youtube Banner",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "bg_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "youtube_link": {
+      "type": "text"
+    },
+    "thumbnail_image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "auto_play": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

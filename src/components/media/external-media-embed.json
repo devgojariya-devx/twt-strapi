@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_media_external_media_embeds",
+  "info": {
+    "displayName": "External Media Embed",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "thumbnail_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "action_link": {
+      "type": "text"
+    }
+  }
+}

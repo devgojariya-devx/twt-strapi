@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_fa_qs_faq_items",
+  "info": {
+    "displayName": "FAQ Items"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "text"
+    },
+    "answer": {
+      "type": "text"
+    }
+  }
+}

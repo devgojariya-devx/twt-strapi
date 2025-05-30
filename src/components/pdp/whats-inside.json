@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_pdp_whats_insides",
+  "info": {
+    "displayName": "Whats Inside",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "show_component": {
+      "type": "boolean"
+    },
+    "whats_inside_details": {
+      "displayName": "Whats Inside Details",
+      "type": "component",
+      "repeatable": true,
+      "component": "pdp.whats-inside-details"
+    }
+  }
+}

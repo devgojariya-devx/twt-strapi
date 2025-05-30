@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_contact_us_contact_infos",
+  "info": {
+    "displayName": "Contact Info"
+  },
+  "options": {},
+  "attributes": {
+    "contact_info_items": {
+      "displayName": "Contact Info Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "contact-us.contact-info-items"
+    }
+  }
+}

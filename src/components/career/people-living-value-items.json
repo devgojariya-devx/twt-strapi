@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_career_people_living_value_items",
+  "info": {
+    "displayName": "People Living Value Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "people_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description": {
+      "type": "text"
+    },
+    "footer_text": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "footer_icon": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

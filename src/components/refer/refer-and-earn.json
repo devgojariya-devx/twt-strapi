@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_refer_refer_and_earns",
+  "info": {
+    "displayName": "Refer & Earn",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "form": {
+      "displayName": "Refer & Earn Form",
+      "type": "component",
+      "repeatable": false,
+      "component": "refer.refer-and-earn-form"
+    },
+    "on_submit": {
+      "displayName": "Refer & Earn Thank you Page",
+      "type": "component",
+      "repeatable": false,
+      "component": "refer.refer-and-earn-thank-you-page"
+    }
+  }
+}

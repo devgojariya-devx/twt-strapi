@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_pdp_why_sections",
+  "info": {
+    "displayName": "Why Section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "primary_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    },
+    "description": {
+      "type": "text"
+    },
+    "title": {
+      "type": "text"
+    },
+    "image_carousels": {
+      "type": "component",
+      "repeatable": false,
+      "component": "banner.banner-carousel"
+    },
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

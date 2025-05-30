@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_banner_single_banners",
+  "info": {
+    "displayName": "Single Banner",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "web": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ]
+    },
+    "mobile": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "action_link": {
+      "type": "text"
+    }
+  }
+}

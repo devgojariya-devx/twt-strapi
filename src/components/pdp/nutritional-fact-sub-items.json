@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_pdp_nutritional_fact_sub_items",
+  "info": {
+    "displayName": "Nutritional Fact Sub Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "key": {
+      "type": "text"
+    },
+    "value": {
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_fa_qs_fa_qs",
+  "info": {
+    "displayName": "FAQs",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "faq_items": {
+      "displayName": "FAQ Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "faqs.faq-items"
+    },
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "show_component": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

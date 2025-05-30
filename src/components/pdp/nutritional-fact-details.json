@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_pdp_nutritional_fact_details",
+  "info": {
+    "displayName": "Nutritional Fact Details",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "nutritional_fact_items": {
+      "displayName": "nutritional_fact_items",
+      "type": "component",
+      "repeatable": true,
+      "component": "pdp.nutritional-fact-items"
+    }
+  }
+}

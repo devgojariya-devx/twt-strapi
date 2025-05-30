@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_elements_key_values",
+  "info": {
+    "displayName": "Key-Value",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "key": {
+      "type": "text"
+    },
+    "value": {
+      "type": "text"
+    }
+  }
+}

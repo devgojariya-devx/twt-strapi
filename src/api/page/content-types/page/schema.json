@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "Pages",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "handle": {
+      "type": "string",
+      "unique": true,
+      "required": true
+    },
+    "page_type": {
+      "type": "enumeration",
+      "enum": [
+        "PAGE",
+        "INDEX",
+        "COLLECTION",
+        "PRODUCT"
+      ],
+      "required": true
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "banner.single-banner",
+        "banner.banner-carousel",
+        "common.marquee",
+        "elements.html-editor",
+        "contact-us.contact-us-page",
+        "elements.header",
+        "media.external-media-embed",
+        "refer.refer-and-earn",
+        "career.employee-photo-grid"
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_contact_us_working_hours",
+  "info": {
+    "displayName": "Working Hours",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "comment": {
+      "type": "text"
+    }
+  }
+}

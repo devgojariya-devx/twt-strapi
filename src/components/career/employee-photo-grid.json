@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_career_employee_photo_grids",
+  "info": {
+    "displayName": "Employee Photo Grid",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "images": {
+      "displayName": "Employee Images",
+      "type": "component",
+      "repeatable": true,
+      "component": "career.employee-images"
+    }
+  }
+}
