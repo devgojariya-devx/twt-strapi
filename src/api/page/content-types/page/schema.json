@@ -4,7 +4,7 @@
   "info": {
     "singularName": "page",
     "pluralName": "pages",
-    "displayName": "Pages",
+    "displayName": "Homepage + Static Pages",
     "description": ""
   },
   "options": {
@@ -20,9 +20,7 @@
       "type": "enumeration",
       "enum": [
         "PAGE",
-        "INDEX",
-        "COLLECTION",
-        "PRODUCT"
+        "INDEX"
       ],
       "required": true
     },

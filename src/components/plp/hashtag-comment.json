@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_plp_hashtag_comments",
+  "info": {
+    "displayName": "Hashtag Comment"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    }
+  }
+}

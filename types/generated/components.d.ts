@@ -817,7 +817,7 @@ export interface PdpKeyFeatures extends Struct.ComponentSchema {
   attributes: {
     key_feature_items: Schema.Attribute.Component<
       'common.flippable-card',
-      true
+      false
     >;
     show_component: Schema.Attribute.Boolean &
       Schema.Attribute.Required &
@@ -981,6 +981,54 @@ export interface PdpWhySection extends Struct.ComponentSchema {
     show_component: Schema.Attribute.Boolean &
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<true>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpBorderlessProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_borderless_product_listings';
+  info: {
+    description: '';
+    displayName: 'Borderless Product Listing';
+  };
+  attributes: {
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+  };
+}
+
+export interface PlpHashtagComment extends Struct.ComponentSchema {
+  collectionName: 'components_plp_hashtag_comments';
+  info: {
+    displayName: 'Hashtag Comment';
+  };
+  attributes: {
+    text: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpLongDescription extends Struct.ComponentSchema {
+  collectionName: 'components_plp_long_descriptions';
+  info: {
+    description: '';
+    displayName: 'Long Description';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpSachetBanner extends Struct.ComponentSchema {
+  collectionName: 'components_plp_sachet_banners';
+  info: {
+    description: '';
+    displayName: 'Sachet Banner';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    description: Schema.Attribute.Text;
+    image: Schema.Attribute.Media<'images'>;
+    product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
     title: Schema.Attribute.Text;
   };
 }
@@ -1282,7 +1330,7 @@ export interface ReviewsRealPeopleReviews extends Struct.ComponentSchema {
     displayName: 'Real People Reviews';
   };
   attributes: {
-    review_items: Schema.Attribute.Component<'common.flippable-card', true>;
+    review_items: Schema.Attribute.Component<'common.flippable-card', false>;
     show_component: Schema.Attribute.Boolean &
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<true>;
@@ -1491,6 +1539,10 @@ declare module '@strapi/strapi' {
       'pdp.whats-inside': PdpWhatsInside;
       'pdp.whats-inside-details': PdpWhatsInsideDetails;
       'pdp.why-section': PdpWhySection;
+      'plp.borderless-product-listing': PlpBorderlessProductListing;
+      'plp.hashtag-comment': PlpHashtagComment;
+      'plp.long-description': PlpLongDescription;
+      'plp.sachet-banner': PlpSachetBanner;
       'refer.refer-and-earn': ReferReferAndEarn;
       'refer.refer-and-earn-form': ReferReferAndEarnForm;
       'refer.refer-and-earn-thank-you-page': ReferReferAndEarnThankYouPage;
