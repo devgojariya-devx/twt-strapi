@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_media_image_or_videos",
+  "info": {
+    "displayName": "Image Or Video",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "web": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "videos"
+      ]
+    },
+    "mobile": {
+      "allowedTypes": [
+        "images",
+        "videos"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}
