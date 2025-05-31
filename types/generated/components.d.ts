@@ -11,6 +11,27 @@ export interface BannerBannerCarousel extends Struct.ComponentSchema {
   };
 }
 
+export interface BannerBannerWithTitle extends Struct.ComponentSchema {
+  collectionName: 'components_banner_banner_with_titles';
+  info: {
+    description: '';
+    displayName: 'Banner with Title';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    image: Schema.Attribute.Component<'media.image', false>;
+    show_on: Schema.Attribute.Enumeration<['WEB', 'MOBILE', 'BOTH']> &
+      Schema.Attribute.DefaultTo<'BOTH'>;
+    subtitle: Schema.Attribute.Text;
+    subtitle_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
 export interface BannerSingleBanner extends Struct.ComponentSchema {
   collectionName: 'components_banner_single_banners';
   info: {
@@ -475,12 +496,12 @@ export interface ElementsButton extends Struct.ComponentSchema {
     displayName: 'Button';
   };
   attributes: {
+    action_link: Schema.Attribute.Text;
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    link: Schema.Attribute.Text;
-    text_color: Schema.Attribute.String &
-      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -669,6 +690,18 @@ export interface MediaImage extends Struct.ComponentSchema {
   attributes: {
     mobile: Schema.Attribute.Media<'images' | 'files'>;
     web: Schema.Attribute.Media<'images' | 'files'>;
+  };
+}
+
+export interface MediaImageOrVideo extends Struct.ComponentSchema {
+  collectionName: 'components_media_image_or_videos';
+  info: {
+    description: '';
+    displayName: 'Image Or Video';
+  };
+  attributes: {
+    mobile: Schema.Attribute.Media<'images' | 'videos'>;
+    web: Schema.Attribute.Media<'images' | 'videos'>;
   };
 }
 
@@ -985,6 +1018,19 @@ export interface PdpWhySection extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpBadaamProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_badaam_product_listings';
+  info: {
+    displayName: 'Badaam Product Listing';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface PlpBorderlessProductListing extends Struct.ComponentSchema {
   collectionName: 'components_plp_borderless_product_listings';
   info: {
@@ -992,7 +1038,24 @@ export interface PlpBorderlessProductListing extends Struct.ComponentSchema {
     displayName: 'Borderless Product Listing';
   };
   attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface PlpDarkChocolateProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_dark_chocolate_product_listings';
+  info: {
+    description: '';
+    displayName: 'Dark Chocolate Product Listing';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -1017,6 +1080,45 @@ export interface PlpLongDescription extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpMilkChocolateProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_milk_chocolate_product_listings';
+  info: {
+    description: '';
+    displayName: 'Milk Chocolate Product Listing';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpProcessImages extends Struct.ComponentSchema {
+  collectionName: 'components_plp_process_images';
+  info: {
+    description: '';
+    displayName: 'Process Images';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    images: Schema.Attribute.Component<'media.icon', true>;
+    subtitle: Schema.Attribute.Text;
+    subtitle_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
 export interface PlpSachetBanner extends Struct.ComponentSchema {
   collectionName: 'components_plp_sachet_banners';
   info: {
@@ -1029,6 +1131,24 @@ export interface PlpSachetBanner extends Struct.ComponentSchema {
     description: Schema.Attribute.Text;
     image: Schema.Attribute.Media<'images'>;
     product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpShopChocolate extends Struct.ComponentSchema {
+  collectionName: 'components_plp_shop_chocolates';
+  info: {
+    description: '';
+    displayName: 'Shop Chocolate';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    button: Schema.Attribute.Component<'elements.button', false>;
+    images: Schema.Attribute.Component<'media.icon', true>;
+    primary_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
   };
 }
@@ -1218,12 +1338,6 @@ export interface ReviewsInfluencerTruth extends Struct.ComponentSchema {
   };
   attributes: {
     description: Schema.Attribute.Text;
-    desktop_bg_color: Schema.Attribute.String &
-      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    desktop_description_color: Schema.Attribute.String &
-      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    desktop_title_color: Schema.Attribute.String &
-      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     mobile_bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     mobile_description_color: Schema.Attribute.String &
@@ -1231,6 +1345,12 @@ export interface ReviewsInfluencerTruth extends Struct.ComponentSchema {
     mobile_text_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     title: Schema.Attribute.Text;
+    web_bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    web_description_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    web_title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     youtube_link: Schema.Attribute.Component<'common.social-media', false>;
   };
 }
@@ -1468,6 +1588,7 @@ declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
       'banner.banner-carousel': BannerBannerCarousel;
+      'banner.banner-with-title': BannerBannerWithTitle;
       'banner.single-banner': BannerSingleBanner;
       'career.employee-images': CareerEmployeeImages;
       'career.employee-photo-grid': CareerEmployeePhotoGrid;
@@ -1515,6 +1636,7 @@ declare module '@strapi/strapi' {
       'media.external-media-embed': MediaExternalMediaEmbed;
       'media.icon': MediaIcon;
       'media.image': MediaImage;
+      'media.image-or-video': MediaImageOrVideo;
       'pdp-templates.certificate-banner-template': PdpTemplatesCertificateBannerTemplate;
       'pdp-templates.got-a-question-template': PdpTemplatesGotAQuestionTemplate;
       'pdp-templates.ingredient-details-template': PdpTemplatesIngredientDetailsTemplate;
@@ -1539,10 +1661,15 @@ declare module '@strapi/strapi' {
       'pdp.whats-inside': PdpWhatsInside;
       'pdp.whats-inside-details': PdpWhatsInsideDetails;
       'pdp.why-section': PdpWhySection;
+      'plp.badaam-product-listing': PlpBadaamProductListing;
       'plp.borderless-product-listing': PlpBorderlessProductListing;
+      'plp.dark-chocolate-product-listing': PlpDarkChocolateProductListing;
       'plp.hashtag-comment': PlpHashtagComment;
       'plp.long-description': PlpLongDescription;
+      'plp.milk-chocolate-product-listing': PlpMilkChocolateProductListing;
+      'plp.process-images': PlpProcessImages;
       'plp.sachet-banner': PlpSachetBanner;
+      'plp.shop-chocolate': PlpShopChocolate;
       'refer.refer-and-earn': ReferReferAndEarn;
       'refer.refer-and-earn-form': ReferReferAndEarnForm;
       'refer.refer-and-earn-thank-you-page': ReferReferAndEarnThankYouPage;

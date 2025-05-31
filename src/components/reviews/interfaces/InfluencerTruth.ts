@@ -9,22 +9,22 @@ export interface InfluencerTruth {
   description?: string;
   youtube_link?: SocialMedia;
   mobile_bg_color?: any;
-  desktop_bg_color?: any;
+  web_bg_color?: any;
   mobile_text_color?: any;
   mobile_description_color?: any;
-  desktop_title_color?: any;
-  desktop_description_color?: any;
+  web_title_color?: any;
+  web_description_color?: any;
 }
 export interface InfluencerTruth_Plain {
   title?: string;
   description?: string;
   youtube_link?: SocialMedia_Plain;
   mobile_bg_color?: any;
-  desktop_bg_color?: any;
+  web_bg_color?: any;
   mobile_text_color?: any;
   mobile_description_color?: any;
-  desktop_title_color?: any;
-  desktop_description_color?: any;
+  web_title_color?: any;
+  web_description_color?: any;
 }
 
 export interface InfluencerTruth_NoRelations {
@@ -32,10 +32,10 @@ export interface InfluencerTruth_NoRelations {
   description?: string;
   youtube_link?: SocialMedia_NoRelations;
   mobile_bg_color?: any;
-  desktop_bg_color?: any;
+  web_bg_color?: any;
   mobile_text_color?: any;
   mobile_description_color?: any;
-  desktop_title_color?: any;
-  desktop_description_color?: any;
+  web_title_color?: any;
+  web_description_color?: any;
 }
 

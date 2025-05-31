@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_plp_shop_chocolates",
+  "info": {
+    "displayName": "Shop Chocolate",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "primary_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.button"
+    },
+    "images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "media.icon"
+    }
+  }
+}
