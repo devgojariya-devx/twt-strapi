@@ -3,20 +3,20 @@
 export interface Button {
   title?: string;
   bg_color?: any;
-  link?: string;
-  text_color?: any;
+  action_link?: string;
+  title_color?: any;
 }
 export interface Button_Plain {
   title?: string;
   bg_color?: any;
-  link?: string;
-  text_color?: any;
+  action_link?: string;
+  title_color?: any;
 }
 
 export interface Button_NoRelations {
   title?: string;
   bg_color?: any;
-  link?: string;
-  text_color?: any;
+  action_link?: string;
+  title_color?: any;
 }
 

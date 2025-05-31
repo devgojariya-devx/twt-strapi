@@ -496,12 +496,12 @@ export interface ElementsButton extends Struct.ComponentSchema {
     displayName: 'Button';
   };
   attributes: {
+    action_link: Schema.Attribute.Text;
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    link: Schema.Attribute.Text;
-    text_color: Schema.Attribute.String &
-      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -1018,6 +1018,19 @@ export interface PdpWhySection extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpBadaamProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_badaam_product_listings';
+  info: {
+    displayName: 'Badaam Product Listing';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface PlpBorderlessProductListing extends Struct.ComponentSchema {
   collectionName: 'components_plp_borderless_product_listings';
   info: {
@@ -1118,6 +1131,24 @@ export interface PlpSachetBanner extends Struct.ComponentSchema {
     description: Schema.Attribute.Text;
     image: Schema.Attribute.Media<'images'>;
     product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpShopChocolate extends Struct.ComponentSchema {
+  collectionName: 'components_plp_shop_chocolates';
+  info: {
+    description: '';
+    displayName: 'Shop Chocolate';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    button: Schema.Attribute.Component<'elements.button', false>;
+    images: Schema.Attribute.Component<'media.icon', true>;
+    primary_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
   };
 }
@@ -1630,6 +1661,7 @@ declare module '@strapi/strapi' {
       'pdp.whats-inside': PdpWhatsInside;
       'pdp.whats-inside-details': PdpWhatsInsideDetails;
       'pdp.why-section': PdpWhySection;
+      'plp.badaam-product-listing': PlpBadaamProductListing;
       'plp.borderless-product-listing': PlpBorderlessProductListing;
       'plp.dark-chocolate-product-listing': PlpDarkChocolateProductListing;
       'plp.hashtag-comment': PlpHashtagComment;
@@ -1637,6 +1669,7 @@ declare module '@strapi/strapi' {
       'plp.milk-chocolate-product-listing': PlpMilkChocolateProductListing;
       'plp.process-images': PlpProcessImages;
       'plp.sachet-banner': PlpSachetBanner;
+      'plp.shop-chocolate': PlpShopChocolate;
       'refer.refer-and-earn': ReferReferAndEarn;
       'refer.refer-and-earn-form': ReferReferAndEarnForm;
       'refer.refer-and-earn-thank-you-page': ReferReferAndEarnThankYouPage;
