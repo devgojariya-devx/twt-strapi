@@ -9,18 +9,15 @@ import { SingleBanner_NoRelations } from '../../banner/interfaces/SingleBanner';
 
 export interface CertificateManager {
   bg_image?: Image;
-  show_component: boolean;
   certificate_items: SingleBanner[];
 }
 export interface CertificateManager_Plain {
   bg_image?: Image_Plain;
-  show_component: boolean;
   certificate_items: SingleBanner_Plain[];
 }
 
 export interface CertificateManager_NoRelations {
   bg_image?: Image_NoRelations;
-  show_component: boolean;
   certificate_items: SingleBanner_NoRelations[];
 }
 

@@ -7,17 +7,14 @@ import { FlippableCard_NoRelations } from '../../common/interfaces/FlippableCard
 export interface RealPeopleReviews {
   review_items?: FlippableCard;
   title?: string;
-  show_component: boolean;
 }
 export interface RealPeopleReviews_Plain {
   review_items?: FlippableCard_Plain;
   title?: string;
-  show_component: boolean;
 }
 
 export interface RealPeopleReviews_NoRelations {
   review_items?: FlippableCard_NoRelations;
   title?: string;
-  show_component: boolean;
 }
 

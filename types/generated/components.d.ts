@@ -255,9 +255,6 @@ export interface CertificatesCertificateManager extends Struct.ComponentSchema {
   attributes: {
     bg_image: Schema.Attribute.Component<'media.image', false>;
     certificate_items: Schema.Attribute.Component<'banner.single-banner', true>;
-    show_component: Schema.Attribute.Boolean &
-      Schema.Attribute.Required &
-      Schema.Attribute.DefaultTo<true>;
   };
 }
 
@@ -1451,9 +1448,6 @@ export interface ReviewsRealPeopleReviews extends Struct.ComponentSchema {
   };
   attributes: {
     review_items: Schema.Attribute.Component<'common.flippable-card', false>;
-    show_component: Schema.Attribute.Boolean &
-      Schema.Attribute.Required &
-      Schema.Attribute.DefaultTo<true>;
     title: Schema.Attribute.Text;
   };
 }

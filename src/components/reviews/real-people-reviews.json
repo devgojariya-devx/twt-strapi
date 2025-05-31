@@ -13,11 +13,6 @@
     },
     "title": {
       "type": "text"
-    },
-    "show_component": {
-      "type": "boolean",
-      "default": true,
-      "required": true
     }
   }
 }

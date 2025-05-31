@@ -11,11 +11,6 @@
       "repeatable": false,
       "component": "media.image"
     },
-    "show_component": {
-      "type": "boolean",
-      "default": true,
-      "required": true
-    },
     "certificate_items": {
       "type": "component",
       "repeatable": true,
