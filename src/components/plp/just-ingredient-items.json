@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_plp_just_ingredient_items",
+  "info": {
+    "displayName": "Just Ingredient Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "primary_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "title": {
+      "type": "text"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "ingredient_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.key-value"
+    }
+  }
+}

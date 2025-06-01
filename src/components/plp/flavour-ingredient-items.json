@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_plp_flavour_ingredient_items",
+  "info": {
+    "displayName": "Flavour Ingredient Items"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "percent": {
+      "type": "decimal"
+    },
+    "description": {
+      "type": "text"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    }
+  }
+}

@@ -20,6 +20,7 @@ export interface BannerBannerWithTitle extends Struct.ComponentSchema {
   attributes: {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    bg_image: Schema.Attribute.Media<'images'>;
     image: Schema.Attribute.Component<'media.image', false>;
     show_on: Schema.Attribute.Enumeration<['WEB', 'MOBILE', 'BOTH']> &
       Schema.Attribute.DefaultTo<'BOTH'>;
@@ -29,6 +30,20 @@ export interface BannerBannerWithTitle extends Struct.ComponentSchema {
     title: Schema.Attribute.Text;
     title_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
+export interface BannerProteinBanner extends Struct.ComponentSchema {
+  collectionName: 'components_banner_protein_banners';
+  info: {
+    description: '';
+    displayName: 'Protein Banner';
+  };
+  attributes: {
+    bg_image: Schema.Attribute.Component<'media.image', false>;
+    image: Schema.Attribute.Component<'media.image', false>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -1056,6 +1071,56 @@ export interface PlpDarkChocolateProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpFlavourIngredientItems extends Struct.ComponentSchema {
+  collectionName: 'components_plp_flavour_ingredient_items';
+  info: {
+    displayName: 'Flavour Ingredient Items';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    image: Schema.Attribute.Component<'media.icon', false>;
+    percent: Schema.Attribute.Decimal;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpFlavourItems extends Struct.ComponentSchema {
+  collectionName: 'components_plp_flavour_items';
+  info: {
+    description: '';
+    displayName: 'Flavour Items';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    button: Schema.Attribute.Component<'elements.button', false>;
+    flavour_product_item: Schema.Attribute.Component<
+      'plp.flavour-product-item',
+      false
+    >;
+    ingredient_items: Schema.Attribute.Component<
+      'plp.flavour-ingredient-items',
+      true
+    >;
+    title: Schema.Attribute.Text;
+    title_icon: Schema.Attribute.Component<'media.icon', false>;
+  };
+}
+
+export interface PlpFlavourProductItem extends Struct.ComponentSchema {
+  collectionName: 'components_plp_flavour_product_items';
+  info: {
+    description: '';
+    displayName: 'Flavour Product Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    image: Schema.Attribute.Component<'media.icon', false>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface PlpHashtagComment extends Struct.ComponentSchema {
   collectionName: 'components_plp_hashtag_comments';
   info: {
@@ -1063,6 +1128,51 @@ export interface PlpHashtagComment extends Struct.ComponentSchema {
   };
   attributes: {
     text: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpIndulgentFlavours extends Struct.ComponentSchema {
+  collectionName: 'components_plp_indulgent_flavours';
+  info: {
+    description: '';
+    displayName: 'Indulgent Flavours';
+  };
+  attributes: {
+    flavour_items: Schema.Attribute.Component<'plp.flavour-items', true>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpJustIngredientItems extends Struct.ComponentSchema {
+  collectionName: 'components_plp_just_ingredient_items';
+  info: {
+    description: '';
+    displayName: 'Just Ingredient Items';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    image: Schema.Attribute.Component<'media.icon', false>;
+    ingredient_items: Schema.Attribute.Component<'elements.key-value', true>;
+    primary_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpJustIngredients extends Struct.ComponentSchema {
+  collectionName: 'components_plp_just_ingredients';
+  info: {
+    description: '';
+    displayName: 'Just Ingredients';
+  };
+  attributes: {
+    just_ingredient_items: Schema.Attribute.Component<
+      'plp.just-ingredient-items',
+      true
+    >;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -1091,6 +1201,49 @@ export interface PlpMilkChocolateProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpNothingToHide extends Struct.ComponentSchema {
+  collectionName: 'components_plp_nothing_to_hides';
+  info: {
+    description: '';
+    displayName: 'Nothing To Hide';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.Text;
+    youtube_link: Schema.Attribute.Component<
+      'media.external-media-embed',
+      false
+    >;
+  };
+}
+
+export interface PlpPickYourProtein extends Struct.ComponentSchema {
+  collectionName: 'components_plp_pick_your_proteins';
+  info: {
+    displayName: 'Pick Your Protein';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    protein_items: Schema.Attribute.Component<
+      'plp.pick-your-protein-items',
+      true
+    >;
+  };
+}
+
+export interface PlpPickYourProteinItems extends Struct.ComponentSchema {
+  collectionName: 'components_plp_pick_your_protein_items';
+  info: {
+    displayName: 'Pick Your Protein Items';
+  };
+  attributes: {
+    action_link: Schema.Attribute.Text;
+    image: Schema.Attribute.Component<'media.image', false>;
+  };
+}
+
 export interface PlpProcessImages extends Struct.ComponentSchema {
   collectionName: 'components_plp_process_images';
   info: {
@@ -1113,6 +1266,67 @@ export interface PlpProcessImages extends Struct.ComponentSchema {
       >;
     title_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
+export interface PlpProteinBarProProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_protein_bar_pro_product_listings';
+  info: {
+    description: '';
+    displayName: 'Protein Bar Pro Product Listing';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpProteinPowderProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_protein_powder_product_listings';
+  info: {
+    description: '';
+    displayName: 'Protein Powder Product Listing';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpRealPeopleRealReviewComments
+  extends Struct.ComponentSchema {
+  collectionName: 'components_plp_real_people_real_review_comments';
+  info: {
+    description: '';
+    displayName: 'Real People Real Review Comments';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    comment_items: Schema.Attribute.Component<'plp.review-comment-items', true>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpReviewCommentItems extends Struct.ComponentSchema {
+  collectionName: 'components_plp_review_comment_items';
+  info: {
+    displayName: 'Review Comment Items';
+  };
+  attributes: {
+    comment: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    name: Schema.Attribute.String;
+    ratings: Schema.Attribute.Decimal;
   };
 }
 
@@ -1147,6 +1361,17 @@ export interface PlpShopChocolate extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpTwoSidedProductBanner extends Struct.ComponentSchema {
+  collectionName: 'components_plp_two_sided_product_banners';
+  info: {
+    displayName: 'Two Sided Product Banner';
+  };
+  attributes: {
+    banner_1: Schema.Attribute.Component<'banner.single-banner', false>;
+    banner_2: Schema.Attribute.Component<'banner.single-banner', false>;
   };
 }
 
@@ -1583,6 +1808,7 @@ declare module '@strapi/strapi' {
     export interface ComponentSchemas {
       'banner.banner-carousel': BannerBannerCarousel;
       'banner.banner-with-title': BannerBannerWithTitle;
+      'banner.protein-banner': BannerProteinBanner;
       'banner.single-banner': BannerSingleBanner;
       'career.employee-images': CareerEmployeeImages;
       'career.employee-photo-grid': CareerEmployeePhotoGrid;
@@ -1658,12 +1884,26 @@ declare module '@strapi/strapi' {
       'plp.badaam-product-listing': PlpBadaamProductListing;
       'plp.borderless-product-listing': PlpBorderlessProductListing;
       'plp.dark-chocolate-product-listing': PlpDarkChocolateProductListing;
+      'plp.flavour-ingredient-items': PlpFlavourIngredientItems;
+      'plp.flavour-items': PlpFlavourItems;
+      'plp.flavour-product-item': PlpFlavourProductItem;
       'plp.hashtag-comment': PlpHashtagComment;
+      'plp.indulgent-flavours': PlpIndulgentFlavours;
+      'plp.just-ingredient-items': PlpJustIngredientItems;
+      'plp.just-ingredients': PlpJustIngredients;
       'plp.long-description': PlpLongDescription;
       'plp.milk-chocolate-product-listing': PlpMilkChocolateProductListing;
+      'plp.nothing-to-hide': PlpNothingToHide;
+      'plp.pick-your-protein': PlpPickYourProtein;
+      'plp.pick-your-protein-items': PlpPickYourProteinItems;
       'plp.process-images': PlpProcessImages;
+      'plp.protein-bar-pro-product-listing': PlpProteinBarProProductListing;
+      'plp.protein-powder-product-listing': PlpProteinPowderProductListing;
+      'plp.real-people-real-review-comments': PlpRealPeopleRealReviewComments;
+      'plp.review-comment-items': PlpReviewCommentItems;
       'plp.sachet-banner': PlpSachetBanner;
       'plp.shop-chocolate': PlpShopChocolate;
+      'plp.two-sided-product-banner': PlpTwoSidedProductBanner;
       'refer.refer-and-earn': ReferReferAndEarn;
       'refer.refer-and-earn-form': ReferReferAndEarnForm;
       'refer.refer-and-earn-thank-you-page': ReferReferAndEarnThankYouPage;

@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_banner_protein_banners",
+  "info": {
+    "displayName": "Protein Banner",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "bg_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    }
+  }
+}

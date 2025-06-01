@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_plp_nothing_to_hides",
+  "info": {
+    "displayName": "Nothing To Hide",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "youtube_link": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.external-media-embed"
+    }
+  }
+}

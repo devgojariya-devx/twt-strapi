@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_plp_just_ingredients",
+  "info": {
+    "displayName": "Just Ingredients",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "just_ingredient_items": {
+      "displayName": "Just Ingredient Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "plp.just-ingredient-items"
+    }
+  }
+}

@@ -34,8 +34,19 @@
     },
     "show_on": {
       "type": "enumeration",
-      "enum": ["WEB", "MOBILE", "BOTH"],
+      "enum": [
+        "WEB",
+        "MOBILE",
+        "BOTH"
+      ],
       "default": "BOTH"
+    },
+    "bg_image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
     }
   }
 }

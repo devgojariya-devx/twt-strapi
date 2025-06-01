@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_plp_two_sided_product_banners",
+  "info": {
+    "displayName": "Two Sided Product Banner"
+  },
+  "options": {},
+  "attributes": {
+    "banner_1": {
+      "type": "component",
+      "repeatable": false,
+      "component": "banner.single-banner"
+    },
+    "banner_2": {
+      "type": "component",
+      "repeatable": false,
+      "component": "banner.single-banner"
+    }
+  }
+}

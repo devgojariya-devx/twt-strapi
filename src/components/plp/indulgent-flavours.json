@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_plp_indulgent_flavours",
+  "info": {
+    "displayName": "Indulgent Flavours",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "flavour_items": {
+      "displayName": "Flavour Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "plp.flavour-items"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_plp_flavour_product_items",
+  "info": {
+    "displayName": "Flavour Product Item",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

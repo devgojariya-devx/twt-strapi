@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_plp_review_comment_items",
+  "info": {
+    "displayName": "Review Comment Items"
+  },
+  "options": {},
+  "attributes": {
+    "comment": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "name": {
+      "type": "string"
+    },
+    "ratings": {
+      "type": "decimal"
+    }
+  }
+}
