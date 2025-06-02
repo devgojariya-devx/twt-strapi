@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_plp_multi_category_items",
+  "info": {
+    "displayName": "Multi Category Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::category.category"
+    },
+    "subtitle": {
+      "type": "text"
+    }
+  }
+}

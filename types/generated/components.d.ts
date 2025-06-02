@@ -1201,6 +1201,35 @@ export interface PlpMilkChocolateProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpMultiCategories extends Struct.ComponentSchema {
+  collectionName: 'components_plp_multi_categories';
+  info: {
+    description: '';
+    displayName: 'Multi Categories';
+  };
+  attributes: {
+    multi_category_items: Schema.Attribute.Component<
+      'plp.multi-category-items',
+      true
+    >;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpMultiCategoryItems extends Struct.ComponentSchema {
+  collectionName: 'components_plp_multi_category_items';
+  info: {
+    description: '';
+    displayName: 'Multi Category Items';
+  };
+  attributes: {
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    image: Schema.Attribute.Component<'media.icon', false>;
+    subtitle: Schema.Attribute.Text;
+  };
+}
+
 export interface PlpNothingToHide extends Struct.ComponentSchema {
   collectionName: 'components_plp_nothing_to_hides';
   info: {
@@ -1893,6 +1922,8 @@ declare module '@strapi/strapi' {
       'plp.just-ingredients': PlpJustIngredients;
       'plp.long-description': PlpLongDescription;
       'plp.milk-chocolate-product-listing': PlpMilkChocolateProductListing;
+      'plp.multi-categories': PlpMultiCategories;
+      'plp.multi-category-items': PlpMultiCategoryItems;
       'plp.nothing-to-hide': PlpNothingToHide;
       'plp.pick-your-protein': PlpPickYourProtein;
       'plp.pick-your-protein-items': PlpPickYourProteinItems;

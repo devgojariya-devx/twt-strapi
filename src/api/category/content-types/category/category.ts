@@ -12,6 +12,7 @@ export interface Category {
   handle: string;
   cross_selling_products?: { data: Product[] };
   bg_color?: any;
+  primary_color?: any;
 }
 export interface Category_Plain {
   documentId: string;
@@ -21,6 +22,7 @@ export interface Category_Plain {
   handle: string;
   cross_selling_products?: Product_Plain[];
   bg_color?: any;
+  primary_color?: any;
 }
 
 export interface Category_NoRelations {
@@ -31,6 +33,7 @@ export interface Category_NoRelations {
   handle: string;
   cross_selling_products?: number[];
   bg_color?: any;
+  primary_color?: any;
 }
 
 export interface Category_AdminPanelLifeCycle {
@@ -41,4 +44,5 @@ export interface Category_AdminPanelLifeCycle {
   handle: string;
   cross_selling_products?: AdminPanelRelationPropertyModification<Product_Plain>;
   bg_color?: any;
+  primary_color?: any;
 }
