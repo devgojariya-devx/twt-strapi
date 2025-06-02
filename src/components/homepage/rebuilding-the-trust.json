@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_homepage_rebuilding_the_trusts",
+  "info": {
+    "displayName": "Rebuilding the Trust",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "description": {
+      "type": "text"
+    },
+    "food_items": {
+      "displayName": "Trust Building Food Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "homepage.trust-building-food-items"
+    },
+    "short_story_button_text": {
+      "type": "text"
+    },
+    "short_story_description": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    }
+  }
+}

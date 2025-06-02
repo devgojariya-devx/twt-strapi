@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_homepage_real_food_is_flaweds",
+  "info": {
+    "displayName": "Real Food is Flawed",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "videos": {
+      "displayName": "Video",
+      "type": "component",
+      "repeatable": true,
+      "component": "media.video"
+    }
+  }
+}

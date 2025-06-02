@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_homepage_who_broke_trusts",
+  "info": {
+    "displayName": "Who Broke Trust",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "read_story_button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.button"
+    },
+    "big_food_did": {
+      "displayName": "Big Food Did Item",
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.big-food-did-item"
+    }
+  }
+}

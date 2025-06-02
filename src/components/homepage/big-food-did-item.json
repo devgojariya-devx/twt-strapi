@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_homepage_big_food_did_items",
+  "info": {
+    "displayName": "Big Food Did Item",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "comment": {
+      "type": "text"
+    },
+    "title": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "youtube_link": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.external-media-embed"
+    }
+  }
+}

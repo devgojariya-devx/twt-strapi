@@ -10,16 +10,19 @@ export interface MultiCategoryItems {
   image?: Icon;
   category?: { data: Category };
   subtitle?: string;
+  title?: string;
 }
 export interface MultiCategoryItems_Plain {
   image?: Icon_Plain;
   category?: Category_Plain;
   subtitle?: string;
+  title?: string;
 }
 
 export interface MultiCategoryItems_NoRelations {
   image?: Icon_NoRelations;
   category?: number;
   subtitle?: string;
+  title?: string;
 }
 

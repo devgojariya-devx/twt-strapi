@@ -660,6 +660,170 @@ export interface HeaderMenuItems extends Struct.ComponentSchema {
   };
 }
 
+export interface HomepageBigFoodDidItem extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_big_food_did_items';
+  info: {
+    description: '';
+    displayName: 'Big Food Did Item';
+  };
+  attributes: {
+    comment: Schema.Attribute.Text;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    youtube_link: Schema.Attribute.Component<
+      'media.external-media-embed',
+      false
+    >;
+  };
+}
+
+export interface HomepageFixingFood extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_fixing_foods';
+  info: {
+    description: '';
+    displayName: 'Fixing Food';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    image: Schema.Attribute.Component<'media.image', false>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface HomepagePyaarSecretIngredient extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_pyaar_secret_ingredients';
+  info: {
+    description: '';
+    displayName: 'Pyaar: Secret Ingredient';
+    icon: '';
+  };
+  attributes: {
+    button_image: Schema.Attribute.Component<'media.icon', false>;
+    secret_ingredient_item: Schema.Attribute.Component<
+      'homepage.big-food-did-item',
+      false
+    >;
+  };
+}
+
+export interface HomepageRealFood extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_real_foods';
+  info: {
+    displayName: 'Real Food';
+  };
+  attributes: {
+    image: Schema.Attribute.Component<'media.image', false>;
+    long_description: Schema.Attribute.Text;
+    short_description: Schema.Attribute.Text;
+  };
+}
+
+export interface HomepageRealFoodCategories extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_real_food_categories';
+  info: {
+    description: '';
+    displayName: 'Real Food Categories';
+  };
+  attributes: {
+    multi_category_items: Schema.Attribute.Component<
+      'plp.multi-category-items',
+      true
+    >;
+    subtitle: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface HomepageRealFoodIsFlawed extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_real_food_is_flaweds';
+  info: {
+    description: '';
+    displayName: 'Real Food is Flawed';
+  };
+  attributes: {
+    description: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    videos: Schema.Attribute.Component<'media.video', true>;
+  };
+}
+
+export interface HomepageRebuildingTheTrust extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_rebuilding_the_trusts';
+  info: {
+    description: '';
+    displayName: 'Rebuilding the Trust';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    food_items: Schema.Attribute.Component<
+      'homepage.trust-building-food-items',
+      true
+    >;
+    short_story_button_text: Schema.Attribute.Text;
+    short_story_description: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    title: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+  };
+}
+
+export interface HomepageTrustBuildingFoodItems extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_trust_building_food_items';
+  info: {
+    displayName: 'Trust Building Food Items';
+  };
+  attributes: {
+    category: Schema.Attribute.Enumeration<
+      ['POWDER', 'CHOCOLATE', 'BAR', 'PEANUT BUTTER']
+    > &
+      Schema.Attribute.Required;
+    primary_image: Schema.Attribute.Media<'images'>;
+    secondary_image: Schema.Attribute.Media<'images'>;
+  };
+}
+
+export interface HomepageWhoBrokeTrust extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_who_broke_trusts';
+  info: {
+    description: '';
+    displayName: 'Who Broke Trust';
+  };
+  attributes: {
+    big_food_did: Schema.Attribute.Component<
+      'homepage.big-food-did-item',
+      false
+    >;
+    read_story_button: Schema.Attribute.Component<'elements.button', false>;
+  };
+}
+
 export interface LayoutFooterMenu extends Struct.ComponentSchema {
   collectionName: 'components_layout_footer_menus';
   info: {
@@ -714,6 +878,16 @@ export interface MediaImageOrVideo extends Struct.ComponentSchema {
   attributes: {
     mobile: Schema.Attribute.Media<'images' | 'videos'>;
     web: Schema.Attribute.Media<'images' | 'videos'>;
+  };
+}
+
+export interface MediaVideo extends Struct.ComponentSchema {
+  collectionName: 'components_media_videos';
+  info: {
+    displayName: 'Video';
+  };
+  attributes: {
+    video: Schema.Attribute.Media<'videos'>;
   };
 }
 
@@ -1227,6 +1401,7 @@ export interface PlpMultiCategoryItems extends Struct.ComponentSchema {
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     image: Schema.Attribute.Component<'media.icon', false>;
     subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -1881,11 +2056,21 @@ declare module '@strapi/strapi' {
       'header.external-links': HeaderExternalLinks;
       'header.header-menu': HeaderHeaderMenu;
       'header.menu-items': HeaderMenuItems;
+      'homepage.big-food-did-item': HomepageBigFoodDidItem;
+      'homepage.fixing-food': HomepageFixingFood;
+      'homepage.pyaar-secret-ingredient': HomepagePyaarSecretIngredient;
+      'homepage.real-food': HomepageRealFood;
+      'homepage.real-food-categories': HomepageRealFoodCategories;
+      'homepage.real-food-is-flawed': HomepageRealFoodIsFlawed;
+      'homepage.rebuilding-the-trust': HomepageRebuildingTheTrust;
+      'homepage.trust-building-food-items': HomepageTrustBuildingFoodItems;
+      'homepage.who-broke-trust': HomepageWhoBrokeTrust;
       'layout.footer-menu': LayoutFooterMenu;
       'media.external-media-embed': MediaExternalMediaEmbed;
       'media.icon': MediaIcon;
       'media.image': MediaImage;
       'media.image-or-video': MediaImageOrVideo;
+      'media.video': MediaVideo;
       'pdp-templates.certificate-banner-template': PdpTemplatesCertificateBannerTemplate;
       'pdp-templates.got-a-question-template': PdpTemplatesGotAQuestionTemplate;
       'pdp-templates.ingredient-details-template': PdpTemplatesIngredientDetailsTemplate;

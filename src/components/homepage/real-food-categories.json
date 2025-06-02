@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_homepage_real_food_categories",
+  "info": {
+    "displayName": "Real Food Categories",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "multi_category_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "plp.multi-category-items"
+    }
+  }
+}

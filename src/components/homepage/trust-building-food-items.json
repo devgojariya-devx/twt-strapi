@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_homepage_trust_building_food_items",
+  "info": {
+    "displayName": "Trust Building Food Items"
+  },
+  "options": {},
+  "attributes": {
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "POWDER",
+        "CHOCOLATE",
+        "BAR",
+        "PEANUT BUTTER"
+      ],
+      "required": true
+    },
+    "primary_image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "secondary_image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}
