@@ -23,6 +23,16 @@
         "images",
         "files"
       ]
+    },
+    "web_ratio": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::banners-aspect-ratio.banners-aspect-ratio"
+    },
+    "mobile_ratio": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::banners-aspect-ratio.banners-aspect-ratio"
     }
   }
 }

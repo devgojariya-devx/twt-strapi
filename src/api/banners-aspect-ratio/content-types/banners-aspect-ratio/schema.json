@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "banners_aspect_ratios",
+  "info": {
+    "singularName": "banners-aspect-ratio",
+    "pluralName": "banners-aspect-ratios",
+    "displayName": "Banners Aspect Ratio",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "width": {
+      "type": "string",
+      "regex": "\\d+"
+    },
+    "height": {
+      "type": "string",
+      "regex": "\\d+"
+    }
+  }
+}

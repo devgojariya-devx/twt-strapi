@@ -68,12 +68,6 @@
       "repeatable": false,
       "component": "pdp.nutritional-facts"
     },
-    "template": {
-      "type": "relation",
-      "relation": "manyToOne",
-      "target": "api::template.template",
-      "inversedBy": "products"
-    },
     "show_certificates": {
       "type": "boolean",
       "default": false,
@@ -149,6 +143,12 @@
       "relation": "manyToMany",
       "target": "api::category.category",
       "inversedBy": "cross_selling_products"
+    },
+    "template": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::page.page",
+      "inversedBy": "products"
     }
   }
 }

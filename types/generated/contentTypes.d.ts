@@ -369,6 +369,37 @@ export interface AdminUser extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiBannersAspectRatioBannersAspectRatio
+  extends Struct.CollectionTypeSchema {
+  collectionName: 'banners_aspect_ratios';
+  info: {
+    description: '';
+    displayName: 'Banners Aspect Ratio';
+    pluralName: 'banners-aspect-ratios';
+    singularName: 'banners-aspect-ratio';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    height: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::banners-aspect-ratio.banners-aspect-ratio'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    width: Schema.Attribute.String;
+  };
+}
+
 export interface ApiCartCart extends Struct.SingleTypeSchema {
   collectionName: 'carts';
   info: {
@@ -629,6 +660,60 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'career.people-living-values',
         'career.job-positions',
         'career.hiring-process',
+        'review-templates.verified-reviews-template',
+        'review-templates.real-people-reviews-template',
+        'plp.two-sided-product-banner',
+        'plp.shop-chocolate',
+        'plp.sachet-banner',
+        'plp.real-people-real-review-comments',
+        'plp.protein-powder-product-listing',
+        'plp.protein-bar-pro-product-listing',
+        'plp.process-images',
+        'plp.pick-your-protein',
+        'plp.nothing-to-hide',
+        'plp.multi-categories',
+        'plp.milk-chocolate-product-listing',
+        'plp.long-description',
+        'plp.just-ingredients',
+        'plp.indulgent-flavours',
+        'plp.hashtag-comment',
+        'plp.dark-chocolate-product-listing',
+        'plp.borderless-product-listing',
+        'plp.badaam-product-listing',
+        'pdp-templates.why-section-template',
+        'pdp-templates.whats-inside-template',
+        'pdp-templates.review-template',
+        'pdp-templates.quickly-added-template',
+        'pdp-templates.product-details-extra-template',
+        'pdp-templates.product-additional-description-template',
+        'pdp-templates.nutritional-facts-template',
+        'pdp-templates.key-features-template',
+        'pdp-templates.ingredient-details-template',
+        'pdp-templates.got-a-question-template',
+        'pdp-templates.certificate-banner-template',
+        'media.video',
+        'media.image-or-video',
+        'homepage.who-broke-trust',
+        'homepage.stop-the-press',
+        'homepage.stars-love-us',
+        'homepage.rebuilding-the-trust',
+        'homepage.real-people-love',
+        'homepage.real-food',
+        'homepage.real-food-is-flawed',
+        'homepage.real-food-categories',
+        'homepage.pyaar-secret-ingredient',
+        'homepage.head-to-infinite-love',
+        'homepage.go-truth-seekers',
+        'homepage.fixing-food',
+        'faqs.faqs',
+        'faqs.faq-template',
+        'contact-us.contact-us',
+        'certificates.certificate-manager',
+        'common.press-logo-marquee',
+        'common.announcement-bar',
+        'career.employee-images',
+        'banner.protein-banner',
+        'banner.banner-with-title',
       ]
     >;
     categories: Schema.Attribute.Relation<
@@ -646,6 +731,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
       Schema.Attribute.Private;
     page_type: Schema.Attribute.Enumeration<['PAGE', 'INDEX']> &
       Schema.Attribute.Required;
+    products: Schema.Attribute.Relation<'oneToMany', 'api::product.product'>;
     publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -768,7 +854,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
           localized: true;
         };
       }>;
-    template: Schema.Attribute.Relation<'manyToOne', 'api::template.template'>;
+    template: Schema.Attribute.Relation<'manyToOne', 'api::page.page'>;
     title: Schema.Attribute.String &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
@@ -817,59 +903,6 @@ export interface ApiSearchSearch extends Struct.SingleTypeSchema {
       'search.search-upsell-collections',
       true
     >;
-  };
-}
-
-export interface ApiTemplateTemplate extends Struct.CollectionTypeSchema {
-  collectionName: 'templates';
-  info: {
-    description: '';
-    displayName: 'Template';
-    pluralName: 'templates';
-    singularName: 'template';
-  };
-  options: {
-    draftAndPublish: true;
-  };
-  attributes: {
-    blocks: Schema.Attribute.DynamicZone<
-      [
-        'pdp-templates.ingredient-details-template',
-        'pdp-templates.whats-inside-template',
-        'pdp-templates.review-template',
-        'pdp-templates.product-details-extra-template',
-        'pdp-templates.product-additional-description-template',
-        'pdp-templates.nutritional-facts-template',
-        'pdp-templates.got-a-question-template',
-        'pdp-templates.certificate-banner-template',
-        'review-templates.real-people-reviews-template',
-        'pdp-templates.why-section-template',
-        'pdp-templates.quickly-added-template',
-        'review-templates.verified-reviews-template',
-        'pdp-templates.key-features-template',
-        'faqs.faq-template',
-        'banner.single-banner',
-        'banner.banner-carousel',
-        'refer.refer-and-earn',
-      ]
-    >;
-    createdAt: Schema.Attribute.DateTime;
-    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
-      Schema.Attribute.Private;
-    locale: Schema.Attribute.String & Schema.Attribute.Private;
-    localizations: Schema.Attribute.Relation<
-      'oneToMany',
-      'api::template.template'
-    > &
-      Schema.Attribute.Private;
-    page_type: Schema.Attribute.Enumeration<['PRODUCT', 'CATEGORY']> &
-      Schema.Attribute.Required;
-    products: Schema.Attribute.Relation<'oneToMany', 'api::product.product'>;
-    publishedAt: Schema.Attribute.DateTime;
-    title: Schema.Attribute.String & Schema.Attribute.Required;
-    updatedAt: Schema.Attribute.DateTime;
-    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
-      Schema.Attribute.Private;
   };
 }
 
@@ -1382,6 +1415,7 @@ declare module '@strapi/strapi' {
       'admin::transfer-token': AdminTransferToken;
       'admin::transfer-token-permission': AdminTransferTokenPermission;
       'admin::user': AdminUser;
+      'api::banners-aspect-ratio.banners-aspect-ratio': ApiBannersAspectRatioBannersAspectRatio;
       'api::cart.cart': ApiCartCart;
       'api::category.category': ApiCategoryCategory;
       'api::collection.collection': ApiCollectionCollection;
@@ -1392,7 +1426,6 @@ declare module '@strapi/strapi' {
       'api::product-variant.product-variant': ApiProductVariantProductVariant;
       'api::product.product': ApiProductProduct;
       'api::search.search': ApiSearchSearch;
-      'api::template.template': ApiTemplateTemplate;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
       'plugin::i18n.locale': PluginI18NLocale;

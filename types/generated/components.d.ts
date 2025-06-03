@@ -21,7 +21,7 @@ export interface BannerBannerWithTitle extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     bg_image: Schema.Attribute.Media<'images'>;
-    image: Schema.Attribute.Component<'media.image', false>;
+    image: Schema.Attribute.Component<'banner.single-banner', false>;
     show_on: Schema.Attribute.Enumeration<['WEB', 'MOBILE', 'BOTH']> &
       Schema.Attribute.DefaultTo<'BOTH'>;
     subtitle: Schema.Attribute.Text;
@@ -56,7 +56,15 @@ export interface BannerSingleBanner extends Struct.ComponentSchema {
   attributes: {
     action_link: Schema.Attribute.Text;
     mobile: Schema.Attribute.Media<'images' | 'files'>;
+    mobile_ratio: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::banners-aspect-ratio.banners-aspect-ratio'
+    >;
     web: Schema.Attribute.Media<'images' | 'files' | 'videos'>;
+    web_ratio: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::banners-aspect-ratio.banners-aspect-ratio'
+    >;
   };
 }
 
@@ -936,16 +944,6 @@ export interface LayoutFooterMenu extends Struct.ComponentSchema {
   };
 }
 
-export interface MediaTemplateImageTemplate extends Struct.ComponentSchema {
-  collectionName: 'components_media_templates_image_templates';
-  info: {
-    displayName: 'Image Template';
-  };
-  attributes: {
-    position: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;
-  };
-}
-
 export interface MediaExternalMediaEmbed extends Struct.ComponentSchema {
   collectionName: 'components_media_external_media_embeds';
   info: {
@@ -976,7 +974,15 @@ export interface MediaImage extends Struct.ComponentSchema {
   };
   attributes: {
     mobile: Schema.Attribute.Media<'images' | 'files'>;
+    mobile_ratio: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::banners-aspect-ratio.banners-aspect-ratio'
+    >;
     web: Schema.Attribute.Media<'images' | 'files'>;
+    web_ratio: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::banners-aspect-ratio.banners-aspect-ratio'
+    >;
   };
 }
 
@@ -2185,7 +2191,6 @@ declare module '@strapi/strapi' {
       'homepage.trust-building-food-items': HomepageTrustBuildingFoodItems;
       'homepage.who-broke-trust': HomepageWhoBrokeTrust;
       'layout.footer-menu': LayoutFooterMenu;
-      'media-template.image-template': MediaTemplateImageTemplate;
       'media.external-media-embed': MediaExternalMediaEmbed;
       'media.icon': MediaIcon;
       'media.image': MediaImage;
