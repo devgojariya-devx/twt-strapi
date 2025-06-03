@@ -4,14 +4,17 @@ import { CertificateManager } from '../../../../components/certificates/interfac
 import { RealPeopleReviews } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { Cashback } from '../../../../components/common/interfaces/Cashback';
 import { AnnouncementBar } from '../../../../components/common/interfaces/AnnouncementBar';
+import { PressLogoMarquee } from '../../../../components/common/interfaces/PressLogoMarquee';
 import { CertificateManager_Plain } from '../../../../components/certificates/interfaces/CertificateManager';
 import { RealPeopleReviews_Plain } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { Cashback_Plain } from '../../../../components/common/interfaces/Cashback';
 import { AnnouncementBar_Plain } from '../../../../components/common/interfaces/AnnouncementBar';
+import { PressLogoMarquee_Plain } from '../../../../components/common/interfaces/PressLogoMarquee';
 import { CertificateManager_NoRelations } from '../../../../components/certificates/interfaces/CertificateManager';
 import { RealPeopleReviews_NoRelations } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { Cashback_NoRelations } from '../../../../components/common/interfaces/Cashback';
 import { AnnouncementBar_NoRelations } from '../../../../components/common/interfaces/AnnouncementBar';
+import { PressLogoMarquee_NoRelations } from '../../../../components/common/interfaces/PressLogoMarquee';
 
 export interface GlobalSetting {
   documentId: string;
@@ -21,6 +24,7 @@ export interface GlobalSetting {
   tax_description?: string;
   cashback?: Cashback;
   announcement_bar?: AnnouncementBar;
+  press_logos?: PressLogoMarquee;
 }
 export interface GlobalSetting_Plain {
   documentId: string;
@@ -30,6 +34,7 @@ export interface GlobalSetting_Plain {
   tax_description?: string;
   cashback?: Cashback_Plain;
   announcement_bar?: AnnouncementBar_Plain;
+  press_logos?: PressLogoMarquee_Plain;
 }
 
 export interface GlobalSetting_NoRelations {
@@ -40,6 +45,7 @@ export interface GlobalSetting_NoRelations {
   tax_description?: string;
   cashback?: Cashback_NoRelations;
   announcement_bar?: AnnouncementBar_NoRelations;
+  press_logos?: PressLogoMarquee_NoRelations;
 }
 
 export interface GlobalSetting_AdminPanelLifeCycle {
@@ -50,4 +56,5 @@ export interface GlobalSetting_AdminPanelLifeCycle {
   tax_description?: string;
   cashback?: Cashback_Plain;
   announcement_bar?: AnnouncementBar_Plain;
+  press_logos?: PressLogoMarquee_Plain;
 }

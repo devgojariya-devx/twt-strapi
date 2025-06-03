@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_homepage_go_truth_seekers",
+  "info": {
+    "displayName": "Go Truth Seekers",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image-or-video"
+    },
+    "title": {
+      "type": "text"
+    },
+    "video": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image-or-video"
+    },
+    "instagram_community": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.button"
+    },
+    "youtube_community": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.button"
+    },
+    "linkedin_community": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.button"
+    }
+  }
+}

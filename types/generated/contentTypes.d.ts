@@ -436,6 +436,7 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     publishedAt: Schema.Attribute.DateTime;
     systemId: Schema.Attribute.String;
+    template: Schema.Attribute.Relation<'manyToOne', 'api::page.page'>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -542,6 +543,7 @@ export interface ApiGlobalSettingGlobalSetting extends Struct.SingleTypeSchema {
       'api::global-setting.global-setting'
     > &
       Schema.Attribute.Private;
+    press_logos: Schema.Attribute.Component<'common.press-logo-marquee', false>;
     publishedAt: Schema.Attribute.DateTime;
     real_people_reviews: Schema.Attribute.Component<
       'reviews.real-people-reviews',
@@ -590,7 +592,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
   collectionName: 'pages';
   info: {
     description: '';
-    displayName: 'Homepage + Static Pages';
+    displayName: 'Page';
     pluralName: 'pages';
     singularName: 'page';
   };
@@ -628,6 +630,10 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'career.job-positions',
         'career.hiring-process',
       ]
+    >;
+    categories: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::category.category'
     >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &

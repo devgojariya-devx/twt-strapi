@@ -4,7 +4,7 @@
   "info": {
     "singularName": "page",
     "pluralName": "pages",
-    "displayName": "Homepage + Static Pages",
+    "displayName": "Page",
     "description": ""
   },
   "options": {
@@ -55,6 +55,12 @@
         "career.job-positions",
         "career.hiring-process"
       ]
+    },
+    "categories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::category.category",
+      "mappedBy": "template"
     }
   }
 }

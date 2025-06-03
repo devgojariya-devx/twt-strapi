@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_homepage_real_people_loves",
+  "info": {
+    "displayName": "Real People Love",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "likes_count": {
+      "type": "string"
+    },
+    "real_people_comments": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.flippable-card-items"
+    }
+  }
+}

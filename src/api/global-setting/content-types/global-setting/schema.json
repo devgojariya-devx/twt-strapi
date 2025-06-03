@@ -36,6 +36,12 @@
       "type": "component",
       "repeatable": false,
       "component": "common.announcement-bar"
+    },
+    "press_logos": {
+      "displayName": "Press Logo Marquee",
+      "type": "component",
+      "repeatable": false,
+      "component": "common.press-logo-marquee"
     }
   }
 }

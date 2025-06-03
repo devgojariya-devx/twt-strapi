@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_media_templates_image_templates",
+  "info": {
+    "displayName": "Image Template"
+  },
+  "options": {},
+  "attributes": {
+    "position": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

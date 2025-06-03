@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_common_press_logo_marquees",
+  "info": {
+    "displayName": "Press Logo Marquee"
+  },
+  "options": {},
+  "attributes": {
+    "images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "media.icon"
+    }
+  }
+}

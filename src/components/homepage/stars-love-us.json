@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_homepage_stars_love_uses",
+  "info": {
+    "displayName": "Stars Love Us",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image-or-video"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "star_comments": {
+      "type": "component",
+      "repeatable": true,
+      "component": "reviews.stars"
+    }
+  }
+}

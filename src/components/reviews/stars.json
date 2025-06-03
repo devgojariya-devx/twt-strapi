@@ -1,29 +1,32 @@
 {
   "collectionName": "components_reviews_stars",
   "info": {
-    "displayName": "Stars"
+    "displayName": "Star Items",
+    "description": ""
   },
   "options": {},
   "attributes": {
     "star_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
       "allowedTypes": [
         "images",
         "files",
         "videos",
         "audios"
-      ],
-      "type": "media",
-      "multiple": false
+      ]
     },
     "star_name": {
       "type": "string"
     },
     "star_post": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
       "allowedTypes": [
         "images"
-      ],
-      "type": "media",
-      "multiple": false
+      ]
     }
   }
 }

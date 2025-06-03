@@ -344,6 +344,16 @@ export interface CommonMenu extends Struct.ComponentSchema {
   };
 }
 
+export interface CommonPressLogoMarquee extends Struct.ComponentSchema {
+  collectionName: 'components_common_press_logo_marquees';
+  info: {
+    displayName: 'Press Logo Marquee';
+  };
+  attributes: {
+    images: Schema.Attribute.Component<'media.icon', true>;
+  };
+}
+
 export interface CommonSocialMedia extends Struct.ComponentSchema {
   collectionName: 'components_common_social_medias';
   info: {
@@ -696,6 +706,52 @@ export interface HomepageFixingFood extends Struct.ComponentSchema {
   };
 }
 
+export interface HomepageGoTruthSeekers extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_go_truth_seekers';
+  info: {
+    description: '';
+    displayName: 'Go Truth Seekers';
+  };
+  attributes: {
+    instagram_community: Schema.Attribute.Component<'elements.button', false>;
+    linkedin_community: Schema.Attribute.Component<'elements.button', false>;
+    title: Schema.Attribute.Text;
+    title_image: Schema.Attribute.Component<'media.image-or-video', false>;
+    video: Schema.Attribute.Component<'media.image-or-video', false>;
+    youtube_community: Schema.Attribute.Component<'elements.button', false>;
+  };
+}
+
+export interface HomepageHeadToInfiniteLove extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_head_to_infinite_loves';
+  info: {
+    displayName: 'Head to Infinite Love';
+  };
+  attributes: {
+    image: Schema.Attribute.Component<'media.image-or-video', false>;
+    infinite_love_button_text: Schema.Attribute.Component<
+      'elements.button',
+      false
+    >;
+  };
+}
+
+export interface HomepagePressQuoteItems extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_press_quote_items';
+  info: {
+    description: '';
+    displayName: 'Press Quote Items';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    press_logo: Schema.Attribute.Component<'media.icon', false>;
+    press_name: Schema.Attribute.String;
+    quote: Schema.Attribute.Text;
+    subtitle: Schema.Attribute.String;
+  };
+}
+
 export interface HomepagePyaarSecretIngredient extends Struct.ComponentSchema {
   collectionName: 'components_homepage_pyaar_secret_ingredients';
   info: {
@@ -764,6 +820,23 @@ export interface HomepageRealFoodIsFlawed extends Struct.ComponentSchema {
   };
 }
 
+export interface HomepageRealPeopleLove extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_real_people_loves';
+  info: {
+    description: '';
+    displayName: 'Real People Love';
+  };
+  attributes: {
+    likes_count: Schema.Attribute.String;
+    real_people_comments: Schema.Attribute.Component<
+      'common.flippable-card-items',
+      true
+    >;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface HomepageRebuildingTheTrust extends Struct.ComponentSchema {
   collectionName: 'components_homepage_rebuilding_the_trusts';
   info: {
@@ -791,6 +864,34 @@ export interface HomepageRebuildingTheTrust extends Struct.ComponentSchema {
           preset: 'defaultHtml';
         }
       >;
+  };
+}
+
+export interface HomepageStarsLoveUs extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_stars_love_uses';
+  info: {
+    description: '';
+    displayName: 'Stars Love Us';
+  };
+  attributes: {
+    image: Schema.Attribute.Component<'media.image-or-video', false>;
+    star_comments: Schema.Attribute.Component<'reviews.stars', true>;
+    subtitle: Schema.Attribute.Text;
+  };
+}
+
+export interface HomepageStopThePress extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_stop_the_presses';
+  info: {
+    description: '';
+    displayName: 'Stop The Press';
+  };
+  attributes: {
+    press_quote_items: Schema.Attribute.Component<
+      'homepage.press-quote-items',
+      true
+    >;
+    title_image: Schema.Attribute.Component<'media.image', false>;
   };
 }
 
@@ -832,6 +933,16 @@ export interface LayoutFooterMenu extends Struct.ComponentSchema {
   };
   attributes: {
     items: Schema.Attribute.Component<'elements.link-text', true>;
+  };
+}
+
+export interface MediaTemplateImageTemplate extends Struct.ComponentSchema {
+  collectionName: 'components_media_templates_image_templates';
+  info: {
+    displayName: 'Image Template';
+  };
+  attributes: {
+    position: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;
   };
 }
 
@@ -1884,7 +1995,8 @@ export interface ReviewsRealPeopleReviews extends Struct.ComponentSchema {
 export interface ReviewsStars extends Struct.ComponentSchema {
   collectionName: 'components_reviews_stars';
   info: {
-    displayName: 'Stars';
+    description: '';
+    displayName: 'Star Items';
   };
   attributes: {
     star_image: Schema.Attribute.Media<
@@ -2033,6 +2145,7 @@ declare module '@strapi/strapi' {
       'common.flippable-card-items': CommonFlippableCardItems;
       'common.marquee': CommonMarquee;
       'common.menu': CommonMenu;
+      'common.press-logo-marquee': CommonPressLogoMarquee;
       'common.social-media': CommonSocialMedia;
       'common.titles': CommonTitles;
       'contact-us.chat-button': ContactUsChatButton;
@@ -2058,14 +2171,21 @@ declare module '@strapi/strapi' {
       'header.menu-items': HeaderMenuItems;
       'homepage.big-food-did-item': HomepageBigFoodDidItem;
       'homepage.fixing-food': HomepageFixingFood;
+      'homepage.go-truth-seekers': HomepageGoTruthSeekers;
+      'homepage.head-to-infinite-love': HomepageHeadToInfiniteLove;
+      'homepage.press-quote-items': HomepagePressQuoteItems;
       'homepage.pyaar-secret-ingredient': HomepagePyaarSecretIngredient;
       'homepage.real-food': HomepageRealFood;
       'homepage.real-food-categories': HomepageRealFoodCategories;
       'homepage.real-food-is-flawed': HomepageRealFoodIsFlawed;
+      'homepage.real-people-love': HomepageRealPeopleLove;
       'homepage.rebuilding-the-trust': HomepageRebuildingTheTrust;
+      'homepage.stars-love-us': HomepageStarsLoveUs;
+      'homepage.stop-the-press': HomepageStopThePress;
       'homepage.trust-building-food-items': HomepageTrustBuildingFoodItems;
       'homepage.who-broke-trust': HomepageWhoBrokeTrust;
       'layout.footer-menu': LayoutFooterMenu;
+      'media-template.image-template': MediaTemplateImageTemplate;
       'media.external-media-embed': MediaExternalMediaEmbed;
       'media.icon': MediaIcon;
       'media.image': MediaImage;

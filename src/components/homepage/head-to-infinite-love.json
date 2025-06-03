@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_homepage_head_to_infinite_loves",
+  "info": {
+    "displayName": "Head to Infinite Love"
+  },
+  "options": {},
+  "attributes": {
+    "infinite_love_button_text": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.button"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image-or-video"
+    }
+  }
+}
