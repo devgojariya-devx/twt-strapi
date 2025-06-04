@@ -27,30 +27,30 @@ export default ({ env }) => ({
       destinationFolder: undefined,
     },
   },
-  // upload: {
-  //   config: {
-  //     provider: "aws-s3",
-  //     providerOptions: {
-  //       baseUrl: env("AWS_MEDIA_URL"),
-  //       rootPath: env("CDN_ROOT_PATH", "public"),
-  //       s3Options: {
-  //         credentials: {
-  //           accessKeyId: env("AWS_ACCESS_KEY_ID"),
-  //           secretAccessKey: env("AWS_SECRET_ACCESS_KEY"),
-  //         },
-  //         region: env("AWS_REGION", "ap-south-1"),
-  //         params: {
-  //           //  ACL: env("AWS_ACL", "public-read"),
-  //           signedUrlExpires: env("AWS_SIGNED_URL_EXPIRES", 15 * 60),
-  //           Bucket: env("AWS_BUCKET"),
-  //         },
-  //       },
-  //     },
-  //     actionOptions: {
-  //       upload: {},
-  //       uploadStream: {},
-  //       delete: {},
-  //     },
-  //   },
-  // },
+  upload: {
+    config: {
+      provider: "aws-s3",
+      providerOptions: {
+        baseUrl: `https://${env("AWS_CDN_DOMAIN")}`,
+        rootPath: env("CDN_ROOT_PATH", "public/cms"),
+        s3Options: {
+          credentials: {
+            accessKeyId: env("AWS_ACCESS_KEY_ID"),
+            secretAccessKey: env("AWS_SECRET_ACCESS_KEY"),
+          },
+          region: env("AWS_REGION", "ap-south-1"),
+          params: {
+            ACL: env("AWS_ACL", "public-read"),
+            signedUrlExpires: env("AWS_SIGNED_URL_EXPIRES", 15 * 60),
+            Bucket: env("AWS_BUCKET"),
+          },
+        },
+      },
+      actionOptions: {
+        upload: {},
+        uploadStream: {},
+        delete: {},
+      },
+    },
+  },
 });
