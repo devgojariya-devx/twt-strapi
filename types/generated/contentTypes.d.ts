@@ -729,7 +729,9 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::page.page'> &
       Schema.Attribute.Private;
-    page_type: Schema.Attribute.Enumeration<['PAGE', 'INDEX']> &
+    page_type: Schema.Attribute.Enumeration<
+      ['PAGE', 'INDEX', 'CATEGORY', 'PRODUCT']
+    > &
       Schema.Attribute.Required;
     products: Schema.Attribute.Relation<'oneToMany', 'api::product.product'>;
     publishedAt: Schema.Attribute.DateTime;

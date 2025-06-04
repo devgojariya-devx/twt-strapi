@@ -20,7 +20,9 @@
       "type": "enumeration",
       "enum": [
         "PAGE",
-        "INDEX"
+        "INDEX",
+        "CATEGORY",
+        "PRODUCT"
       ],
       "required": true
     },

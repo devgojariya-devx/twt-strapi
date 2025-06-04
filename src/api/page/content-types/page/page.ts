@@ -8,7 +8,9 @@ import { AdminPanelRelationPropertyModification } from '../../../../common/schem
 
 export enum PageTypeEnum {
   Page = 'PAGE',
-  Index = 'INDEX',}
+  Index = 'INDEX',
+  Category = 'CATEGORY',
+  Product = 'PRODUCT',}
 
 export interface Page {
   documentId: string;
