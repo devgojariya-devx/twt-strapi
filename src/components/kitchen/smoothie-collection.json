@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_kitchen_smoothie_collections",
+  "info": {
+    "displayName": "Smoothie Collection",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "smoothie_collection_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "media.icon"
+    }
+  }
+}

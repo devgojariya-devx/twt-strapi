@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_kitchen_kitchen_titles",
+  "info": {
+    "displayName": "Kitchen Title"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "customField",
+      "options": {
+        "minLength": 0,
+        "maxLength": 255,
+        "enableBold": true,
+        "enableItalic": true
+      },
+      "customField": "plugin::title-formatter.title-formatter"
+    }
+  }
+}

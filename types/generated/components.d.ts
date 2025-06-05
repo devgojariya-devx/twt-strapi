@@ -933,6 +933,91 @@ export interface HomepageWhoBrokeTrust extends Struct.ComponentSchema {
   };
 }
 
+export interface KitchenDelivery extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_delivery_s';
+  info: {
+    description: '';
+    displayName: 'Delivery ';
+  };
+  attributes: {
+    comment: Schema.Attribute.Text;
+    image: Schema.Attribute.Component<'media.icon', false>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface KitchenExperiment extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_experiments';
+  info: {
+    displayName: 'Experiment';
+  };
+  attributes: {
+    button: Schema.Attribute.Component<'elements.button', false>;
+    comment: Schema.Attribute.Text;
+    description: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface KitchenKitchenTitle extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_kitchen_titles';
+  info: {
+    displayName: 'Kitchen Title';
+  };
+  attributes: {
+    title: Schema.Attribute.String &
+      Schema.Attribute.CustomField<
+        'plugin::title-formatter.title-formatter',
+        {
+          enableBold: true;
+          enableItalic: true;
+          maxLength: 255;
+          minLength: 0;
+        }
+      >;
+  };
+}
+
+export interface KitchenKnowWhatYouEat extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_know_what_you_eats';
+  info: {
+    description: '';
+    displayName: 'Know What You Eat';
+  };
+  attributes: {
+    comment: Schema.Attribute.Text;
+    description: Schema.Attribute.Text;
+    image: Schema.Attribute.Component<'media.image', false>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface KitchenPromises extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_promises';
+  info: {
+    displayName: 'Promises';
+  };
+  attributes: {
+    comment: Schema.Attribute.Text;
+    image: Schema.Attribute.Component<'media.icon', false>;
+    promises: Schema.Attribute.Component<'common.titles', true>;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface KitchenSmoothieCollection extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_smoothie_collections';
+  info: {
+    description: '';
+    displayName: 'Smoothie Collection';
+  };
+  attributes: {
+    smoothie_collection_items: Schema.Attribute.Component<'media.icon', true>;
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface LayoutFooterMenu extends Struct.ComponentSchema {
   collectionName: 'components_layout_footer_menus';
   info: {
@@ -1503,6 +1588,8 @@ export interface PlpMultiCategories extends Struct.ComponentSchema {
       'plp.multi-category-items',
       true
     >;
+    show_products_below: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<true>;
     subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
   };
@@ -2125,6 +2212,52 @@ export interface SearchSearchUpsellCollections extends Struct.ComponentSchema {
   };
 }
 
+export interface SurpriseQrForm extends Struct.ComponentSchema {
+  collectionName: 'components_surprise_qr_forms';
+  info: {
+    description: '';
+    displayName: 'Form';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    on_form_submission: Schema.Attribute.Component<
+      'surprise-qr.form-submission-item',
+      false
+    >;
+    options: Schema.Attribute.Component<'common.titles', true>;
+    primary_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    question: Schema.Attribute.Text;
+    side_image: Schema.Attribute.Component<'media.icon', false>;
+    submit_button_title: Schema.Attribute.String;
+  };
+}
+
+export interface SurpriseQrFormSubmissionItem extends Struct.ComponentSchema {
+  collectionName: 'components_surprise_qr_form_submission_items';
+  info: {
+    description: '';
+    displayName: 'Form Submission Item';
+  };
+  attributes: {
+    action_link: Schema.Attribute.Text;
+    button_title: Schema.Attribute.Text;
+    coupon_code: Schema.Attribute.String;
+    description: Schema.Attribute.String &
+      Schema.Attribute.CustomField<
+        'plugin::title-formatter.title-formatter',
+        {
+          enableBold: true;
+          enableItalic: true;
+          enableUnderline: true;
+          minLength: 0;
+        }
+      >;
+    success_title: Schema.Attribute.Text;
+  };
+}
+
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
@@ -2190,6 +2323,12 @@ declare module '@strapi/strapi' {
       'homepage.stop-the-press': HomepageStopThePress;
       'homepage.trust-building-food-items': HomepageTrustBuildingFoodItems;
       'homepage.who-broke-trust': HomepageWhoBrokeTrust;
+      'kitchen.delivery': KitchenDelivery;
+      'kitchen.experiment': KitchenExperiment;
+      'kitchen.kitchen-title': KitchenKitchenTitle;
+      'kitchen.know-what-you-eat': KitchenKnowWhatYouEat;
+      'kitchen.promises': KitchenPromises;
+      'kitchen.smoothie-collection': KitchenSmoothieCollection;
       'layout.footer-menu': LayoutFooterMenu;
       'media.external-media-embed': MediaExternalMediaEmbed;
       'media.icon': MediaIcon;
@@ -2271,6 +2410,8 @@ declare module '@strapi/strapi' {
       'reviews.truth-sayers': ReviewsTruthSayers;
       'search.search-keywords': SearchSearchKeywords;
       'search.search-upsell-collections': SearchSearchUpsellCollections;
+      'surprise-qr.form': SurpriseQrForm;
+      'surprise-qr.form-submission-item': SurpriseQrFormSubmissionItem;
     }
   }
 }

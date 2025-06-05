@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_kitchen_know_what_you_eats",
+  "info": {
+    "displayName": "Know What You Eat",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "comment": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    }
+  }
+}

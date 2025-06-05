@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_surprise_qr_forms",
+  "info": {
+    "displayName": "Form",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "text"
+    },
+    "options": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.titles"
+    },
+    "primary_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "side_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "submit_button_title": {
+      "type": "string"
+    },
+    "on_form_submission": {
+      "displayName": "Form Submission Item",
+      "type": "component",
+      "repeatable": false,
+      "component": "surprise-qr.form-submission-item"
+    }
+  }
+}

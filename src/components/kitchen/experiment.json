@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_kitchen_experiments",
+  "info": {
+    "displayName": "Experiment"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "comment": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.button"
+    }
+  }
+}

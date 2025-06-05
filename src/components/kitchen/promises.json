@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_kitchen_promises",
+  "info": {
+    "displayName": "Promises"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "comment": {
+      "type": "text"
+    },
+    "promises": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.titles"
+    }
+  }
+}

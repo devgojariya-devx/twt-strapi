@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_kitchen_delivery_s",
+  "info": {
+    "displayName": "Delivery ",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "comment": {
+      "type": "text"
+    }
+  }
+}
