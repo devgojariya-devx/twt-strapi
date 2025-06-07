@@ -42,6 +42,9 @@
       "type": "component",
       "repeatable": false,
       "component": "common.press-logo-marquee"
+    },
+    "note_on_price_for_bundles": {
+      "type": "text"
     }
   }
 }

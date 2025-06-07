@@ -25,6 +25,7 @@ export interface GlobalSetting {
   cashback?: Cashback;
   announcement_bar?: AnnouncementBar;
   press_logos?: PressLogoMarquee;
+  note_on_price_for_bundles?: string;
 }
 export interface GlobalSetting_Plain {
   documentId: string;
@@ -35,6 +36,7 @@ export interface GlobalSetting_Plain {
   cashback?: Cashback_Plain;
   announcement_bar?: AnnouncementBar_Plain;
   press_logos?: PressLogoMarquee_Plain;
+  note_on_price_for_bundles?: string;
 }
 
 export interface GlobalSetting_NoRelations {
@@ -46,6 +48,7 @@ export interface GlobalSetting_NoRelations {
   cashback?: Cashback_NoRelations;
   announcement_bar?: AnnouncementBar_NoRelations;
   press_logos?: PressLogoMarquee_NoRelations;
+  note_on_price_for_bundles?: string;
 }
 
 export interface GlobalSetting_AdminPanelLifeCycle {
@@ -57,4 +60,5 @@ export interface GlobalSetting_AdminPanelLifeCycle {
   cashback?: Cashback_Plain;
   announcement_bar?: AnnouncementBar_Plain;
   press_logos?: PressLogoMarquee_Plain;
+  note_on_price_for_bundles?: string;
 }

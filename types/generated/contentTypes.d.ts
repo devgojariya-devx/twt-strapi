@@ -574,6 +574,7 @@ export interface ApiGlobalSettingGlobalSetting extends Struct.SingleTypeSchema {
       'api::global-setting.global-setting'
     > &
       Schema.Attribute.Private;
+    note_on_price_for_bundles: Schema.Attribute.Text;
     press_logos: Schema.Attribute.Component<'common.press-logo-marquee', false>;
     publishedAt: Schema.Attribute.DateTime;
     real_people_reviews: Schema.Attribute.Component<
