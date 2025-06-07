@@ -9,7 +9,6 @@ import { Category } from '../../../category/content-types/category/category';
 import { KeyFeatures } from '../../../../components/pdp/interfaces/KeyFeatures';
 import { ProductDetailsExtra } from '../../../../components/pdp/interfaces/ProductDetailsExtra';
 import { ProductAdditionalDescription } from '../../../../components/pdp/interfaces/ProductAdditionalDescription';
-import { Offer } from '../../../../components/pdp/interfaces/Offer';
 import { SingleBanner } from '../../../../components/banner/interfaces/SingleBanner';
 import { Page } from '../../../page/content-types/page/page';
 import { Seo } from '../../../../components/shared/interfaces/Seo';
@@ -22,7 +21,6 @@ import { Category_Plain } from '../../../category/content-types/category/categor
 import { KeyFeatures_Plain } from '../../../../components/pdp/interfaces/KeyFeatures';
 import { ProductDetailsExtra_Plain } from '../../../../components/pdp/interfaces/ProductDetailsExtra';
 import { ProductAdditionalDescription_Plain } from '../../../../components/pdp/interfaces/ProductAdditionalDescription';
-import { Offer_Plain } from '../../../../components/pdp/interfaces/Offer';
 import { SingleBanner_Plain } from '../../../../components/banner/interfaces/SingleBanner';
 import { Page_Plain } from '../../../page/content-types/page/page';
 import { Seo_Plain } from '../../../../components/shared/interfaces/Seo';
@@ -33,7 +31,6 @@ import { Faqs_NoRelations } from '../../../../components/faqs/interfaces/Faqs';
 import { KeyFeatures_NoRelations } from '../../../../components/pdp/interfaces/KeyFeatures';
 import { ProductDetailsExtra_NoRelations } from '../../../../components/pdp/interfaces/ProductDetailsExtra';
 import { ProductAdditionalDescription_NoRelations } from '../../../../components/pdp/interfaces/ProductAdditionalDescription';
-import { Offer_NoRelations } from '../../../../components/pdp/interfaces/Offer';
 import { SingleBanner_NoRelations } from '../../../../components/banner/interfaces/SingleBanner';
 import { Seo_NoRelations } from '../../../../components/shared/interfaces/Seo';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
@@ -62,7 +59,6 @@ export interface Product {
   product_detail_extra?: ProductDetailsExtra;
   additional_description?: ProductAdditionalDescription;
   show_delievery_option: boolean;
-  offer?: Offer;
   banner_images: SingleBanner[];
   single_product_title?: string;
   cross_selling_categories?: { data: Category[] };
@@ -95,7 +91,6 @@ export interface Product_Plain {
   product_detail_extra?: ProductDetailsExtra_Plain;
   additional_description?: ProductAdditionalDescription_Plain;
   show_delievery_option: boolean;
-  offer?: Offer_Plain;
   banner_images: SingleBanner_Plain[];
   single_product_title?: string;
   cross_selling_categories?: Category_Plain[];
@@ -129,7 +124,6 @@ export interface Product_NoRelations {
   product_detail_extra?: ProductDetailsExtra_NoRelations;
   additional_description?: ProductAdditionalDescription_NoRelations;
   show_delievery_option: boolean;
-  offer?: Offer_NoRelations;
   banner_images: SingleBanner_NoRelations[];
   single_product_title?: string;
   cross_selling_categories?: number[];
@@ -163,7 +157,6 @@ export interface Product_AdminPanelLifeCycle {
   product_detail_extra?: ProductDetailsExtra_Plain;
   additional_description?: ProductAdditionalDescription_Plain;
   show_delievery_option: boolean;
-  offer?: Offer_Plain;
   banner_images: SingleBanner_Plain[];
   single_product_title?: string;
   cross_selling_categories?: AdminPanelRelationPropertyModification<Category_Plain>;

@@ -823,7 +823,6 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'pdp.nutritional-facts',
       false
     >;
-    offer: Schema.Attribute.Component<'pdp.offer', false>;
     primary_color: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;

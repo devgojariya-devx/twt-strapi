@@ -124,12 +124,6 @@
       "default": true,
       "required": true
     },
-    "offer": {
-      "displayName": "Offer",
-      "type": "component",
-      "repeatable": false,
-      "component": "pdp.offer"
-    },
     "banner_images": {
       "type": "component",
       "repeatable": true,
