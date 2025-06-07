@@ -2,8 +2,11 @@
 
 import { Category } from '../../../category/content-types/category/category';
 import { Product } from '../../../product/content-types/product/product';
+import { Seo } from '../../../../components/shared/interfaces/Seo';
 import { Category_Plain } from '../../../category/content-types/category/category';
 import { Product_Plain } from '../../../product/content-types/product/product';
+import { Seo_Plain } from '../../../../components/shared/interfaces/Seo';
+import { Seo_NoRelations } from '../../../../components/shared/interfaces/Seo';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export enum PageTypeEnum {
@@ -20,6 +23,7 @@ export interface Page {
   blocks?: any;
   categories: { data: Category[] };
   products: { data: Product[] };
+  seo?: Seo;
 }
 export interface Page_Plain {
   documentId: string;
@@ -29,6 +33,7 @@ export interface Page_Plain {
   blocks?: any;
   categories: Category_Plain[];
   products: Product_Plain[];
+  seo?: Seo_Plain;
 }
 
 export interface Page_NoRelations {
@@ -39,6 +44,7 @@ export interface Page_NoRelations {
   blocks?: any;
   categories: number[];
   products: number[];
+  seo?: Seo_NoRelations;
 }
 
 export interface Page_AdminPanelLifeCycle {
@@ -49,4 +55,5 @@ export interface Page_AdminPanelLifeCycle {
   blocks?: any;
   categories: AdminPanelRelationPropertyModification<Category_Plain>;
   products: AdminPanelRelationPropertyModification<Product_Plain>;
+  seo?: Seo_Plain;
 }

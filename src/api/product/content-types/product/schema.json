@@ -149,6 +149,11 @@
       "relation": "manyToOne",
       "target": "api::page.page",
       "inversedBy": "products"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
     }
   }
 }
