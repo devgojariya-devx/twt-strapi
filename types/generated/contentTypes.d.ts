@@ -771,7 +771,7 @@ export interface ApiProductVariantProductVariant
     systemId: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.Unique;
-    tag: Schema.Attribute.String;
+    tag: Schema.Attribute.Relation<'oneToOne', 'api::variant-tag.variant-tag'>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -907,6 +907,37 @@ export interface ApiSearchSearch extends Struct.SingleTypeSchema {
       'search.search-upsell-collections',
       true
     >;
+  };
+}
+
+export interface ApiVariantTagVariantTag extends Struct.CollectionTypeSchema {
+  collectionName: 'variant_tags';
+  info: {
+    description: '';
+    displayName: 'Variant Tag';
+    pluralName: 'variant-tags';
+    singularName: 'variant-tag';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::variant-tag.variant-tag'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    tag_icon: Schema.Attribute.Component<'media.icon', false> &
+      Schema.Attribute.Required;
+    tag_value: Schema.Attribute.String & Schema.Attribute.Required;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
   };
 }
 
@@ -1430,6 +1461,7 @@ declare module '@strapi/strapi' {
       'api::product-variant.product-variant': ApiProductVariantProductVariant;
       'api::product.product': ApiProductProduct;
       'api::search.search': ApiSearchSearch;
+      'api::variant-tag.variant-tag': ApiVariantTagVariantTag;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
       'plugin::i18n.locale': PluginI18NLocale;
