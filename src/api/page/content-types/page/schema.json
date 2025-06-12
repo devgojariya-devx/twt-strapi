@@ -108,7 +108,17 @@
         "banner.protein-banner",
         "banner.banner-with-title",
         "reviews.real-people-reviews",
-        "plp.why-choose-us"
+        "plp.why-choose-us",
+        "review-templates.real-people-reviews-template",
+        "reviews.lovewall-real-people-reviews",
+        "media.tagged-banner-carousel",
+        "kitchen.smoothie-collection",
+        "kitchen.promises",
+        "kitchen.know-what-you-eat",
+        "kitchen.kitchen-title",
+        "kitchen.experiment",
+        "kitchen.delivery",
+        "contact-us.working-hours"
       ]
     },
     "categories": {
