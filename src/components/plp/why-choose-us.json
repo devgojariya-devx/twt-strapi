@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_plp_why_choose_uses",
+  "info": {
+    "displayName": "Why Choose Us",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "bg_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.flippable-card-items"
+    }
+  }
+}

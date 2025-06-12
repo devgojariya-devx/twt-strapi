@@ -662,7 +662,6 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'career.job-positions',
         'career.hiring-process',
         'review-templates.verified-reviews-template',
-        'review-templates.real-people-reviews-template',
         'plp.two-sided-product-banner',
         'plp.shop-chocolate',
         'plp.sachet-banner',
@@ -715,6 +714,8 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'career.employee-images',
         'banner.protein-banner',
         'banner.banner-with-title',
+        'reviews.real-people-reviews',
+        'plp.why-choose-us',
       ]
     >;
     categories: Schema.Attribute.Relation<

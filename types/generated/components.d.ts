@@ -1783,6 +1783,21 @@ export interface PlpTwoSidedProductBanner extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpWhyChooseUs extends Struct.ComponentSchema {
+  collectionName: 'components_plp_why_choose_uses';
+  info: {
+    description: '';
+    displayName: 'Why Choose Us';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    bg_image: Schema.Attribute.Component<'media.icon', false>;
+    items: Schema.Attribute.Component<'common.flippable-card-items', true>;
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface ReferReferAndEarn extends Struct.ComponentSchema {
   collectionName: 'components_refer_refer_and_earns';
   info: {
@@ -2080,6 +2095,9 @@ export interface ReviewsRealPeopleReviews extends Struct.ComponentSchema {
     displayName: 'Real People Reviews';
   };
   attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    bg_image: Schema.Attribute.Component<'media.icon', false>;
     review_items: Schema.Attribute.Component<'common.flippable-card', false>;
     title: Schema.Attribute.Text;
   };
@@ -2435,6 +2453,7 @@ declare module '@strapi/strapi' {
       'plp.sachet-banner': PlpSachetBanner;
       'plp.shop-chocolate': PlpShopChocolate;
       'plp.two-sided-product-banner': PlpTwoSidedProductBanner;
+      'plp.why-choose-us': PlpWhyChooseUs;
       'refer.refer-and-earn': ReferReferAndEarn;
       'refer.refer-and-earn-form': ReferReferAndEarnForm;
       'refer.refer-and-earn-thank-you-page': ReferReferAndEarnThankYouPage;
