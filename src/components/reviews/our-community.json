@@ -14,13 +14,6 @@
         "images"
       ]
     },
-    "title": {
-      "type": "customField",
-      "options": {
-        "preset": "defaultHtml"
-      },
-      "customField": "plugin::ckeditor5.CKEditor"
-    },
     "community_post_items": {
       "displayName": "Community Post Items",
       "type": "component",

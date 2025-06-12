@@ -8,14 +8,17 @@ export enum CommentPlatformEnum {
 export interface CommunityCommentItems {
   comment_platform?: CommentPlatformEnum;
   comment?: string;
+  username?: string;
 }
 export interface CommunityCommentItems_Plain {
   comment_platform?: CommentPlatformEnum;
   comment?: string;
+  username?: string;
 }
 
 export interface CommunityCommentItems_NoRelations {
   comment_platform?: CommentPlatformEnum;
   comment?: string;
+  username?: string;
 }
 

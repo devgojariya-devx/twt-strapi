@@ -7,16 +7,19 @@ export interface ProteinPowderProductListing {
   bg_color?: any;
   title?: string;
   category?: { data: Category };
+  title_color?: any;
 }
 export interface ProteinPowderProductListing_Plain {
   bg_color?: any;
   title?: string;
   category?: Category_Plain;
+  title_color?: any;
 }
 
 export interface ProteinPowderProductListing_NoRelations {
   bg_color?: any;
   title?: string;
   category?: number;
+  title_color?: any;
 }
 

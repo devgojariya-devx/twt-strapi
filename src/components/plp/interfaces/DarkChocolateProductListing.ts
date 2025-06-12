@@ -7,16 +7,19 @@ export interface DarkChocolateProductListing {
   title?: string;
   bg_color?: any;
   category?: { data: Category };
+  title_color?: any;
 }
 export interface DarkChocolateProductListing_Plain {
   title?: string;
   bg_color?: any;
   category?: Category_Plain;
+  title_color?: any;
 }
 
 export interface DarkChocolateProductListing_NoRelations {
   title?: string;
   bg_color?: any;
   category?: number;
+  title_color?: any;
 }
 

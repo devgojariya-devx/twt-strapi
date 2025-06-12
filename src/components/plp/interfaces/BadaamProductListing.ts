@@ -7,16 +7,19 @@ export interface BadaamProductListing {
   title?: string;
   bg_color?: any;
   category?: { data: Category };
+  title_color?: any;
 }
 export interface BadaamProductListing_Plain {
   title?: string;
   bg_color?: any;
   category?: Category_Plain;
+  title_color?: any;
 }
 
 export interface BadaamProductListing_NoRelations {
   title?: string;
   bg_color?: any;
   category?: number;
+  title_color?: any;
 }
 

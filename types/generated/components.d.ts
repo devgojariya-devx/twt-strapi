@@ -1409,6 +1409,7 @@ export interface PdpWhySection extends Struct.ComponentSchema {
 export interface PlpBadaamProductListing extends Struct.ComponentSchema {
   collectionName: 'components_plp_badaam_product_listings';
   info: {
+    description: '';
     displayName: 'Badaam Product Listing';
   };
   attributes: {
@@ -1416,6 +1417,8 @@ export interface PlpBadaamProductListing extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -1430,6 +1433,8 @@ export interface PlpBorderlessProductListing extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     title: Schema.Attribute.String;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -1444,6 +1449,8 @@ export interface PlpDarkChocolateProductListing extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -1574,6 +1581,8 @@ export interface PlpMilkChocolateProductListing extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -1688,6 +1697,8 @@ export interface PlpProteinBarProProductListing extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -1702,6 +1713,8 @@ export interface PlpProteinPowderProductListing extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -1879,13 +1892,6 @@ export interface ReviewsCelebrityStars extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     stars: Schema.Attribute.Component<'reviews.stars', true>;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
   };
 }
 
@@ -1900,6 +1906,7 @@ export interface ReviewsCommunityCommentItems extends Struct.ComponentSchema {
     comment_platform: Schema.Attribute.Enumeration<
       ['INSTAGRAM', 'TWITTER', 'LINKEDIN']
     >;
+    username: Schema.Attribute.Text;
   };
 }
 
@@ -2024,32 +2031,6 @@ export interface ReviewsLoveForContent extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     content_items: Schema.Attribute.Component<'reviews.content-items', true>;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
-  };
-}
-
-export interface ReviewsLoveWall extends Struct.ComponentSchema {
-  collectionName: 'components_reviews_love_walls';
-  info: {
-    description: '';
-    displayName: 'Love Wall';
-  };
-  attributes: {
-    bg_image: Schema.Attribute.Media<'images'>;
-    image: Schema.Attribute.Media<'images'>;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
   };
 }
 
@@ -2065,13 +2046,6 @@ export interface ReviewsOurCommunity extends Struct.ComponentSchema {
       'reviews.community-post-items',
       true
     >;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
   };
 }
 
@@ -2131,13 +2105,6 @@ export interface ReviewsStartupFam extends Struct.ComponentSchema {
       'reviews.fam-comment-items',
       true
     >;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
   };
 }
 
@@ -2184,13 +2151,7 @@ export interface ReviewsTruthSayers extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     items: Schema.Attribute.Component<'reviews.truth-sayer-items', true>;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
+    title_image: Schema.Attribute.Component<'media.icon', false>;
   };
 }
 
@@ -2469,7 +2430,6 @@ declare module '@strapi/strapi' {
       'reviews.influencer-truth': ReviewsInfluencerTruth;
       'reviews.join-the-gang': ReviewsJoinTheGang;
       'reviews.love-for-content': ReviewsLoveForContent;
-      'reviews.love-wall': ReviewsLoveWall;
       'reviews.our-community': ReviewsOurCommunity;
       'reviews.press-quote-items': ReviewsPressQuoteItems;
       'reviews.real-people-reviews': ReviewsRealPeopleReviews;

@@ -11,18 +11,16 @@
       "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
       "customField": "plugin::color-picker.color"
     },
-    "title": {
-      "type": "customField",
-      "options": {
-        "preset": "defaultHtml"
-      },
-      "customField": "plugin::ckeditor5.CKEditor"
-    },
     "items": {
       "displayName": "Truth Sayer Items",
       "type": "component",
       "repeatable": true,
       "component": "reviews.truth-sayer-items"
+    },
+    "title_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
     }
   }
 }

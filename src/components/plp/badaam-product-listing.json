@@ -1,7 +1,8 @@
 {
   "collectionName": "components_plp_badaam_product_listings",
   "info": {
-    "displayName": "Badaam Product Listing"
+    "displayName": "Badaam Product Listing",
+    "description": ""
   },
   "options": {},
   "attributes": {
@@ -17,6 +18,11 @@
       "type": "relation",
       "relation": "oneToOne",
       "target": "api::category.category"
+    },
+    "title_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
     }
   }
 }

@@ -7,16 +7,19 @@ export interface MilkChocolateProductListing {
   title?: string;
   category?: { data: Category };
   bg_color?: any;
+  title_color?: any;
 }
 export interface MilkChocolateProductListing_Plain {
   title?: string;
   category?: Category_Plain;
   bg_color?: any;
+  title_color?: any;
 }
 
 export interface MilkChocolateProductListing_NoRelations {
   title?: string;
   category?: number;
   bg_color?: any;
+  title_color?: any;
 }
 

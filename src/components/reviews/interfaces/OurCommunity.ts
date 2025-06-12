@@ -8,18 +8,15 @@ import { CommunityPostItems_NoRelations } from './CommunityPostItems';
 
 export interface OurCommunity {
   bg_image?: { data: Media };
-  title?: any;
   community_post_items: CommunityPostItems[];
 }
 export interface OurCommunity_Plain {
   bg_image?: Media_Plain;
-  title?: any;
   community_post_items: CommunityPostItems_Plain[];
 }
 
 export interface OurCommunity_NoRelations {
   bg_image?: number;
-  title?: any;
   community_post_items: CommunityPostItems_NoRelations[];
 }
 

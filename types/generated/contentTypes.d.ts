@@ -647,7 +647,6 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'reviews.stop-the-press',
         'reviews.startup-fam',
         'reviews.our-community',
-        'reviews.love-wall',
         'reviews.love-for-content',
         'reviews.join-the-gang',
         'reviews.influencer-truth',

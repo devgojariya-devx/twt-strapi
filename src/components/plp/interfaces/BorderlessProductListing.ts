@@ -7,16 +7,19 @@ export interface BorderlessProductListing {
   category?: { data: Category };
   title?: string;
   bg_color?: any;
+  title_color?: any;
 }
 export interface BorderlessProductListing_Plain {
   category?: Category_Plain;
   title?: string;
   bg_color?: any;
+  title_color?: any;
 }
 
 export interface BorderlessProductListing_NoRelations {
   category?: number;
   title?: string;
   bg_color?: any;
+  title_color?: any;
 }
 
