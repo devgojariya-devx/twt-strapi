@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_reviews_lovewall_real_people_review_items",
+  "info": {
+    "displayName": "Lovewall Real People Review Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "review_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "username": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "comment": {
+      "type": "customField",
+      "options": {
+        "minLength": 0,
+        "maxLength": 255,
+        "enableBold": true,
+        "enableItalic": true
+      },
+      "customField": "plugin::title-formatter.title-formatter"
+    },
+    "user_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "comment_platform": {
+      "type": "enumeration",
+      "enum": [
+        "INSTAGRAM",
+        "TWITTER",
+        "LINKEDIN"
+      ]
+    }
+  }
+}

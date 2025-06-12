@@ -2034,6 +2034,52 @@ export interface ReviewsLoveForContent extends Struct.ComponentSchema {
   };
 }
 
+export interface ReviewsLovewallRealPeopleReviewItems
+  extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_lovewall_real_people_review_items';
+  info: {
+    description: '';
+    displayName: 'Lovewall Real People Review Items';
+  };
+  attributes: {
+    comment: Schema.Attribute.String &
+      Schema.Attribute.CustomField<
+        'plugin::title-formatter.title-formatter',
+        {
+          enableBold: true;
+          enableItalic: true;
+          maxLength: 255;
+          minLength: 0;
+        }
+      >;
+    comment_platform: Schema.Attribute.Enumeration<
+      ['INSTAGRAM', 'TWITTER', 'LINKEDIN']
+    >;
+    name: Schema.Attribute.String;
+    review_image: Schema.Attribute.Component<'media.icon', false>;
+    user_image: Schema.Attribute.Component<'media.icon', false>;
+    username: Schema.Attribute.String;
+  };
+}
+
+export interface ReviewsLovewallRealPeopleReviews
+  extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_lovewall_real_people_reviews';
+  info: {
+    description: '';
+    displayName: 'Lovewall Real People Reviews';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    review_items: Schema.Attribute.Component<
+      'reviews.lovewall-real-people-review-items',
+      true
+    >;
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface ReviewsOurCommunity extends Struct.ComponentSchema {
   collectionName: 'components_reviews_our_communities';
   info: {
@@ -2042,6 +2088,7 @@ export interface ReviewsOurCommunity extends Struct.ComponentSchema {
   };
   attributes: {
     bg_image: Schema.Attribute.Media<'images'>;
+    bottom_image: Schema.Attribute.Component<'media.icon', false>;
     community_post_items: Schema.Attribute.Component<
       'reviews.community-post-items',
       true
@@ -2430,6 +2477,8 @@ declare module '@strapi/strapi' {
       'reviews.influencer-truth': ReviewsInfluencerTruth;
       'reviews.join-the-gang': ReviewsJoinTheGang;
       'reviews.love-for-content': ReviewsLoveForContent;
+      'reviews.lovewall-real-people-review-items': ReviewsLovewallRealPeopleReviewItems;
+      'reviews.lovewall-real-people-reviews': ReviewsLovewallRealPeopleReviews;
       'reviews.our-community': ReviewsOurCommunity;
       'reviews.press-quote-items': ReviewsPressQuoteItems;
       'reviews.real-people-reviews': ReviewsRealPeopleReviews;

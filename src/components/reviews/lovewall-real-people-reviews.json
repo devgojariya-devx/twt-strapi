@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_reviews_lovewall_real_people_reviews",
+  "info": {
+    "displayName": "Lovewall Real People Reviews",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "title": {
+      "type": "text"
+    },
+    "review_items": {
+      "displayName": "Lovewall Real People Review Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "reviews.lovewall-real-people-review-items"
+    }
+  }
+}

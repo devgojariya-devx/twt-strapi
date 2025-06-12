@@ -2,21 +2,27 @@
 
 import { Media } from '../../../common/schemas-to-ts/Media';
 import { CommunityPostItems } from './CommunityPostItems';
+import { Icon } from '../../media/interfaces/Icon';
 import { Media_Plain } from '../../../common/schemas-to-ts/Media';
 import { CommunityPostItems_Plain } from './CommunityPostItems';
+import { Icon_Plain } from '../../media/interfaces/Icon';
 import { CommunityPostItems_NoRelations } from './CommunityPostItems';
+import { Icon_NoRelations } from '../../media/interfaces/Icon';
 
 export interface OurCommunity {
   bg_image?: { data: Media };
   community_post_items: CommunityPostItems[];
+  bottom_image?: Icon;
 }
 export interface OurCommunity_Plain {
   bg_image?: Media_Plain;
   community_post_items: CommunityPostItems_Plain[];
+  bottom_image?: Icon_Plain;
 }
 
 export interface OurCommunity_NoRelations {
   bg_image?: number;
   community_post_items: CommunityPostItems_NoRelations[];
+  bottom_image?: Icon_NoRelations;
 }
 
