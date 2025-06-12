@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_media_lottie_files",
+  "info": {
+    "displayName": "Lottie File"
+  },
+  "options": {},
+  "attributes": {
+    "desktop": {
+      "allowedTypes": [
+        "files"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "mobile": {
+      "allowedTypes": [
+        "files"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

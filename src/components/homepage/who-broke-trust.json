@@ -16,6 +16,11 @@
       "type": "component",
       "repeatable": false,
       "component": "homepage.big-food-did-item"
+    },
+    "who_is_this_guy": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.lottie-file"
     }
   }
 }

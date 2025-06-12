@@ -1,20 +1,31 @@
 {
   "collectionName": "components_homepage_real_foods",
   "info": {
-    "displayName": "Real Food"
+    "displayName": "Real Food",
+    "description": ""
   },
   "options": {},
   "attributes": {
-    "image": {
-      "type": "component",
-      "repeatable": false,
-      "component": "media.image"
-    },
     "long_description": {
       "type": "text"
     },
     "short_description": {
       "type": "text"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "button_to_barkhana": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.button"
+    },
+    "secret_ingredient": {
+      "type": "component",
+      "repeatable": false,
+      "component": "homepage.big-food-did-item"
     }
   }
 }

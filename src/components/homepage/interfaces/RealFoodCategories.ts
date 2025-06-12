@@ -6,18 +6,15 @@ import { MultiCategoryItems_NoRelations } from '../../plp/interfaces/MultiCatego
 
 export interface RealFoodCategories {
   title?: string;
-  subtitle?: any;
   multi_category_items: MultiCategoryItems[];
 }
 export interface RealFoodCategories_Plain {
   title?: string;
-  subtitle?: any;
   multi_category_items: MultiCategoryItems_Plain[];
 }
 
 export interface RealFoodCategories_NoRelations {
   title?: string;
-  subtitle?: any;
   multi_category_items: MultiCategoryItems_NoRelations[];
 }
 

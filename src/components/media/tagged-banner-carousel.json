@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_media_tagged_banner_carousels",
+  "info": {
+    "displayName": "Tagged Banner Carousel"
+  },
+  "options": {},
+  "attributes": {
+    "tag": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "media.image"
+    }
+  }
+}

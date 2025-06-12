@@ -6,16 +6,16 @@
   },
   "options": {},
   "attributes": {
-    "title_image": {
-      "type": "component",
-      "repeatable": false,
-      "component": "media.image"
-    },
     "press_quote_items": {
       "displayName": "Press Quote Items",
       "type": "component",
       "repeatable": true,
       "component": "homepage.press-quote-items"
+    },
+    "title_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image-or-video"
     }
   }
 }

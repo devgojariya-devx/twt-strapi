@@ -6,16 +6,6 @@
   },
   "options": {},
   "attributes": {
-    "comment": {
-      "type": "text"
-    },
-    "title": {
-      "type": "customField",
-      "options": {
-        "preset": "defaultHtml"
-      },
-      "customField": "plugin::ckeditor5.CKEditor"
-    },
     "subtitle": {
       "type": "text"
     },
@@ -23,6 +13,14 @@
       "type": "component",
       "repeatable": false,
       "component": "media.external-media-embed"
+    },
+    "title": {
+      "type": "text"
+    },
+    "lottie_file": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.lottie-file"
     }
   }
 }

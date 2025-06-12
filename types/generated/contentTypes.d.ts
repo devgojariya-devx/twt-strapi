@@ -700,7 +700,6 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'homepage.real-food',
         'homepage.real-food-is-flawed',
         'homepage.real-food-categories',
-        'homepage.pyaar-secret-ingredient',
         'homepage.head-to-infinite-love',
         'homepage.go-truth-seekers',
         'homepage.fixing-food',

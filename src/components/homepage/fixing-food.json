@@ -12,10 +12,10 @@
     "description": {
       "type": "text"
     },
-    "image": {
+    "lottie_file": {
       "type": "component",
       "repeatable": false,
-      "component": "media.image"
+      "component": "media.lottie-file"
     }
   }
 }

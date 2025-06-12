@@ -685,15 +685,9 @@ export interface HomepageBigFoodDidItem extends Struct.ComponentSchema {
     displayName: 'Big Food Did Item';
   };
   attributes: {
-    comment: Schema.Attribute.Text;
+    lottie_file: Schema.Attribute.Component<'media.lottie-file', false>;
     subtitle: Schema.Attribute.Text;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
+    title: Schema.Attribute.Text;
     youtube_link: Schema.Attribute.Component<
       'media.external-media-embed',
       false
@@ -709,7 +703,7 @@ export interface HomepageFixingFood extends Struct.ComponentSchema {
   };
   attributes: {
     description: Schema.Attribute.Text;
-    image: Schema.Attribute.Component<'media.image', false>;
+    lottie_file: Schema.Attribute.Component<'media.lottie-file', false>;
     title: Schema.Attribute.Text;
   };
 }
@@ -733,14 +727,15 @@ export interface HomepageGoTruthSeekers extends Struct.ComponentSchema {
 export interface HomepageHeadToInfiniteLove extends Struct.ComponentSchema {
   collectionName: 'components_homepage_head_to_infinite_loves';
   info: {
+    description: '';
     displayName: 'Head to Infinite Love';
   };
   attributes: {
-    image: Schema.Attribute.Component<'media.image-or-video', false>;
     infinite_love_button_text: Schema.Attribute.Component<
       'elements.button',
       false
     >;
+    lottie_file: Schema.Attribute.Component<'media.lottie-file', false>;
   };
 }
 
@@ -760,30 +755,20 @@ export interface HomepagePressQuoteItems extends Struct.ComponentSchema {
   };
 }
 
-export interface HomepagePyaarSecretIngredient extends Struct.ComponentSchema {
-  collectionName: 'components_homepage_pyaar_secret_ingredients';
-  info: {
-    description: '';
-    displayName: 'Pyaar: Secret Ingredient';
-    icon: '';
-  };
-  attributes: {
-    button_image: Schema.Attribute.Component<'media.icon', false>;
-    secret_ingredient_item: Schema.Attribute.Component<
-      'homepage.big-food-did-item',
-      false
-    >;
-  };
-}
-
 export interface HomepageRealFood extends Struct.ComponentSchema {
   collectionName: 'components_homepage_real_foods';
   info: {
+    description: '';
     displayName: 'Real Food';
   };
   attributes: {
-    image: Schema.Attribute.Component<'media.image', false>;
+    button_to_barkhana: Schema.Attribute.Component<'elements.button', false>;
+    image: Schema.Attribute.Component<'media.icon', false>;
     long_description: Schema.Attribute.Text;
+    secret_ingredient: Schema.Attribute.Component<
+      'homepage.big-food-did-item',
+      false
+    >;
     short_description: Schema.Attribute.Text;
   };
 }
@@ -799,13 +784,6 @@ export interface HomepageRealFoodCategories extends Struct.ComponentSchema {
       'plp.multi-category-items',
       true
     >;
-    subtitle: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
     title: Schema.Attribute.Text;
   };
 }
@@ -835,7 +813,7 @@ export interface HomepageRealPeopleLove extends Struct.ComponentSchema {
     displayName: 'Real People Love';
   };
   attributes: {
-    likes_count: Schema.Attribute.String;
+    likes_lottie: Schema.Attribute.Component<'media.lottie-file', false>;
     real_people_comments: Schema.Attribute.Component<
       'common.flippable-card-items',
       true
@@ -853,10 +831,7 @@ export interface HomepageRebuildingTheTrust extends Struct.ComponentSchema {
   };
   attributes: {
     description: Schema.Attribute.Text;
-    food_items: Schema.Attribute.Component<
-      'homepage.trust-building-food-items',
-      true
-    >;
+    food_items: Schema.Attribute.Component<'media.lottie-file', false>;
     short_story_button_text: Schema.Attribute.Text;
     short_story_description: Schema.Attribute.RichText &
       Schema.Attribute.CustomField<
@@ -865,13 +840,7 @@ export interface HomepageRebuildingTheTrust extends Struct.ComponentSchema {
           preset: 'defaultHtml';
         }
       >;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -899,7 +868,7 @@ export interface HomepageStopThePress extends Struct.ComponentSchema {
       'homepage.press-quote-items',
       true
     >;
-    title_image: Schema.Attribute.Component<'media.image', false>;
+    title_image: Schema.Attribute.Component<'media.image-or-video', false>;
   };
 }
 
@@ -930,6 +899,7 @@ export interface HomepageWhoBrokeTrust extends Struct.ComponentSchema {
       false
     >;
     read_story_button: Schema.Attribute.Component<'elements.button', false>;
+    who_is_this_guy: Schema.Attribute.Component<'media.lottie-file', false>;
   };
 }
 
@@ -1080,6 +1050,28 @@ export interface MediaImageOrVideo extends Struct.ComponentSchema {
   attributes: {
     mobile: Schema.Attribute.Media<'images' | 'videos'>;
     web: Schema.Attribute.Media<'images' | 'videos'>;
+  };
+}
+
+export interface MediaLottieFile extends Struct.ComponentSchema {
+  collectionName: 'components_media_lottie_files';
+  info: {
+    displayName: 'Lottie File';
+  };
+  attributes: {
+    desktop: Schema.Attribute.Media<'files'>;
+    mobile: Schema.Attribute.Media<'files'>;
+  };
+}
+
+export interface MediaTaggedBannerCarousel extends Struct.ComponentSchema {
+  collectionName: 'components_media_tagged_banner_carousels';
+  info: {
+    displayName: 'Tagged Banner Carousel';
+  };
+  attributes: {
+    images: Schema.Attribute.Component<'media.image', true>;
+    tag: Schema.Attribute.Component<'media.icon', false>;
   };
 }
 
@@ -2390,7 +2382,6 @@ declare module '@strapi/strapi' {
       'homepage.go-truth-seekers': HomepageGoTruthSeekers;
       'homepage.head-to-infinite-love': HomepageHeadToInfiniteLove;
       'homepage.press-quote-items': HomepagePressQuoteItems;
-      'homepage.pyaar-secret-ingredient': HomepagePyaarSecretIngredient;
       'homepage.real-food': HomepageRealFood;
       'homepage.real-food-categories': HomepageRealFoodCategories;
       'homepage.real-food-is-flawed': HomepageRealFoodIsFlawed;
@@ -2411,6 +2402,8 @@ declare module '@strapi/strapi' {
       'media.icon': MediaIcon;
       'media.image': MediaImage;
       'media.image-or-video': MediaImageOrVideo;
+      'media.lottie-file': MediaLottieFile;
+      'media.tagged-banner-carousel': MediaTaggedBannerCarousel;
       'media.video': MediaVideo;
       'pdp-templates.certificate-banner-template': PdpTemplatesCertificateBannerTemplate;
       'pdp-templates.got-a-question-template': PdpTemplatesGotAQuestionTemplate;

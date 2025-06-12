@@ -2,22 +2,28 @@
 
 import { Button } from '../../elements/interfaces/Button';
 import { BigFoodDidItem } from './BigFoodDidItem';
+import { LottieFile } from '../../media/interfaces/LottieFile';
 import { Button_Plain } from '../../elements/interfaces/Button';
 import { BigFoodDidItem_Plain } from './BigFoodDidItem';
+import { LottieFile_Plain } from '../../media/interfaces/LottieFile';
 import { Button_NoRelations } from '../../elements/interfaces/Button';
 import { BigFoodDidItem_NoRelations } from './BigFoodDidItem';
+import { LottieFile_NoRelations } from '../../media/interfaces/LottieFile';
 
 export interface WhoBrokeTrust {
   read_story_button?: Button;
   big_food_did?: BigFoodDidItem;
+  who_is_this_guy?: LottieFile;
 }
 export interface WhoBrokeTrust_Plain {
   read_story_button?: Button_Plain;
   big_food_did?: BigFoodDidItem_Plain;
+  who_is_this_guy?: LottieFile_Plain;
 }
 
 export interface WhoBrokeTrust_NoRelations {
   read_story_button?: Button_NoRelations;
   big_food_did?: BigFoodDidItem_NoRelations;
+  who_is_this_guy?: LottieFile_NoRelations;
 }
 

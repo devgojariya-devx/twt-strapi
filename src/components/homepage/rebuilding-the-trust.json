@@ -6,21 +6,8 @@
   },
   "options": {},
   "attributes": {
-    "title": {
-      "type": "customField",
-      "options": {
-        "preset": "defaultHtml"
-      },
-      "customField": "plugin::ckeditor5.CKEditor"
-    },
     "description": {
       "type": "text"
-    },
-    "food_items": {
-      "displayName": "Trust Building Food Items",
-      "type": "component",
-      "repeatable": true,
-      "component": "homepage.trust-building-food-items"
     },
     "short_story_button_text": {
       "type": "text"
@@ -31,6 +18,14 @@
         "preset": "defaultHtml"
       },
       "customField": "plugin::ckeditor5.CKEditor"
+    },
+    "title": {
+      "type": "text"
+    },
+    "food_items": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.lottie-file"
     }
   }
 }

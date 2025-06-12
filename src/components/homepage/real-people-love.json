@@ -12,13 +12,15 @@
     "subtitle": {
       "type": "text"
     },
-    "likes_count": {
-      "type": "string"
-    },
     "real_people_comments": {
       "type": "component",
       "repeatable": true,
       "component": "common.flippable-card-items"
+    },
+    "likes_lottie": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.lottie-file"
     }
   }
 }
