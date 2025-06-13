@@ -1969,6 +1969,7 @@ export interface ReviewsGangItems extends Struct.ComponentSchema {
   };
   attributes: {
     platform_name: Schema.Attribute.String;
+    redirect_link: Schema.Attribute.Text;
     thumbnail_image: Schema.Attribute.Media<'images'>;
     total_followers: Schema.Attribute.String;
   };

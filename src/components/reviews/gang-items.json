@@ -19,6 +19,9 @@
     },
     "total_followers": {
       "type": "string"
+    },
+    "redirect_link": {
+      "type": "text"
     }
   }
 }

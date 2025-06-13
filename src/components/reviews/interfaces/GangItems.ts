@@ -7,16 +7,19 @@ export interface GangItems {
   thumbnail_image?: { data: Media };
   platform_name?: string;
   total_followers?: string;
+  redirect_link?: string;
 }
 export interface GangItems_Plain {
   thumbnail_image?: Media_Plain;
   platform_name?: string;
   total_followers?: string;
+  redirect_link?: string;
 }
 
 export interface GangItems_NoRelations {
   thumbnail_image?: number;
   platform_name?: string;
   total_followers?: string;
+  redirect_link?: string;
 }
 
