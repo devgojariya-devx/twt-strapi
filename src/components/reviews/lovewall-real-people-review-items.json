@@ -17,16 +17,6 @@
     "name": {
       "type": "string"
     },
-    "comment": {
-      "type": "customField",
-      "options": {
-        "minLength": 0,
-        "enableBold": true,
-        "enableItalic": true,
-        "enableUnderline": true
-      },
-      "customField": "plugin::title-formatter.title-formatter"
-    },
     "user_image": {
       "type": "component",
       "repeatable": false,
@@ -41,6 +31,9 @@
       ]
     },
     "redirect_link": {
+      "type": "text"
+    },
+    "comment": {
       "type": "text"
     }
   }

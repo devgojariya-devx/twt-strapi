@@ -2052,16 +2052,7 @@ export interface ReviewsLovewallRealPeopleReviewItems
     displayName: 'Lovewall Real People Review Items';
   };
   attributes: {
-    comment: Schema.Attribute.String &
-      Schema.Attribute.CustomField<
-        'plugin::title-formatter.title-formatter',
-        {
-          enableBold: true;
-          enableItalic: true;
-          enableUnderline: true;
-          minLength: 0;
-        }
-      >;
+    comment: Schema.Attribute.Text;
     comment_platform: Schema.Attribute.Enumeration<
       ['INSTAGRAM', 'TWITTER', 'LINKEDIN']
     >;
@@ -2177,6 +2168,7 @@ export interface ReviewsStopThePress extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     bottom_icon: Schema.Attribute.Media<'images'>;
     press_quotes: Schema.Attribute.Component<'reviews.press-quote-items', true>;
+    redirect_link: Schema.Attribute.Text;
     title: Schema.Attribute.RichText &
       Schema.Attribute.CustomField<
         'plugin::ckeditor5.CKEditor',
