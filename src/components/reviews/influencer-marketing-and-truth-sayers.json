@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_reviews_influencer_marketing_and_truth_sayers",
+  "info": {
+    "displayName": "Influencer Marketing & Truth Sayers"
+  },
+  "options": {},
+  "attributes": {
+    "influencer_truth": {
+      "type": "component",
+      "repeatable": false,
+      "component": "reviews.influencer-truth"
+    },
+    "truth_sayers": {
+      "type": "component",
+      "repeatable": false,
+      "component": "reviews.truth-sayers"
+    }
+  }
+}

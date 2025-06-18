@@ -16,6 +16,7 @@ export interface LovewallRealPeopleReviewItems {
   comment?: any;
   user_image?: Icon;
   comment_platform?: CommentPlatformEnum;
+  redirect_link?: string;
 }
 export interface LovewallRealPeopleReviewItems_Plain {
   review_image?: Icon_Plain;
@@ -24,6 +25,7 @@ export interface LovewallRealPeopleReviewItems_Plain {
   comment?: any;
   user_image?: Icon_Plain;
   comment_platform?: CommentPlatformEnum;
+  redirect_link?: string;
 }
 
 export interface LovewallRealPeopleReviewItems_NoRelations {
@@ -33,5 +35,6 @@ export interface LovewallRealPeopleReviewItems_NoRelations {
   comment?: any;
   user_image?: Icon_NoRelations;
   comment_platform?: CommentPlatformEnum;
+  redirect_link?: string;
 }
 

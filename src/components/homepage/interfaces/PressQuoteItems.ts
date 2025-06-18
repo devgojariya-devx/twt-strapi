@@ -10,6 +10,7 @@ export interface PressQuoteItems {
   press_logo?: Icon;
   press_name?: string;
   subtitle?: string;
+  redirect_link?: string;
 }
 export interface PressQuoteItems_Plain {
   quote?: string;
@@ -17,6 +18,7 @@ export interface PressQuoteItems_Plain {
   press_logo?: Icon_Plain;
   press_name?: string;
   subtitle?: string;
+  redirect_link?: string;
 }
 
 export interface PressQuoteItems_NoRelations {
@@ -25,5 +27,6 @@ export interface PressQuoteItems_NoRelations {
   press_logo?: Icon_NoRelations;
   press_name?: string;
   subtitle?: string;
+  redirect_link?: string;
 }
 

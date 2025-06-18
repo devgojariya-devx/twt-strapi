@@ -9,9 +9,9 @@
       "type": "customField",
       "options": {
         "minLength": 0,
-        "maxLength": 255,
         "enableBold": true,
-        "enableItalic": true
+        "enableItalic": true,
+        "enableUnderline": true
       },
       "customField": "plugin::title-formatter.title-formatter"
     }

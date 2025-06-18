@@ -38,13 +38,11 @@
         "media.external-media-embed",
         "refer.refer-and-earn",
         "career.employee-photo-grid",
-        "reviews.truth-sayers",
         "reviews.stop-the-press",
         "reviews.startup-fam",
         "reviews.our-community",
         "reviews.love-for-content",
         "reviews.join-the-gang",
-        "reviews.influencer-truth",
         "reviews.celebrity-stars",
         "media.image",
         "elements.title",
@@ -118,7 +116,8 @@
         "kitchen.kitchen-title",
         "kitchen.experiment",
         "kitchen.delivery",
-        "contact-us.working-hours"
+        "contact-us.working-hours",
+        "reviews.influencer-marketing-and-truth-sayers"
       ]
     },
     "categories": {

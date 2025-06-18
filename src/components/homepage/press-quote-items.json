@@ -24,6 +24,9 @@
     },
     "subtitle": {
       "type": "string"
+    },
+    "redirect_link": {
+      "type": "text"
     }
   }
 }

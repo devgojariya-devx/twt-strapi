@@ -643,13 +643,11 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'media.external-media-embed',
         'refer.refer-and-earn',
         'career.employee-photo-grid',
-        'reviews.truth-sayers',
         'reviews.stop-the-press',
         'reviews.startup-fam',
         'reviews.our-community',
         'reviews.love-for-content',
         'reviews.join-the-gang',
-        'reviews.influencer-truth',
         'reviews.celebrity-stars',
         'media.image',
         'elements.title',
@@ -724,6 +722,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'kitchen.experiment',
         'kitchen.delivery',
         'contact-us.working-hours',
+        'reviews.influencer-marketing-and-truth-sayers',
       ]
     >;
     categories: Schema.Attribute.Relation<

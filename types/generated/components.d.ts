@@ -751,6 +751,7 @@ export interface HomepagePressQuoteItems extends Struct.ComponentSchema {
     press_logo: Schema.Attribute.Component<'media.icon', false>;
     press_name: Schema.Attribute.String;
     quote: Schema.Attribute.Text;
+    redirect_link: Schema.Attribute.Text;
     subtitle: Schema.Attribute.String;
   };
 }
@@ -941,7 +942,7 @@ export interface KitchenKitchenTitle extends Struct.ComponentSchema {
         {
           enableBold: true;
           enableItalic: true;
-          maxLength: 255;
+          enableUnderline: true;
           minLength: 0;
         }
       >;
@@ -1915,6 +1916,7 @@ export interface ReviewsCommunityPostItems extends Struct.ComponentSchema {
     >;
     comments_count: Schema.Attribute.Integer;
     likes_count: Schema.Attribute.Integer;
+    redirect_link: Schema.Attribute.Text;
     shared_count: Schema.Attribute.Integer;
     thumbnail_image: Schema.Attribute.Media<'images'>;
   };
@@ -1972,6 +1974,21 @@ export interface ReviewsGangItems extends Struct.ComponentSchema {
     redirect_link: Schema.Attribute.Text;
     thumbnail_image: Schema.Attribute.Media<'images'>;
     total_followers: Schema.Attribute.String;
+  };
+}
+
+export interface ReviewsInfluencerMarketingAndTruthSayers
+  extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_influencer_marketing_and_truth_sayers';
+  info: {
+    displayName: 'Influencer Marketing & Truth Sayers';
+  };
+  attributes: {
+    influencer_truth: Schema.Attribute.Component<
+      'reviews.influencer-truth',
+      false
+    >;
+    truth_sayers: Schema.Attribute.Component<'reviews.truth-sayers', false>;
   };
 }
 
@@ -2041,7 +2058,7 @@ export interface ReviewsLovewallRealPeopleReviewItems
         {
           enableBold: true;
           enableItalic: true;
-          maxLength: 255;
+          enableUnderline: true;
           minLength: 0;
         }
       >;
@@ -2049,6 +2066,7 @@ export interface ReviewsLovewallRealPeopleReviewItems
       ['INSTAGRAM', 'TWITTER', 'LINKEDIN']
     >;
     name: Schema.Attribute.String;
+    redirect_link: Schema.Attribute.Text;
     review_image: Schema.Attribute.Component<'media.icon', false>;
     user_image: Schema.Attribute.Component<'media.icon', false>;
     username: Schema.Attribute.String;
@@ -2468,6 +2486,7 @@ declare module '@strapi/strapi' {
       'reviews.content-items': ReviewsContentItems;
       'reviews.fam-comment-items': ReviewsFamCommentItems;
       'reviews.gang-items': ReviewsGangItems;
+      'reviews.influencer-marketing-and-truth-sayers': ReviewsInfluencerMarketingAndTruthSayers;
       'reviews.influencer-truth': ReviewsInfluencerTruth;
       'reviews.join-the-gang': ReviewsJoinTheGang;
       'reviews.love-for-content': ReviewsLoveForContent;

@@ -12,6 +12,7 @@ export interface CommunityPostItems {
   comments_count?: number;
   shared_count?: number;
   comment_items: CommunityCommentItems[];
+  redirect_link?: string;
 }
 export interface CommunityPostItems_Plain {
   thumbnail_image?: Media_Plain;
@@ -19,6 +20,7 @@ export interface CommunityPostItems_Plain {
   comments_count?: number;
   shared_count?: number;
   comment_items: CommunityCommentItems_Plain[];
+  redirect_link?: string;
 }
 
 export interface CommunityPostItems_NoRelations {
@@ -27,5 +29,6 @@ export interface CommunityPostItems_NoRelations {
   comments_count?: number;
   shared_count?: number;
   comment_items: CommunityCommentItems_NoRelations[];
+  redirect_link?: string;
 }
 
