@@ -7,17 +7,23 @@ import { GangItems_NoRelations } from './GangItems';
 export interface JoinTheGang {
   bg_color?: any;
   title?: string;
-  items: GangItems[];
+  instagram?: GangItems;
+  youtube?: GangItems;
+  twitter?: GangItems;
 }
 export interface JoinTheGang_Plain {
   bg_color?: any;
   title?: string;
-  items: GangItems_Plain[];
+  instagram?: GangItems_Plain;
+  youtube?: GangItems_Plain;
+  twitter?: GangItems_Plain;
 }
 
 export interface JoinTheGang_NoRelations {
   bg_color?: any;
   title?: string;
-  items: GangItems_NoRelations[];
+  instagram?: GangItems_NoRelations;
+  youtube?: GangItems_NoRelations;
+  twitter?: GangItems_NoRelations;
 }
 

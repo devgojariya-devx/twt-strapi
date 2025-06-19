@@ -14,9 +14,6 @@
         "images"
       ]
     },
-    "platform_name": {
-      "type": "string"
-    },
     "total_followers": {
       "type": "string"
     },

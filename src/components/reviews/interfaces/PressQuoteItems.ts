@@ -6,14 +6,17 @@ import { Media_Plain } from '../../../common/schemas-to-ts/Media';
 export interface PressQuoteItems {
   press_logo?: { data: Media };
   quote?: string;
+  redirect_link?: string;
 }
 export interface PressQuoteItems_Plain {
   press_logo?: Media_Plain;
   quote?: string;
+  redirect_link?: string;
 }
 
 export interface PressQuoteItems_NoRelations {
   press_logo?: number;
   quote?: string;
+  redirect_link?: string;
 }
 

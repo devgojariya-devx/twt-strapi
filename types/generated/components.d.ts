@@ -2013,7 +2013,6 @@ export interface ReviewsGangItems extends Struct.ComponentSchema {
     displayName: 'Gang Items';
   };
   attributes: {
-    platform_name: Schema.Attribute.String;
     redirect_link: Schema.Attribute.Text;
     thumbnail_image: Schema.Attribute.Media<'images'>;
     total_followers: Schema.Attribute.String;
@@ -2070,8 +2069,10 @@ export interface ReviewsJoinTheGang extends Struct.ComponentSchema {
   attributes: {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    items: Schema.Attribute.Component<'reviews.gang-items', true>;
+    instagram: Schema.Attribute.Component<'reviews.gang-items', false>;
     title: Schema.Attribute.String;
+    twitter: Schema.Attribute.Component<'reviews.gang-items', false>;
+    youtube: Schema.Attribute.Component<'reviews.gang-items', false>;
   };
 }
 
@@ -2145,6 +2146,7 @@ export interface ReviewsOurCommunity extends Struct.ComponentSchema {
 export interface ReviewsPressQuoteItems extends Struct.ComponentSchema {
   collectionName: 'components_reviews_press_quote_items';
   info: {
+    description: '';
     displayName: 'Press Quote Items';
   };
   attributes: {
@@ -2152,6 +2154,7 @@ export interface ReviewsPressQuoteItems extends Struct.ComponentSchema {
       'images' | 'files' | 'videos' | 'audios'
     >;
     quote: Schema.Attribute.Text;
+    redirect_link: Schema.Attribute.Text;
   };
 }
 
@@ -2212,7 +2215,6 @@ export interface ReviewsStopThePress extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     bottom_icon: Schema.Attribute.Media<'images'>;
     press_quotes: Schema.Attribute.Component<'reviews.press-quote-items', true>;
-    redirect_link: Schema.Attribute.Text;
     title: Schema.Attribute.RichText &
       Schema.Attribute.CustomField<
         'plugin::ckeditor5.CKEditor',

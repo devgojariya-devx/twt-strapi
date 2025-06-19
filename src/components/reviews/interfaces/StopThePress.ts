@@ -11,14 +11,12 @@ export interface StopThePress {
   bg_color?: any;
   press_quotes: PressQuoteItems[];
   bottom_icon?: { data: Media };
-  redirect_link?: string;
 }
 export interface StopThePress_Plain {
   title?: any;
   bg_color?: any;
   press_quotes: PressQuoteItems_Plain[];
   bottom_icon?: Media_Plain;
-  redirect_link?: string;
 }
 
 export interface StopThePress_NoRelations {
@@ -26,6 +24,5 @@ export interface StopThePress_NoRelations {
   bg_color?: any;
   press_quotes: PressQuoteItems_NoRelations[];
   bottom_icon?: number;
-  redirect_link?: string;
 }
 

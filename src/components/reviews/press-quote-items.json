@@ -1,21 +1,26 @@
 {
   "collectionName": "components_reviews_press_quote_items",
   "info": {
-    "displayName": "Press Quote Items"
+    "displayName": "Press Quote Items",
+    "description": ""
   },
   "options": {},
   "attributes": {
     "press_logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
       "allowedTypes": [
         "images",
         "files",
         "videos",
         "audios"
-      ],
-      "type": "media",
-      "multiple": false
+      ]
     },
     "quote": {
+      "type": "text"
+    },
+    "redirect_link": {
       "type": "text"
     }
   }

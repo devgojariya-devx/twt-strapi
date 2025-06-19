@@ -31,9 +31,6 @@
       "allowedTypes": [
         "images"
       ]
-    },
-    "redirect_link": {
-      "type": "text"
     }
   }
 }

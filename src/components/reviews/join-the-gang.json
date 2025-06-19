@@ -14,10 +14,20 @@
     "title": {
       "type": "string"
     },
-    "items": {
+    "instagram": {
       "displayName": "Gang Items",
       "type": "component",
-      "repeatable": true,
+      "repeatable": false,
+      "component": "reviews.gang-items"
+    },
+    "youtube": {
+      "type": "component",
+      "repeatable": false,
+      "component": "reviews.gang-items"
+    },
+    "twitter": {
+      "type": "component",
+      "repeatable": false,
       "component": "reviews.gang-items"
     }
   }
