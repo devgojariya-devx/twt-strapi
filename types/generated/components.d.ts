@@ -1431,6 +1431,16 @@ export interface PlpBorderlessProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpCollectionTitle extends Struct.ComponentSchema {
+  collectionName: 'components_plp_collection_titles';
+  info: {
+    displayName: 'Collection Title';
+  };
+  attributes: {
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface PlpDarkChocolateProductListing extends Struct.ComponentSchema {
   collectionName: 'components_plp_dark_chocolate_product_listings';
   info: {
@@ -1579,6 +1589,22 @@ export interface PlpMilkChocolateProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpMuesliProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_muesli_product_listings';
+  info: {
+    description: '';
+    displayName: 'Borderless With Variant Product Listing';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
 export interface PlpMultiCategories extends Struct.ComponentSchema {
   collectionName: 'components_plp_multi_categories';
   info: {
@@ -1625,6 +1651,23 @@ export interface PlpNothingToHide extends Struct.ComponentSchema {
       'media.external-media-embed',
       false
     >;
+  };
+}
+
+export interface PlpPeanutButterProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_peanut_butter_product_listings';
+  info: {
+    description: '';
+    displayName: 'Peanut Butter Product Listing';
+  };
+  attributes: {
+    card_lower_bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    card_upper_bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    footer_image: Schema.Attribute.Component<'media.icon', false>;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -2443,6 +2486,7 @@ declare module '@strapi/strapi' {
       'pdp.why-section': PdpWhySection;
       'plp.badaam-product-listing': PlpBadaamProductListing;
       'plp.borderless-product-listing': PlpBorderlessProductListing;
+      'plp.collection-title': PlpCollectionTitle;
       'plp.dark-chocolate-product-listing': PlpDarkChocolateProductListing;
       'plp.flavour-ingredient-items': PlpFlavourIngredientItems;
       'plp.flavour-items': PlpFlavourItems;
@@ -2453,9 +2497,11 @@ declare module '@strapi/strapi' {
       'plp.just-ingredients': PlpJustIngredients;
       'plp.long-description': PlpLongDescription;
       'plp.milk-chocolate-product-listing': PlpMilkChocolateProductListing;
+      'plp.muesli-product-listing': PlpMuesliProductListing;
       'plp.multi-categories': PlpMultiCategories;
       'plp.multi-category-items': PlpMultiCategoryItems;
       'plp.nothing-to-hide': PlpNothingToHide;
+      'plp.peanut-butter-product-listing': PlpPeanutButterProductListing;
       'plp.pick-your-protein': PlpPickYourProtein;
       'plp.pick-your-protein-items': PlpPickYourProteinItems;
       'plp.process-images': PlpProcessImages;

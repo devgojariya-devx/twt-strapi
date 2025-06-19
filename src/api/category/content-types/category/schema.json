@@ -43,6 +43,12 @@
       "relation": "manyToOne",
       "target": "api::page.page",
       "inversedBy": "categories"
+    },
+    "hashtag_comment": {
+      "type": "text"
+    },
+    "long_description": {
+      "type": "text"
     }
   }
 }

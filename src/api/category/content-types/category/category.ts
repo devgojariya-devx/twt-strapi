@@ -16,6 +16,8 @@ export interface Category {
   bg_color?: any;
   primary_color?: any;
   template?: { data: Page };
+  hashtag_comment?: string;
+  long_description?: string;
 }
 export interface Category_Plain {
   documentId: string;
@@ -27,6 +29,8 @@ export interface Category_Plain {
   bg_color?: any;
   primary_color?: any;
   template?: Page_Plain;
+  hashtag_comment?: string;
+  long_description?: string;
 }
 
 export interface Category_NoRelations {
@@ -39,6 +43,8 @@ export interface Category_NoRelations {
   bg_color?: any;
   primary_color?: any;
   template?: number;
+  hashtag_comment?: string;
+  long_description?: string;
 }
 
 export interface Category_AdminPanelLifeCycle {
@@ -51,4 +57,6 @@ export interface Category_AdminPanelLifeCycle {
   bg_color?: any;
   primary_color?: any;
   template?: AdminPanelRelationPropertyModification<Page_Plain>;
+  hashtag_comment?: string;
+  long_description?: string;
 }

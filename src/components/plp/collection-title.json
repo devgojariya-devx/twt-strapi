@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_plp_collection_titles",
+  "info": {
+    "displayName": "Collection Title"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    }
+  }
+}
