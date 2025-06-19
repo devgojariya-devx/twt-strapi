@@ -1981,6 +1981,7 @@ export interface ReviewsInfluencerMarketingAndTruthSayers
   extends Struct.ComponentSchema {
   collectionName: 'components_reviews_influencer_marketing_and_truth_sayers';
   info: {
+    description: '';
     displayName: 'Influencer Marketing & Truth Sayers';
   };
   attributes: {
@@ -2013,7 +2014,7 @@ export interface ReviewsInfluencerTruth extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     web_title_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    youtube_link: Schema.Attribute.Component<'common.social-media', false>;
+    youtube_link: Schema.Attribute.Text;
   };
 }
 
