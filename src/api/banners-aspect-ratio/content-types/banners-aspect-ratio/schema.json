@@ -18,6 +18,11 @@
     "height": {
       "type": "string",
       "regex": "\\d+"
+    },
+    "handle": {
+      "type": "string",
+      "unique": true,
+      "required": true
     }
   }
 }

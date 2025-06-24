@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_kitchen_information_items",
+  "info": {
+    "displayName": "Information Items"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

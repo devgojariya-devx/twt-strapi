@@ -930,6 +930,17 @@ export interface KitchenExperiment extends Struct.ComponentSchema {
   };
 }
 
+export interface KitchenInformationItems extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_information_items';
+  info: {
+    displayName: 'Information Items';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    icon: Schema.Attribute.Media<'images'>;
+  };
+}
+
 export interface KitchenKitchenTitle extends Struct.ComponentSchema {
   collectionName: 'components_kitchen_kitchen_titles';
   info: {
@@ -964,6 +975,35 @@ export interface KitchenKnowWhatYouEat extends Struct.ComponentSchema {
   };
 }
 
+export interface KitchenMobileViewHeader extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_mobile_view_headers';
+  info: {
+    displayName: 'Mobile View Header';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    logo: Schema.Attribute.Component<'media.icon', false>;
+  };
+}
+
+export interface KitchenOrderNowInformation extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_order_now_informations';
+  info: {
+    description: '';
+    displayName: 'Order Now Information';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    button: Schema.Attribute.Component<'elements.button', false>;
+    information_items: Schema.Attribute.Component<
+      'kitchen.information-items',
+      true
+    >;
+  };
+}
+
 export interface KitchenPromises extends Struct.ComponentSchema {
   collectionName: 'components_kitchen_promises';
   info: {
@@ -986,6 +1026,23 @@ export interface KitchenSmoothieCollection extends Struct.ComponentSchema {
   attributes: {
     smoothie_collection_items: Schema.Attribute.Component<'media.icon', true>;
     title: Schema.Attribute.Text;
+  };
+}
+
+export interface KitchenWebHeader extends Struct.ComponentSchema {
+  collectionName: 'components_kitchen_web_headers';
+  info: {
+    description: '';
+    displayName: 'Website View Header';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    logo: Schema.Attribute.Component<'media.icon', false>;
+    order_now_info: Schema.Attribute.Component<
+      'kitchen.order-now-information',
+      false
+    >;
   };
 }
 
@@ -1832,6 +1889,34 @@ export interface PlpTwoSidedProductBanner extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpUnpackingVideo extends Struct.ComponentSchema {
+  collectionName: 'components_plp_unpacking_videos';
+  info: {
+    displayName: 'Unpacking Video';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    video: Schema.Attribute.Media<'videos'>;
+  };
+}
+
+export interface PlpUsVsThem extends Struct.ComponentSchema {
+  collectionName: 'components_plp_us_vs_thems';
+  info: {
+    description: '';
+    displayName: 'Us vs Them';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    bg_image: Schema.Attribute.Media<'images'>;
+    image: Schema.Attribute.Media<'images'>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface PlpWhyChooseUs extends Struct.ComponentSchema {
   collectionName: 'components_plp_why_choose_uses';
   info: {
@@ -2450,10 +2535,14 @@ declare module '@strapi/strapi' {
       'homepage.who-broke-trust': HomepageWhoBrokeTrust;
       'kitchen.delivery': KitchenDelivery;
       'kitchen.experiment': KitchenExperiment;
+      'kitchen.information-items': KitchenInformationItems;
       'kitchen.kitchen-title': KitchenKitchenTitle;
       'kitchen.know-what-you-eat': KitchenKnowWhatYouEat;
+      'kitchen.mobile-view-header': KitchenMobileViewHeader;
+      'kitchen.order-now-information': KitchenOrderNowInformation;
       'kitchen.promises': KitchenPromises;
       'kitchen.smoothie-collection': KitchenSmoothieCollection;
+      'kitchen.web-header': KitchenWebHeader;
       'layout.footer-menu': LayoutFooterMenu;
       'media.external-media-embed': MediaExternalMediaEmbed;
       'media.icon': MediaIcon;
@@ -2514,6 +2603,8 @@ declare module '@strapi/strapi' {
       'plp.sachet-banner': PlpSachetBanner;
       'plp.shop-chocolate': PlpShopChocolate;
       'plp.two-sided-product-banner': PlpTwoSidedProductBanner;
+      'plp.unpacking-video': PlpUnpackingVideo;
+      'plp.us-vs-them': PlpUsVsThem;
       'plp.why-choose-us': PlpWhyChooseUs;
       'refer.refer-and-earn': ReferReferAndEarn;
       'refer.refer-and-earn-form': ReferReferAndEarnForm;

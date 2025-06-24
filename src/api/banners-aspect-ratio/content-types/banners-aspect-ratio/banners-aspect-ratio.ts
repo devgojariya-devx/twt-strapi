@@ -5,12 +5,14 @@ export interface BannersAspectRatio {
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   width?: string;
   height?: string;
+  handle: string;
 }
 export interface BannersAspectRatio_Plain {
   documentId: string;
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   width?: string;
   height?: string;
+  handle: string;
 }
 
 export interface BannersAspectRatio_NoRelations {
@@ -18,6 +20,7 @@ export interface BannersAspectRatio_NoRelations {
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   width?: string;
   height?: string;
+  handle: string;
 }
 
 export interface BannersAspectRatio_AdminPanelLifeCycle {
@@ -25,4 +28,5 @@ export interface BannersAspectRatio_AdminPanelLifeCycle {
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   width?: string;
   height?: string;
+  handle: string;
 }

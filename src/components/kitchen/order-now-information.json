@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_kitchen_order_now_informations",
+  "info": {
+    "displayName": "Order Now Information",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.button"
+    },
+    "information_items": {
+      "displayName": "Information Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "kitchen.information-items"
+    },
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    }
+  }
+}

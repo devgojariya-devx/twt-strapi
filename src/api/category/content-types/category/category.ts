@@ -18,6 +18,8 @@ export interface Category {
   template?: { data: Page };
   hashtag_comment?: string;
   long_description?: string;
+  breadcrumb?: any;
+  show_breadcrumb?: boolean;
 }
 export interface Category_Plain {
   documentId: string;
@@ -31,6 +33,8 @@ export interface Category_Plain {
   template?: Page_Plain;
   hashtag_comment?: string;
   long_description?: string;
+  breadcrumb?: any;
+  show_breadcrumb?: boolean;
 }
 
 export interface Category_NoRelations {
@@ -45,6 +49,8 @@ export interface Category_NoRelations {
   template?: number;
   hashtag_comment?: string;
   long_description?: string;
+  breadcrumb?: any;
+  show_breadcrumb?: boolean;
 }
 
 export interface Category_AdminPanelLifeCycle {
@@ -59,4 +65,6 @@ export interface Category_AdminPanelLifeCycle {
   template?: AdminPanelRelationPropertyModification<Page_Plain>;
   hashtag_comment?: string;
   long_description?: string;
+  breadcrumb?: any;
+  show_breadcrumb?: boolean;
 }

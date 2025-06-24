@@ -385,6 +385,9 @@ export interface ApiBannersAspectRatioBannersAspectRatio
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    handle: Schema.Attribute.String &
+      Schema.Attribute.Required &
+      Schema.Attribute.Unique;
     height: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
@@ -447,6 +450,7 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
   attributes: {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    breadcrumb: Schema.Attribute.Blocks;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -468,6 +472,8 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
     primary_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     publishedAt: Schema.Attribute.DateTime;
+    show_breadcrumb: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<false>;
     systemId: Schema.Attribute.String;
     template: Schema.Attribute.Relation<'manyToOne', 'api::page.page'>;
     title: Schema.Attribute.String;

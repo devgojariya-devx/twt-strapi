@@ -49,6 +49,13 @@
     },
     "long_description": {
       "type": "text"
+    },
+    "breadcrumb": {
+      "type": "blocks"
+    },
+    "show_breadcrumb": {
+      "type": "boolean",
+      "default": false
     }
   }
 }

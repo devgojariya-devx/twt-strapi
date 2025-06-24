@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_kitchen_web_headers",
+  "info": {
+    "displayName": "Website View Header",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "logo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.icon"
+    },
+    "order_now_info": {
+      "type": "component",
+      "repeatable": false,
+      "component": "kitchen.order-now-information"
+    }
+  }
+}
