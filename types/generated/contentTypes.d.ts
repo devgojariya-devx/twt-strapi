@@ -731,6 +731,12 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'kitchen.delivery',
         'contact-us.working-hours',
         'reviews.influencer-marketing-and-truth-sayers',
+        'plp.us-vs-them',
+        'plp.unpacking-video',
+        'plp.peanut-butter-product-listing',
+        'kitchen.web-header',
+        'kitchen.order-now-information',
+        'kitchen.mobile-view-header',
       ]
     >;
     categories: Schema.Attribute.Relation<
