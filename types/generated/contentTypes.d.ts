@@ -737,6 +737,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'kitchen.web-header',
         'kitchen.order-now-information',
         'kitchen.mobile-view-header',
+        'privacy-policy.privacy-policy',
       ]
     >;
     categories: Schema.Attribute.Relation<

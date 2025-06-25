@@ -123,7 +123,8 @@
         "plp.peanut-butter-product-listing",
         "kitchen.web-header",
         "kitchen.order-now-information",
-        "kitchen.mobile-view-header"
+        "kitchen.mobile-view-header",
+        "privacy-policy.privacy-policy"
       ]
     },
     "categories": {

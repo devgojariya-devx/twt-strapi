@@ -1932,6 +1932,38 @@ export interface PlpWhyChooseUs extends Struct.ComponentSchema {
   };
 }
 
+export interface PrivacyPolicyPrivacyPolicy extends Struct.ComponentSchema {
+  collectionName: 'components_privacy_policy_privacy_policies';
+  info: {
+    displayName: 'Privacy Policy';
+  };
+  attributes: {
+    privacy_policy_items: Schema.Attribute.Component<
+      'privacy-policy.privacy-policy-items',
+      true
+    >;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface PrivacyPolicyPrivacyPolicyItems
+  extends Struct.ComponentSchema {
+  collectionName: 'components_privacy_policy_privacy_policy_items';
+  info: {
+    displayName: 'Privacy Policy Items';
+  };
+  attributes: {
+    description: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface ReferReferAndEarn extends Struct.ComponentSchema {
   collectionName: 'components_refer_refer_and_earns';
   info: {
@@ -2606,6 +2638,8 @@ declare module '@strapi/strapi' {
       'plp.unpacking-video': PlpUnpackingVideo;
       'plp.us-vs-them': PlpUsVsThem;
       'plp.why-choose-us': PlpWhyChooseUs;
+      'privacy-policy.privacy-policy': PrivacyPolicyPrivacyPolicy;
+      'privacy-policy.privacy-policy-items': PrivacyPolicyPrivacyPolicyItems;
       'refer.refer-and-earn': ReferReferAndEarn;
       'refer.refer-and-earn-form': ReferReferAndEarnForm;
       'refer.refer-and-earn-thank-you-page': ReferReferAndEarnThankYouPage;

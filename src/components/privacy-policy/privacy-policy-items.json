@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_privacy_policy_privacy_policy_items",
+  "info": {
+    "displayName": "Privacy Policy Items"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "customField",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "customField": "plugin::ckeditor5.CKEditor"
+    }
+  }
+}

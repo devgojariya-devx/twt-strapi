@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_privacy_policy_privacy_policies",
+  "info": {
+    "displayName": "Privacy Policy"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "privacy_policy_items": {
+      "displayName": "Privacy Policy Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "privacy-policy.privacy-policy-items"
+    }
+  }
+}
