@@ -415,6 +415,10 @@ export interface ApiCartCart extends Struct.SingleTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    bottom_announcement_bar: Schema.Attribute.Component<
+      'cart.cart-announcement-bar',
+      false
+    >;
     button: Schema.Attribute.Component<'elements.button', false>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -426,6 +430,10 @@ export interface ApiCartCart extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
     title: Schema.Attribute.Text;
+    top_announcement_bar: Schema.Attribute.Component<
+      'cart.cart-announcement-bar',
+      false
+    >;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -593,6 +601,7 @@ export interface ApiGlobalSettingGlobalSetting extends Struct.SingleTypeSchema {
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    whatsapp_icon: Schema.Attribute.Component<'elements.icon-title', false>;
   };
 }
 
@@ -760,6 +769,8 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
     products: Schema.Attribute.Relation<'oneToMany', 'api::product.product'>;
     publishedAt: Schema.Attribute.DateTime;
     seo: Schema.Attribute.Component<'shared.seo', false>;
+    show_whatsapp_icon: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;

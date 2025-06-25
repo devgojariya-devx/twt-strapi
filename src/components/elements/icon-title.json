@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_elements_icon_titles",
+  "info": {
+    "displayName": "Icon Title"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "redirect_link": {
+      "type": "text"
+    }
+  }
+}

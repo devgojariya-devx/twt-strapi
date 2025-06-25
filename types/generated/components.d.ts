@@ -102,7 +102,7 @@ export interface CareerHiringProcess extends Struct.ComponentSchema {
   attributes: {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    image: Schema.Attribute.Media<'images'>;
+    image: Schema.Attribute.Component<'media.image', false>;
     title: Schema.Attribute.Text;
   };
 }
@@ -248,12 +248,27 @@ export interface CareerYoutubeBanner extends Struct.ComponentSchema {
   };
   attributes: {
     auto_play: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
-    bg_image: Schema.Attribute.Media<'images'>;
+    bg_image: Schema.Attribute.Component<'media.image', false>;
     button_text: Schema.Attribute.String;
     description: Schema.Attribute.Text;
-    thumbnail_image: Schema.Attribute.Media<'images'>;
+    thumbnail_video: Schema.Attribute.Component<'media.video', false>;
     title: Schema.Attribute.Text;
     youtube_link: Schema.Attribute.Text;
+  };
+}
+
+export interface CartCartAnnouncementBar extends Struct.ComponentSchema {
+  collectionName: 'components_cart_cart_announcement_bars';
+  info: {
+    displayName: 'Cart Announcement Bar';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    icon: Schema.Attribute.Component<'media.icon', false>;
+    title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -558,6 +573,17 @@ export interface ElementsHtmlEditor extends Struct.ComponentSchema {
           preset: 'defaultHtml';
         }
       >;
+  };
+}
+
+export interface ElementsIconTitle extends Struct.ComponentSchema {
+  collectionName: 'components_elements_icon_titles';
+  info: {
+    displayName: 'Icon Title';
+  };
+  attributes: {
+    icon: Schema.Attribute.Media<'images'>;
+    redirect_link: Schema.Attribute.Text;
   };
 }
 
@@ -2519,6 +2545,7 @@ declare module '@strapi/strapi' {
       'career.values': CareerValues;
       'career.whole-gang': CareerWholeGang;
       'career.youtube-banner': CareerYoutubeBanner;
+      'cart.cart-announcement-bar': CartCartAnnouncementBar;
       'certificates.certificate-items': CertificatesCertificateItems;
       'certificates.certificate-manager': CertificatesCertificateManager;
       'common.announcement-bar': CommonAnnouncementBar;
@@ -2542,6 +2569,7 @@ declare module '@strapi/strapi' {
       'elements.button': ElementsButton;
       'elements.header': ElementsHeader;
       'elements.html-editor': ElementsHtmlEditor;
+      'elements.icon-title': ElementsIconTitle;
       'elements.key-value': ElementsKeyValue;
       'elements.link-text': ElementsLinkText;
       'elements.title': ElementsTitle;

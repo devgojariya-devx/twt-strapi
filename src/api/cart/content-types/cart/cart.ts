@@ -3,11 +3,14 @@
 import { Media } from '../../../../common/schemas-to-ts/Media';
 import { SearchUpsellCollections } from '../../../../components/search/interfaces/SearchUpsellCollections';
 import { Button } from '../../../../components/elements/interfaces/Button';
+import { CartAnnouncementBar } from '../../../../components/cart/interfaces/CartAnnouncementBar';
 import { Media_Plain } from '../../../../common/schemas-to-ts/Media';
 import { SearchUpsellCollections_Plain } from '../../../../components/search/interfaces/SearchUpsellCollections';
 import { Button_Plain } from '../../../../components/elements/interfaces/Button';
+import { CartAnnouncementBar_Plain } from '../../../../components/cart/interfaces/CartAnnouncementBar';
 import { SearchUpsellCollections_NoRelations } from '../../../../components/search/interfaces/SearchUpsellCollections';
 import { Button_NoRelations } from '../../../../components/elements/interfaces/Button';
+import { CartAnnouncementBar_NoRelations } from '../../../../components/cart/interfaces/CartAnnouncementBar';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export interface Cart {
@@ -18,6 +21,8 @@ export interface Cart {
   icon?: { data: Media };
   upsell_categories: SearchUpsellCollections[];
   button?: Button;
+  top_announcement_bar?: CartAnnouncementBar;
+  bottom_announcement_bar?: CartAnnouncementBar;
 }
 export interface Cart_Plain {
   documentId: string;
@@ -27,6 +32,8 @@ export interface Cart_Plain {
   icon?: Media_Plain;
   upsell_categories: SearchUpsellCollections_Plain[];
   button?: Button_Plain;
+  top_announcement_bar?: CartAnnouncementBar_Plain;
+  bottom_announcement_bar?: CartAnnouncementBar_Plain;
 }
 
 export interface Cart_NoRelations {
@@ -37,6 +44,8 @@ export interface Cart_NoRelations {
   icon?: number;
   upsell_categories: SearchUpsellCollections_NoRelations[];
   button?: Button_NoRelations;
+  top_announcement_bar?: CartAnnouncementBar_NoRelations;
+  bottom_announcement_bar?: CartAnnouncementBar_NoRelations;
 }
 
 export interface Cart_AdminPanelLifeCycle {
@@ -47,4 +56,6 @@ export interface Cart_AdminPanelLifeCycle {
   icon?: AdminPanelRelationPropertyModification<Media_Plain>;
   upsell_categories: SearchUpsellCollections_Plain[];
   button?: Button_Plain;
+  top_announcement_bar?: CartAnnouncementBar_Plain;
+  bottom_announcement_bar?: CartAnnouncementBar_Plain;
 }

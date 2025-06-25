@@ -45,6 +45,12 @@
     },
     "note_on_price_for_bundles": {
       "type": "text"
+    },
+    "whatsapp_icon": {
+      "displayName": "Icon Title",
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.icon-title"
     }
   }
 }

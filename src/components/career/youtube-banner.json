@@ -6,14 +6,6 @@
   },
   "options": {},
   "attributes": {
-    "bg_image": {
-      "type": "media",
-      "multiple": false,
-      "required": false,
-      "allowedTypes": [
-        "images"
-      ]
-    },
     "title": {
       "type": "text"
     },
@@ -26,16 +18,19 @@
     "youtube_link": {
       "type": "text"
     },
-    "thumbnail_image": {
-      "allowedTypes": [
-        "images"
-      ],
-      "type": "media",
-      "multiple": false
-    },
     "auto_play": {
       "type": "boolean",
       "default": true
+    },
+    "bg_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    },
+    "thumbnail_video": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.video"
     }
   }
 }
