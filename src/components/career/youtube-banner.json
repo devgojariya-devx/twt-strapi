@@ -28,9 +28,10 @@
       "component": "media.image"
     },
     "thumbnail_video": {
+      "displayName": "Video Web & Mobile",
       "type": "component",
       "repeatable": false,
-      "component": "media.video"
+      "component": "media.video-web-and-mobile"
     }
   }
 }

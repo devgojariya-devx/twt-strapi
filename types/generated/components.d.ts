@@ -251,7 +251,10 @@ export interface CareerYoutubeBanner extends Struct.ComponentSchema {
     bg_image: Schema.Attribute.Component<'media.image', false>;
     button_text: Schema.Attribute.String;
     description: Schema.Attribute.Text;
-    thumbnail_video: Schema.Attribute.Component<'media.video', false>;
+    thumbnail_video: Schema.Attribute.Component<
+      'media.video-web-and-mobile',
+      false
+    >;
     title: Schema.Attribute.Text;
     youtube_link: Schema.Attribute.Text;
   };
@@ -1166,6 +1169,17 @@ export interface MediaVideo extends Struct.ComponentSchema {
   };
   attributes: {
     video: Schema.Attribute.Media<'videos'>;
+  };
+}
+
+export interface MediaVideoWebAndMobile extends Struct.ComponentSchema {
+  collectionName: 'components_media_video_web_and_mobiles';
+  info: {
+    displayName: 'Video Web & Mobile';
+  };
+  attributes: {
+    mobile: Schema.Attribute.Media<'videos'>;
+    web: Schema.Attribute.Media<'videos'>;
   };
 }
 
@@ -2611,6 +2625,7 @@ declare module '@strapi/strapi' {
       'media.lottie-file': MediaLottieFile;
       'media.tagged-banner-carousel': MediaTaggedBannerCarousel;
       'media.video': MediaVideo;
+      'media.video-web-and-mobile': MediaVideoWebAndMobile;
       'pdp-templates.certificate-banner-template': PdpTemplatesCertificateBannerTemplate;
       'pdp-templates.got-a-question-template': PdpTemplatesGotAQuestionTemplate;
       'pdp-templates.ingredient-details-template': PdpTemplatesIngredientDetailsTemplate;

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_media_video_web_and_mobiles",
+  "info": {
+    "displayName": "Video Web & Mobile"
+  },
+  "options": {},
+  "attributes": {
+    "web": {
+      "allowedTypes": [
+        "videos"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "mobile": {
+      "allowedTypes": [
+        "videos"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}
