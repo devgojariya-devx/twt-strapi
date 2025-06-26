@@ -7,17 +7,20 @@ import { PeopleLivingValueItems_NoRelations } from './PeopleLivingValueItems';
 export interface PeopleLivingValues {
   bg_color?: any;
   people_value_items: PeopleLivingValueItems[];
-  title?: any;
+  title?: string;
+  title_color?: any;
 }
 export interface PeopleLivingValues_Plain {
   bg_color?: any;
   people_value_items: PeopleLivingValueItems_Plain[];
-  title?: any;
+  title?: string;
+  title_color?: any;
 }
 
 export interface PeopleLivingValues_NoRelations {
   bg_color?: any;
   people_value_items: PeopleLivingValueItems_NoRelations[];
-  title?: any;
+  title?: string;
+  title_color?: any;
 }
 

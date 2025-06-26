@@ -8,12 +8,14 @@ export interface PeopleLivingValueItems {
   description?: string;
   footer_text?: any;
   footer_icon?: { data: Media };
+  name?: string;
 }
 export interface PeopleLivingValueItems_Plain {
   people_image?: Media_Plain;
   description?: string;
   footer_text?: any;
   footer_icon?: Media_Plain;
+  name?: string;
 }
 
 export interface PeopleLivingValueItems_NoRelations {
@@ -21,5 +23,6 @@ export interface PeopleLivingValueItems_NoRelations {
   description?: string;
   footer_text?: any;
   footer_icon?: number;
+  name?: string;
 }
 

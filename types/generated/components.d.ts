@@ -132,6 +132,7 @@ export interface CareerPeopleLivingValueItems extends Struct.ComponentSchema {
           preset: 'defaultHtml';
         }
       >;
+    name: Schema.Attribute.Text;
     people_image: Schema.Attribute.Media<'images'>;
   };
 }
@@ -149,13 +150,9 @@ export interface CareerPeopleLivingValues extends Struct.ComponentSchema {
       'career.people-living-value-items',
       true
     >;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
+    title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
   };
 }
 
@@ -209,13 +206,12 @@ export interface CareerValues extends Struct.ComponentSchema {
   attributes: {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    title: Schema.Attribute.RichText &
-      Schema.Attribute.CustomField<
-        'plugin::ckeditor5.CKEditor',
-        {
-          preset: 'defaultHtml';
-        }
-      >;
+    subtitle: Schema.Attribute.Text;
+    subtitle_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     value_items: Schema.Attribute.Component<'career.value-items', true>;
   };
 }

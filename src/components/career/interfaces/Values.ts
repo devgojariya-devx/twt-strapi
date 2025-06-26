@@ -6,18 +6,27 @@ import { ValueItems_NoRelations } from './ValueItems';
 
 export interface Values {
   bg_color?: any;
-  title?: any;
   value_items: ValueItems[];
+  title?: string;
+  subtitle?: string;
+  title_color?: any;
+  subtitle_color?: any;
 }
 export interface Values_Plain {
   bg_color?: any;
-  title?: any;
   value_items: ValueItems_Plain[];
+  title?: string;
+  subtitle?: string;
+  title_color?: any;
+  subtitle_color?: any;
 }
 
 export interface Values_NoRelations {
   bg_color?: any;
-  title?: any;
   value_items: ValueItems_NoRelations[];
+  title?: string;
+  subtitle?: string;
+  title_color?: any;
+  subtitle_color?: any;
 }
 

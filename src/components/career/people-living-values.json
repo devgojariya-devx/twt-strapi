@@ -18,11 +18,12 @@
       "component": "career.people-living-value-items"
     },
     "title": {
+      "type": "text"
+    },
+    "title_color": {
       "type": "customField",
-      "options": {
-        "preset": "defaultHtml"
-      },
-      "customField": "plugin::ckeditor5.CKEditor"
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
     }
   }
 }
