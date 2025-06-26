@@ -32,6 +32,9 @@
       "type": "relation",
       "relation": "oneToOne",
       "target": "api::variant-tag.variant-tag"
+    },
+    "product_weight_info": {
+      "type": "text"
     }
   }
 }

@@ -14,6 +14,7 @@ export interface ProductVariant {
   sku?: string;
   product?: { data: Product };
   tag?: { data: VariantTag };
+  product_weight_info?: string;
 }
 export interface ProductVariant_Plain {
   documentId: string;
@@ -23,6 +24,7 @@ export interface ProductVariant_Plain {
   sku?: string;
   product?: Product_Plain;
   tag?: VariantTag_Plain;
+  product_weight_info?: string;
 }
 
 export interface ProductVariant_NoRelations {
@@ -33,6 +35,7 @@ export interface ProductVariant_NoRelations {
   sku?: string;
   product?: number;
   tag?: number;
+  product_weight_info?: string;
 }
 
 export interface ProductVariant_AdminPanelLifeCycle {
@@ -43,4 +46,5 @@ export interface ProductVariant_AdminPanelLifeCycle {
   sku?: string;
   product?: AdminPanelRelationPropertyModification<Product_Plain>;
   tag?: AdminPanelRelationPropertyModification<VariantTag_Plain>;
+  product_weight_info?: string;
 }
