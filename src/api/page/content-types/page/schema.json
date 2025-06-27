@@ -18,7 +18,12 @@
     },
     "page_type": {
       "type": "enumeration",
-      "enum": ["PAGE", "INDEX", "CATEGORY", "PRODUCT"],
+      "enum": [
+        "PAGE",
+        "INDEX",
+        "CATEGORY",
+        "PRODUCT"
+      ],
       "required": true
     },
     "blocks": {
@@ -119,7 +124,8 @@
         "reviews.our-community",
         "reviews.real-people-reviews",
         "reviews.startup-fam",
-        "reviews.stop-the-press"
+        "reviews.stop-the-press",
+        "surprise-qr.form"
       ]
     },
     "categories": {

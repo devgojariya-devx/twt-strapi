@@ -747,6 +747,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'reviews.real-people-reviews',
         'reviews.startup-fam',
         'reviews.stop-the-press',
+        'surprise-qr.form',
       ]
     >;
     categories: Schema.Attribute.Relation<
