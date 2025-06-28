@@ -27,6 +27,13 @@
     },
     "coupon_code": {
       "type": "string"
+    },
+    "coupon_code_image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
     }
   }
 }

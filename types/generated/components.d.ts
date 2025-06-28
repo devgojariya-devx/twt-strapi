@@ -2523,6 +2523,7 @@ export interface SurpriseQrFormSubmissionItem extends Struct.ComponentSchema {
     action_link: Schema.Attribute.Text;
     button_title: Schema.Attribute.Text;
     coupon_code: Schema.Attribute.String;
+    coupon_code_image: Schema.Attribute.Media<'images'>;
     description: Schema.Attribute.String &
       Schema.Attribute.CustomField<
         'plugin::title-formatter.title-formatter',
