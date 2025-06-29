@@ -1676,8 +1676,8 @@ export interface PlpLoverOfMovement extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     image: Schema.Attribute.Component<'banner.single-banner', false>;
-    subtitle: Schema.Attribute.String;
-    title: Schema.Attribute.String;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
   };
 }
 
