@@ -1666,6 +1666,21 @@ export interface PlpLongDescription extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpLoverOfMovement extends Struct.ComponentSchema {
+  collectionName: 'components_plp_lover_of_movements';
+  info: {
+    description: '';
+    displayName: 'Lover Of Movement';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    image: Schema.Attribute.Component<'banner.single-banner', false>;
+    subtitle: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface PlpMilkChocolateProductListing extends Struct.ComponentSchema {
   collectionName: 'components_plp_milk_chocolate_product_listings';
   info: {
@@ -2659,6 +2674,7 @@ declare module '@strapi/strapi' {
       'plp.just-ingredient-items': PlpJustIngredientItems;
       'plp.just-ingredients': PlpJustIngredients;
       'plp.long-description': PlpLongDescription;
+      'plp.lover-of-movement': PlpLoverOfMovement;
       'plp.milk-chocolate-product-listing': PlpMilkChocolateProductListing;
       'plp.muesli-product-listing': PlpMuesliProductListing;
       'plp.multi-categories': PlpMultiCategories;
