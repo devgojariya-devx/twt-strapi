@@ -719,6 +719,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.indulgent-flavours',
         'plp.just-ingredients',
         'plp.long-description',
+        'plp.lover-of-movement',
         'plp.milk-chocolate-product-listing',
         'plp.multi-categories',
         'plp.nothing-to-hide',
