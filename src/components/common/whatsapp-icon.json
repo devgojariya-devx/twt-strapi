@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_common_whatsapp_icons",
+  "info": {
+    "displayName": "Whatsapp Icon"
+  },
+  "options": {},
+  "attributes": {
+    "show_whatsapp_icon": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

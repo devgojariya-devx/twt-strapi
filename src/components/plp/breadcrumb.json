@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_plp_breadcrumbs",
+  "info": {
+    "displayName": "Breadcrumb"
+  },
+  "options": {},
+  "attributes": {
+    "show_breadcrumb": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

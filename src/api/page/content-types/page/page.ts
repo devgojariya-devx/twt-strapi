@@ -24,7 +24,9 @@ export interface Page {
   categories: { data: Category[] };
   products: { data: Product[] };
   seo?: Seo;
-  show_whatsapp_icon?: boolean;
+  show_header?: boolean;
+  show_footer?: boolean;
+  show_announcement_bar?: boolean;
 }
 export interface Page_Plain {
   documentId: string;
@@ -35,7 +37,9 @@ export interface Page_Plain {
   categories: Category_Plain[];
   products: Product_Plain[];
   seo?: Seo_Plain;
-  show_whatsapp_icon?: boolean;
+  show_header?: boolean;
+  show_footer?: boolean;
+  show_announcement_bar?: boolean;
 }
 
 export interface Page_NoRelations {
@@ -47,7 +51,9 @@ export interface Page_NoRelations {
   categories: number[];
   products: number[];
   seo?: Seo_NoRelations;
-  show_whatsapp_icon?: boolean;
+  show_header?: boolean;
+  show_footer?: boolean;
+  show_announcement_bar?: boolean;
 }
 
 export interface Page_AdminPanelLifeCycle {
@@ -59,5 +65,7 @@ export interface Page_AdminPanelLifeCycle {
   categories: AdminPanelRelationPropertyModification<Category_Plain>;
   products: AdminPanelRelationPropertyModification<Product_Plain>;
   seo?: Seo_Plain;
-  show_whatsapp_icon?: boolean;
+  show_header?: boolean;
+  show_footer?: boolean;
+  show_announcement_bar?: boolean;
 }

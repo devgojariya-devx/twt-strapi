@@ -18,7 +18,12 @@
     },
     "page_type": {
       "type": "enumeration",
-      "enum": ["PAGE", "INDEX", "CATEGORY", "PRODUCT"],
+      "enum": [
+        "PAGE",
+        "INDEX",
+        "CATEGORY",
+        "PRODUCT"
+      ],
       "required": true
     },
     "blocks": {
@@ -142,9 +147,17 @@
       "repeatable": false,
       "component": "shared.seo"
     },
-    "show_whatsapp_icon": {
+    "show_header": {
       "type": "boolean",
-      "default": false
+      "default": true
+    },
+    "show_footer": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_announcement_bar": {
+      "type": "boolean",
+      "default": true
     }
   }
 }

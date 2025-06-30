@@ -20,6 +20,7 @@ export interface BannerWithTitle {
   show_on?: ShowOnEnum;
   bg_image?: { data: Media };
   image?: SingleBanner;
+  max_width?: number;
 }
 export interface BannerWithTitle_Plain {
   title?: string;
@@ -30,6 +31,7 @@ export interface BannerWithTitle_Plain {
   show_on?: ShowOnEnum;
   bg_image?: Media_Plain;
   image?: SingleBanner_Plain;
+  max_width?: number;
 }
 
 export interface BannerWithTitle_NoRelations {
@@ -41,5 +43,6 @@ export interface BannerWithTitle_NoRelations {
   show_on?: ShowOnEnum;
   bg_image?: number;
   image?: SingleBanner_NoRelations;
+  max_width?: number;
 }
 

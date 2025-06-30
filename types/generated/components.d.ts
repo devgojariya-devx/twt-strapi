@@ -22,6 +22,7 @@ export interface BannerBannerWithTitle extends Struct.ComponentSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     bg_image: Schema.Attribute.Media<'images'>;
     image: Schema.Attribute.Component<'banner.single-banner', false>;
+    max_width: Schema.Attribute.Integer;
     show_on: Schema.Attribute.Enumeration<['WEB', 'MOBILE', 'BOTH']> &
       Schema.Attribute.DefaultTo<'BOTH'>;
     subtitle: Schema.Attribute.Text;
@@ -395,6 +396,17 @@ export interface CommonTitles extends Struct.ComponentSchema {
   };
   attributes: {
     title: Schema.Attribute.String;
+  };
+}
+
+export interface CommonWhatsappIcon extends Struct.ComponentSchema {
+  collectionName: 'components_common_whatsapp_icons';
+  info: {
+    displayName: 'Whatsapp Icon';
+  };
+  attributes: {
+    show_whatsapp_icon: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<true>;
   };
 }
 
@@ -1545,6 +1557,17 @@ export interface PlpBorderlessProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpBreadcrumb extends Struct.ComponentSchema {
+  collectionName: 'components_plp_breadcrumbs';
+  info: {
+    displayName: 'Breadcrumb';
+  };
+  attributes: {
+    show_breadcrumb: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<true>;
+  };
+}
+
 export interface PlpCollectionTitle extends Struct.ComponentSchema {
   collectionName: 'components_plp_collection_titles';
   info: {
@@ -2604,6 +2627,7 @@ declare module '@strapi/strapi' {
       'common.press-logo-marquee': CommonPressLogoMarquee;
       'common.social-media': CommonSocialMedia;
       'common.titles': CommonTitles;
+      'common.whatsapp-icon': CommonWhatsappIcon;
       'contact-us.chat-button': ContactUsChatButton;
       'contact-us.contact-info': ContactUsContactInfo;
       'contact-us.contact-info-items': ContactUsContactInfoItems;
@@ -2686,6 +2710,7 @@ declare module '@strapi/strapi' {
       'plp.badaam-just-ingredients': PlpBadaamJustIngredients;
       'plp.badaam-product-listing': PlpBadaamProductListing;
       'plp.borderless-product-listing': PlpBorderlessProductListing;
+      'plp.breadcrumb': PlpBreadcrumb;
       'plp.collection-title': PlpCollectionTitle;
       'plp.dark-chocolate-product-listing': PlpDarkChocolateProductListing;
       'plp.flavour-ingredient-items': PlpFlavourIngredientItems;

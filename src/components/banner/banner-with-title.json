@@ -48,6 +48,9 @@
       "type": "component",
       "repeatable": false,
       "component": "banner.single-banner"
+    },
+    "max_width": {
+      "type": "integer"
     }
   }
 }

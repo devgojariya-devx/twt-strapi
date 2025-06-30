@@ -19,7 +19,6 @@ export interface Category {
   hashtag_comment?: string;
   long_description?: string;
   breadcrumb?: any;
-  show_breadcrumb?: boolean;
 }
 export interface Category_Plain {
   documentId: string;
@@ -34,7 +33,6 @@ export interface Category_Plain {
   hashtag_comment?: string;
   long_description?: string;
   breadcrumb?: any;
-  show_breadcrumb?: boolean;
 }
 
 export interface Category_NoRelations {
@@ -50,7 +48,6 @@ export interface Category_NoRelations {
   hashtag_comment?: string;
   long_description?: string;
   breadcrumb?: any;
-  show_breadcrumb?: boolean;
 }
 
 export interface Category_AdminPanelLifeCycle {
@@ -66,5 +63,4 @@ export interface Category_AdminPanelLifeCycle {
   hashtag_comment?: string;
   long_description?: string;
   breadcrumb?: any;
-  show_breadcrumb?: boolean;
 }

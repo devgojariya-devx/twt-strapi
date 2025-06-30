@@ -480,8 +480,6 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
     primary_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     publishedAt: Schema.Attribute.DateTime;
-    show_breadcrumb: Schema.Attribute.Boolean &
-      Schema.Attribute.DefaultTo<false>;
     systemId: Schema.Attribute.String;
     template: Schema.Attribute.Relation<'manyToOne', 'api::page.page'>;
     title: Schema.Attribute.String;
@@ -772,8 +770,10 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
     products: Schema.Attribute.Relation<'oneToMany', 'api::product.product'>;
     publishedAt: Schema.Attribute.DateTime;
     seo: Schema.Attribute.Component<'shared.seo', false>;
-    show_whatsapp_icon: Schema.Attribute.Boolean &
-      Schema.Attribute.DefaultTo<false>;
+    show_announcement_bar: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<true>;
+    show_footer: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
+    show_header: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
