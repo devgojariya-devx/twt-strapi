@@ -1492,6 +1492,27 @@ export interface PdpWhySection extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpBadaamJustIngredients extends Struct.ComponentSchema {
+  collectionName: 'components_plp_badaam_just_ingredients';
+  info: {
+    description: '';
+    displayName: 'Badaam Just Ingredients';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    button: Schema.Attribute.Component<'elements.button', false>;
+    ingredient_items: Schema.Attribute.Component<
+      'plp.flavour-ingredient-items',
+      true
+    >;
+    outer_bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
+}
+
 export interface PlpBadaamProductListing extends Struct.ComponentSchema {
   collectionName: 'components_plp_badaam_product_listings';
   info: {
@@ -2662,6 +2683,7 @@ declare module '@strapi/strapi' {
       'pdp.whats-inside': PdpWhatsInside;
       'pdp.whats-inside-details': PdpWhatsInsideDetails;
       'pdp.why-section': PdpWhySection;
+      'plp.badaam-just-ingredients': PlpBadaamJustIngredients;
       'plp.badaam-product-listing': PlpBadaamProductListing;
       'plp.borderless-product-listing': PlpBorderlessProductListing;
       'plp.collection-title': PlpCollectionTitle;
