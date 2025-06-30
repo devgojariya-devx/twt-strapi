@@ -712,6 +712,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'pdp-templates.review-template',
         'pdp-templates.whats-inside-template',
         'pdp-templates.why-section-template',
+        'plp.badaam-just-ingredients',
         'plp.badaam-product-listing',
         'plp.borderless-product-listing',
         'plp.dark-chocolate-product-listing',
