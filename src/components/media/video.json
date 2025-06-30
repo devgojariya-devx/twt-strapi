@@ -1,16 +1,31 @@
 {
   "collectionName": "components_media_videos",
   "info": {
-    "displayName": "Video"
+    "displayName": "Video",
+    "description": ""
   },
   "options": {},
   "attributes": {
     "video": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
       "allowedTypes": [
         "videos"
-      ],
-      "type": "media",
-      "multiple": false
+      ]
+    },
+    "aspect_ratio": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::banners-aspect-ratio.banners-aspect-ratio"
+    },
+    "max_width": {
+      "type": "integer"
+    },
+    "bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
     }
   }
 }

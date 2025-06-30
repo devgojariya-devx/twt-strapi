@@ -1173,9 +1173,17 @@ export interface MediaTaggedBannerCarousel extends Struct.ComponentSchema {
 export interface MediaVideo extends Struct.ComponentSchema {
   collectionName: 'components_media_videos';
   info: {
+    description: '';
     displayName: 'Video';
   };
   attributes: {
+    aspect_ratio: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::banners-aspect-ratio.banners-aspect-ratio'
+    >;
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    max_width: Schema.Attribute.Integer;
     video: Schema.Attribute.Media<'videos'>;
   };
 }
