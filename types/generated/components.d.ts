@@ -1826,7 +1826,9 @@ export interface PlpPeanutButterProductListing extends Struct.ComponentSchema {
     card_upper_bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    description: Schema.Attribute.Text;
     footer_image: Schema.Attribute.Component<'media.icon', false>;
+    subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
   };
 }

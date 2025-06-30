@@ -28,6 +28,12 @@
       "type": "component",
       "repeatable": false,
       "component": "media.icon"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
     }
   }
 }

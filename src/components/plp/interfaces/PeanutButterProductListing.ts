@@ -12,6 +12,8 @@ export interface PeanutButterProductListing {
   card_upper_bg_color?: any;
   card_lower_bg_color?: any;
   footer_image?: Icon;
+  subtitle?: string;
+  description?: string;
 }
 export interface PeanutButterProductListing_Plain {
   title?: string;
@@ -19,6 +21,8 @@ export interface PeanutButterProductListing_Plain {
   card_upper_bg_color?: any;
   card_lower_bg_color?: any;
   footer_image?: Icon_Plain;
+  subtitle?: string;
+  description?: string;
 }
 
 export interface PeanutButterProductListing_NoRelations {
@@ -27,5 +31,7 @@ export interface PeanutButterProductListing_NoRelations {
   card_upper_bg_color?: any;
   card_lower_bg_color?: any;
   footer_image?: Icon_NoRelations;
+  subtitle?: string;
+  description?: string;
 }
 
