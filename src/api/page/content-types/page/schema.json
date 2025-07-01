@@ -69,7 +69,6 @@
         "kitchen.experiment",
         "kitchen.kitchen-title",
         "kitchen.know-what-you-eat",
-        "kitchen.mobile-view-header",
         "kitchen.order-now-information",
         "kitchen.promises",
         "kitchen.smoothie-collection",
@@ -127,7 +126,10 @@
         "reviews.real-people-reviews",
         "reviews.startup-fam",
         "reviews.stop-the-press",
-        "surprise-qr.form"
+        "surprise-qr.form",
+        "plp.breadcrumb",
+        "plp.collection-title",
+        "common.whatsapp-icon"
       ]
     },
     "categories": {

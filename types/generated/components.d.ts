@@ -1012,18 +1012,6 @@ export interface KitchenKnowWhatYouEat extends Struct.ComponentSchema {
   };
 }
 
-export interface KitchenMobileViewHeader extends Struct.ComponentSchema {
-  collectionName: 'components_kitchen_mobile_view_headers';
-  info: {
-    displayName: 'Mobile View Header';
-  };
-  attributes: {
-    bg_color: Schema.Attribute.String &
-      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    logo: Schema.Attribute.Component<'media.icon', false>;
-  };
-}
-
 export interface KitchenOrderNowInformation extends Struct.ComponentSchema {
   collectionName: 'components_kitchen_order_now_informations';
   info: {
@@ -2679,7 +2667,6 @@ declare module '@strapi/strapi' {
       'kitchen.information-items': KitchenInformationItems;
       'kitchen.kitchen-title': KitchenKitchenTitle;
       'kitchen.know-what-you-eat': KitchenKnowWhatYouEat;
-      'kitchen.mobile-view-header': KitchenMobileViewHeader;
       'kitchen.order-now-information': KitchenOrderNowInformation;
       'kitchen.promises': KitchenPromises;
       'kitchen.smoothie-collection': KitchenSmoothieCollection;

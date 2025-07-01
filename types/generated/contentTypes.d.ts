@@ -689,7 +689,6 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'kitchen.experiment',
         'kitchen.kitchen-title',
         'kitchen.know-what-you-eat',
-        'kitchen.mobile-view-header',
         'kitchen.order-now-information',
         'kitchen.promises',
         'kitchen.smoothie-collection',
@@ -748,6 +747,9 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'reviews.startup-fam',
         'reviews.stop-the-press',
         'surprise-qr.form',
+        'plp.breadcrumb',
+        'plp.collection-title',
+        'common.whatsapp-icon',
       ]
     >;
     categories: Schema.Attribute.Relation<
