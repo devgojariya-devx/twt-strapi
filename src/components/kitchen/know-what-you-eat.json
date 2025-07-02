@@ -18,7 +18,12 @@
     "description": {
       "type": "text"
     },
-    "image": {
+    "left_image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    },
+    "right_image": {
       "type": "component",
       "repeatable": false,
       "component": "media.image"

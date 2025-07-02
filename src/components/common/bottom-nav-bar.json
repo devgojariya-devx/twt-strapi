@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_common_bottom_nav_bars",
+  "info": {
+    "displayName": "Bottom Nav Bar"
+  },
+  "options": {},
+  "attributes": {
+    "show": {
+      "type": "boolean",
+      "default": true
+    },
+    "hide_on_scroll": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

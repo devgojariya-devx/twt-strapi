@@ -308,6 +308,17 @@ export interface CommonAnnouncementBar extends Struct.ComponentSchema {
   };
 }
 
+export interface CommonBottomNavBar extends Struct.ComponentSchema {
+  collectionName: 'components_common_bottom_nav_bars';
+  info: {
+    displayName: 'Bottom Nav Bar';
+  };
+  attributes: {
+    hide_on_scroll: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
+    show: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
+  };
+}
+
 export interface CommonCashback extends Struct.ComponentSchema {
   collectionName: 'components_common_cashbacks';
   info: {
@@ -1006,7 +1017,8 @@ export interface KitchenKnowWhatYouEat extends Struct.ComponentSchema {
   attributes: {
     comment: Schema.Attribute.Text;
     description: Schema.Attribute.Text;
-    image: Schema.Attribute.Component<'media.image', false>;
+    left_image: Schema.Attribute.Component<'media.image', false>;
+    right_image: Schema.Attribute.Component<'media.image', false>;
     subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
   };
@@ -2617,6 +2629,7 @@ declare module '@strapi/strapi' {
       'certificates.certificate-items': CertificatesCertificateItems;
       'certificates.certificate-manager': CertificatesCertificateManager;
       'common.announcement-bar': CommonAnnouncementBar;
+      'common.bottom-nav-bar': CommonBottomNavBar;
       'common.cashback': CommonCashback;
       'common.flippable-card': CommonFlippableCard;
       'common.flippable-card-items': CommonFlippableCardItems;

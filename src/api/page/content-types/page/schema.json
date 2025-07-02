@@ -22,7 +22,8 @@
         "PAGE",
         "INDEX",
         "CATEGORY",
-        "PRODUCT"
+        "PRODUCT",
+        "MARKET [Without Header-Footer]"
       ],
       "required": true
     },
@@ -129,7 +130,8 @@
         "surprise-qr.form",
         "plp.breadcrumb",
         "plp.collection-title",
-        "common.whatsapp-icon"
+        "common.whatsapp-icon",
+        "common.bottom-nav-bar"
       ]
     },
     "categories": {
@@ -148,18 +150,6 @@
       "type": "component",
       "repeatable": false,
       "component": "shared.seo"
-    },
-    "show_header": {
-      "type": "boolean",
-      "default": true
-    },
-    "show_footer": {
-      "type": "boolean",
-      "default": true
-    },
-    "show_announcement_bar": {
-      "type": "boolean",
-      "default": true
     }
   }
 }

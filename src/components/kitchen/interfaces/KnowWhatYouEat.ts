@@ -9,14 +9,16 @@ export interface KnowWhatYouEat {
   subtitle?: string;
   comment?: string;
   description?: string;
-  image?: Image;
+  left_image?: Image;
+  right_image?: Image;
 }
 export interface KnowWhatYouEat_Plain {
   title?: string;
   subtitle?: string;
   comment?: string;
   description?: string;
-  image?: Image_Plain;
+  left_image?: Image_Plain;
+  right_image?: Image_Plain;
 }
 
 export interface KnowWhatYouEat_NoRelations {
@@ -24,6 +26,7 @@ export interface KnowWhatYouEat_NoRelations {
   subtitle?: string;
   comment?: string;
   description?: string;
-  image?: Image_NoRelations;
+  left_image?: Image_NoRelations;
+  right_image?: Image_NoRelations;
 }
 

@@ -750,6 +750,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.breadcrumb',
         'plp.collection-title',
         'common.whatsapp-icon',
+        'common.bottom-nav-bar',
       ]
     >;
     categories: Schema.Attribute.Relation<
@@ -766,16 +767,12 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::page.page'> &
       Schema.Attribute.Private;
     page_type: Schema.Attribute.Enumeration<
-      ['PAGE', 'INDEX', 'CATEGORY', 'PRODUCT']
+      ['PAGE', 'INDEX', 'CATEGORY', 'PRODUCT', 'MARKET [Without Header-Footer]']
     > &
       Schema.Attribute.Required;
     products: Schema.Attribute.Relation<'oneToMany', 'api::product.product'>;
     publishedAt: Schema.Attribute.DateTime;
     seo: Schema.Attribute.Component<'shared.seo', false>;
-    show_announcement_bar: Schema.Attribute.Boolean &
-      Schema.Attribute.DefaultTo<true>;
-    show_footer: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
-    show_header: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
