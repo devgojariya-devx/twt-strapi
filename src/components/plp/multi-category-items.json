@@ -21,6 +21,11 @@
     },
     "title": {
       "type": "text"
+    },
+    "product_card_type": {
+      "type": "enumeration",
+      "enum": ["VARIANT_BUTTONS", "VARIANT_DROPDOWN"],
+      "default": "VARIANT_BUTTONS"
     }
   }
 }
