@@ -6,17 +6,23 @@ import { Icon_Plain } from '../../media/interfaces/Icon';
 import { Category_Plain } from '../../../api/category/content-types/category/category';
 import { Icon_NoRelations } from '../../media/interfaces/Icon';
 
+export enum ProductCardTypeEnum {
+  VariantButtons = 'VARIANT_BUTTONS',
+  VariantDropdown = 'VARIANT_DROPDOWN',}
+
 export interface MultiCategoryItems {
   image?: Icon;
   category?: { data: Category };
   subtitle?: string;
   title?: string;
+  product_card_type?: ProductCardTypeEnum;
 }
 export interface MultiCategoryItems_Plain {
   image?: Icon_Plain;
   category?: Category_Plain;
   subtitle?: string;
   title?: string;
+  product_card_type?: ProductCardTypeEnum;
 }
 
 export interface MultiCategoryItems_NoRelations {
@@ -24,5 +30,6 @@ export interface MultiCategoryItems_NoRelations {
   category?: number;
   subtitle?: string;
   title?: string;
+  product_card_type?: ProductCardTypeEnum;
 }
 
