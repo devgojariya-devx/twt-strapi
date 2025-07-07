@@ -1,0 +1,26 @@
+# Base image
+FROM node:20-alpine
+
+# Set working directory
+WORKDIR /app
+
+# Install necessary dependencies
+RUN apk add --no-cache
+
+# Copy only dependency definitions
+COPY package.json ./
+
+# Install dependencies
+RUN npm install
+
+# Copy rest of the app
+COPY . .
+
+# Build the admin panel with increased memory limit
+RUN NODE_OPTIONS="--max-old-space-size=4096" npm run build
+
+# Expose default Strapi port
+EXPOSE 1337
+
+# Start Strapi
+CMD ["npm", "start"]
