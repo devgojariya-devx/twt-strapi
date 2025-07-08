@@ -664,8 +664,10 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'career.youtube-banner',
         'certificates.certificate-manager',
         'common.announcement-bar',
+        'common.bottom-nav-bar',
         'common.marquee',
         'common.press-logo-marquee',
+        'common.whatsapp-icon',
         'contact-us.contact-us',
         'contact-us.contact-us-page',
         'contact-us.working-hours',
@@ -712,6 +714,8 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.badaam-just-ingredients',
         'plp.badaam-product-listing',
         'plp.borderless-product-listing',
+        'plp.breadcrumb',
+        'plp.collection-title',
         'plp.dark-chocolate-product-listing',
         'plp.hashtag-comment',
         'plp.indulgent-flavours',
@@ -723,6 +727,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.nothing-to-hide',
         'plp.peanut-butter-product-listing',
         'plp.pick-your-protein',
+        'plp.plant-protein-real-people-real-reviews',
         'plp.process-images',
         'plp.protein-bar-pro-product-listing',
         'plp.protein-powder-product-listing',
@@ -747,10 +752,6 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'reviews.startup-fam',
         'reviews.stop-the-press',
         'surprise-qr.form',
-        'plp.breadcrumb',
-        'plp.collection-title',
-        'common.whatsapp-icon',
-        'common.bottom-nav-bar',
       ]
     >;
     categories: Schema.Attribute.Relation<
