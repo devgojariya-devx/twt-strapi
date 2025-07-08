@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_plp_plant_protein_real_review_video_items",
+  "info": {
+    "displayName": "Plant Protein Real Review Video Items"
+  },
+  "options": {},
+  "attributes": {
+    "video": {
+      "allowedTypes": [
+        "videos"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "thumbnail_image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

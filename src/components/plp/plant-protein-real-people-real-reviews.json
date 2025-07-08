@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_plp_plant_protein_real_people_real_reviews",
+  "info": {
+    "displayName": "Plant Protein Real People Real Reviews",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "videos": {
+      "displayName": "Plant Protein Real Review Video Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "plp.plant-protein-real-review-video-items"
+    }
+  }
+}

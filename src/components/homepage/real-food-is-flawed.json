@@ -14,10 +14,10 @@
       "customField": "plugin::ckeditor5.CKEditor"
     },
     "videos": {
-      "displayName": "Video",
+      "displayName": "Flawed Video Items",
       "type": "component",
       "repeatable": true,
-      "component": "media.video"
+      "component": "homepage.flawed-video-items"
     }
   }
 }

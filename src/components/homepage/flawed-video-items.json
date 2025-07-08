@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_homepage_flawed_video_items",
+  "info": {
+    "displayName": "Flawed Video Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    },
+    "thumbnail_video": {
+      "allowedTypes": [
+        "videos"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

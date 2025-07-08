@@ -756,6 +756,18 @@ export interface HomepageFixingFood extends Struct.ComponentSchema {
   };
 }
 
+export interface HomepageFlawedVideoItems extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_flawed_video_items';
+  info: {
+    description: '';
+    displayName: 'Flawed Video Items';
+  };
+  attributes: {
+    thumbnail_video: Schema.Attribute.Media<'videos'>;
+    video: Schema.Attribute.Media<'videos'>;
+  };
+}
+
 export interface HomepageGoTruthSeekers extends Struct.ComponentSchema {
   collectionName: 'components_homepage_go_truth_seekers';
   info: {
@@ -851,7 +863,7 @@ export interface HomepageRealFoodIsFlawed extends Struct.ComponentSchema {
           preset: 'defaultHtml';
         }
       >;
-    videos: Schema.Attribute.Component<'media.video', true>;
+    videos: Schema.Attribute.Component<'homepage.flawed-video-items', true>;
   };
 }
 
@@ -1863,6 +1875,33 @@ export interface PlpPickYourProteinItems extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpPlantProteinRealPeopleRealReviews
+  extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_real_people_real_reviews';
+  info: {
+    description: '';
+    displayName: 'Plant Protein Real People Real Reviews';
+  };
+  attributes: {
+    videos: Schema.Attribute.Component<
+      'plp.plant-protein-real-review-video-items',
+      true
+    >;
+  };
+}
+
+export interface PlpPlantProteinRealReviewVideoItems
+  extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_real_review_video_items';
+  info: {
+    displayName: 'Plant Protein Real Review Video Items';
+  };
+  attributes: {
+    thumbnail_image: Schema.Attribute.Media<'images'>;
+    video: Schema.Attribute.Media<'videos'>;
+  };
+}
+
 export interface PlpProcessImages extends Struct.ComponentSchema {
   collectionName: 'components_plp_process_images';
   info: {
@@ -2667,6 +2706,7 @@ declare module '@strapi/strapi' {
       'header.menu-items': HeaderMenuItems;
       'homepage.big-food-did-item': HomepageBigFoodDidItem;
       'homepage.fixing-food': HomepageFixingFood;
+      'homepage.flawed-video-items': HomepageFlawedVideoItems;
       'homepage.go-truth-seekers': HomepageGoTruthSeekers;
       'homepage.head-to-infinite-love': HomepageHeadToInfiniteLove;
       'homepage.press-quote-items': HomepagePressQuoteItems;
@@ -2744,6 +2784,8 @@ declare module '@strapi/strapi' {
       'plp.peanut-butter-product-listing': PlpPeanutButterProductListing;
       'plp.pick-your-protein': PlpPickYourProtein;
       'plp.pick-your-protein-items': PlpPickYourProteinItems;
+      'plp.plant-protein-real-people-real-reviews': PlpPlantProteinRealPeopleRealReviews;
+      'plp.plant-protein-real-review-video-items': PlpPlantProteinRealReviewVideoItems;
       'plp.process-images': PlpProcessImages;
       'plp.protein-bar-pro-product-listing': PlpProteinBarProProductListing;
       'plp.protein-powder-product-listing': PlpProteinPowderProductListing;
