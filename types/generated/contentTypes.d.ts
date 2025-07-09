@@ -727,6 +727,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.nothing-to-hide',
         'plp.peanut-butter-product-listing',
         'plp.pick-your-protein',
+        'plp.plant-protein-green-revolution',
         'plp.plant-protein-real-people-real-reviews',
         'plp.process-images',
         'plp.protein-bar-pro-product-listing',
@@ -752,6 +753,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'reviews.startup-fam',
         'reviews.stop-the-press',
         'surprise-qr.form',
+        'plp.plant-protein-yummy-section',
       ]
     >;
     categories: Schema.Attribute.Relation<

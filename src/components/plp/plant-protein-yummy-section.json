@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_plp_plant_protein_yummy_sections",
+  "info": {
+    "displayName": "Plant Protein Yummy Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.button"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media.image"
+    }
+  }
+}

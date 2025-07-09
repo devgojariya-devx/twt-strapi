@@ -1875,6 +1875,32 @@ export interface PlpPickYourProteinItems extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpPlantProteinGreenRevolution extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_green_revolutions';
+  info: {
+    displayName: 'Plant Protein Green Revolution';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    steps: Schema.Attribute.Component<
+      'plp.plant-protein-green-revolution-item',
+      true
+    >;
+  };
+}
+
+export interface PlpPlantProteinGreenRevolutionItem
+  extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_green_revolution_items';
+  info: {
+    displayName: 'Plant Protein Green Revolution Item';
+  };
+  attributes: {
+    bg_image: Schema.Attribute.Component<'media.image', false>;
+    description: Schema.Attribute.Text;
+  };
+}
+
 export interface PlpPlantProteinRealPeopleRealReviews
   extends Struct.ComponentSchema {
   collectionName: 'components_plp_plant_protein_real_people_real_reviews';
@@ -1899,6 +1925,18 @@ export interface PlpPlantProteinRealReviewVideoItems
   attributes: {
     thumbnail_image: Schema.Attribute.Media<'images'>;
     video: Schema.Attribute.Media<'videos'>;
+  };
+}
+
+export interface PlpPlantProteinYummySection extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_yummy_sections';
+  info: {
+    displayName: 'Plant Protein Yummy Section';
+  };
+  attributes: {
+    buttons: Schema.Attribute.Component<'elements.button', true>;
+    image: Schema.Attribute.Component<'media.image', false>;
+    title: Schema.Attribute.String;
   };
 }
 
@@ -2784,8 +2822,11 @@ declare module '@strapi/strapi' {
       'plp.peanut-butter-product-listing': PlpPeanutButterProductListing;
       'plp.pick-your-protein': PlpPickYourProtein;
       'plp.pick-your-protein-items': PlpPickYourProteinItems;
+      'plp.plant-protein-green-revolution': PlpPlantProteinGreenRevolution;
+      'plp.plant-protein-green-revolution-item': PlpPlantProteinGreenRevolutionItem;
       'plp.plant-protein-real-people-real-reviews': PlpPlantProteinRealPeopleRealReviews;
       'plp.plant-protein-real-review-video-items': PlpPlantProteinRealReviewVideoItems;
+      'plp.plant-protein-yummy-section': PlpPlantProteinYummySection;
       'plp.process-images': PlpProcessImages;
       'plp.protein-bar-pro-product-listing': PlpProteinBarProProductListing;
       'plp.protein-powder-product-listing': PlpProteinPowderProductListing;
