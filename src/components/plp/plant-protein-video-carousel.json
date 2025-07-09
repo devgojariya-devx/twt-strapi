@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_plp_plant_protein_video_carousels",
+  "info": {
+    "displayName": "Plant Protein Video Carousel"
+  },
+  "options": {},
+  "attributes": {
+    "videos": {
+      "displayName": "Plant Protein Video Carousel Item",
+      "type": "component",
+      "repeatable": true,
+      "component": "plp.plant-protein-video-carousel-item"
+    }
+  }
+}

@@ -2016,6 +2016,32 @@ export interface PlpPlantProteinRealReviewVideoItems
   };
 }
 
+export interface PlpPlantProteinVideoCarousel extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_video_carousels';
+  info: {
+    displayName: 'Plant Protein Video Carousel';
+  };
+  attributes: {
+    videos: Schema.Attribute.Component<
+      'plp.plant-protein-video-carousel-item',
+      true
+    >;
+  };
+}
+
+export interface PlpPlantProteinVideoCarouselItem
+  extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_video_carousel_items';
+  info: {
+    displayName: 'Plant Protein Video Carousel Item';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    preview_video: Schema.Attribute.Media<'videos'>;
+    video: Schema.Attribute.Media<'videos'>;
+  };
+}
+
 export interface PlpPlantProteinYummySection extends Struct.ComponentSchema {
   collectionName: 'components_plp_plant_protein_yummy_sections';
   info: {
@@ -2922,6 +2948,8 @@ declare module '@strapi/strapi' {
       'plp.plant-protein-green-revolution-item': PlpPlantProteinGreenRevolutionItem;
       'plp.plant-protein-real-people-real-reviews': PlpPlantProteinRealPeopleRealReviews;
       'plp.plant-protein-real-review-video-items': PlpPlantProteinRealReviewVideoItems;
+      'plp.plant-protein-video-carousel': PlpPlantProteinVideoCarousel;
+      'plp.plant-protein-video-carousel-item': PlpPlantProteinVideoCarouselItem;
       'plp.plant-protein-yummy-section': PlpPlantProteinYummySection;
       'plp.process-images': PlpProcessImages;
       'plp.protein-bar-pro-product-listing': PlpProteinBarProProductListing;
