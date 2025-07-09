@@ -666,6 +666,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'common.announcement-bar',
         'common.marquee',
         'common.press-logo-marquee',
+        'common.whatsapp-icon',
         'contact-us.contact-us',
         'contact-us.contact-us-page',
         'contact-us.working-hours',
@@ -723,6 +724,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.nothing-to-hide',
         'plp.peanut-butter-product-listing',
         'plp.pick-your-protein',
+        'plp.plant-protein-green-revolution',
         'plp.process-images',
         'plp.protein-bar-pro-product-listing',
         'plp.protein-powder-product-listing',
@@ -749,10 +751,10 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'surprise-qr.form',
         'plp.breadcrumb',
         'plp.collection-title',
-        'common.whatsapp-icon',
         'common.bottom-nav-bar',
         'pdp-templates.banner-template',
         'plp.plant-protein-real-people-real-reviews',
+        'plp.plant-protein-yummy-section',
       ]
     >;
     categories: Schema.Attribute.Relation<

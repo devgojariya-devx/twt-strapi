@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_plp_plant_protein_green_revolutions",
+  "info": {
+    "displayName": "Plant Protein Green Revolution"
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "text"
+    },
+    "steps": {
+      "displayName": "Plant Protein Green Revolution Item",
+      "type": "component",
+      "repeatable": true,
+      "component": "plp.plant-protein-green-revolution-item"
+    }
+  }
+}
