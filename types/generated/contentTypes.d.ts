@@ -755,6 +755,9 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'pdp-templates.banner-template',
         'plp.plant-protein-real-people-real-reviews',
         'plp.plant-protein-yummy-section',
+        'pdp-templates.plant-perfection-shoppable-video-template',
+        'pdp-templates.clean-plant-protein-template',
+        'pdp-templates.yummy-template',
       ]
     >;
     categories: Schema.Attribute.Relation<
@@ -845,6 +848,10 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    clean_plant_protein: Schema.Attribute.Component<
+      'pdp.clean-plant-protein',
+      false
+    >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -878,6 +885,10 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'api::category.category'
     >;
     seo: Schema.Attribute.Component<'shared.seo', false>;
+    shoppable_videos: Schema.Attribute.Component<
+      'pdp.plant-perfection-shoppable-videos',
+      false
+    >;
     short_description: Schema.Attribute.Text;
     show_certificates: Schema.Attribute.Boolean &
       Schema.Attribute.DefaultTo<false>;
@@ -915,6 +926,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     >;
     whats_inside: Schema.Attribute.Component<'pdp.whats-inside', false>;
     why_section: Schema.Attribute.Component<'pdp.why-section', false>;
+    yummy: Schema.Attribute.Component<'plp.plant-protein-yummy-section', false>;
   };
 }
 

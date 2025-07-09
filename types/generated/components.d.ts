@@ -1231,6 +1231,16 @@ export interface PdpTemplatesCertificateBannerTemplate
   attributes: {};
 }
 
+export interface PdpTemplatesCleanPlantProteinTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_clean_plant_protein_templates';
+  info: {
+    description: '';
+    displayName: 'Clean Plant Protein Template';
+  };
+  attributes: {};
+}
+
 export interface PdpTemplatesGotAQuestionTemplate
   extends Struct.ComponentSchema {
   collectionName: 'components_pdp_templates_got_a_question_templates';
@@ -1267,6 +1277,16 @@ export interface PdpTemplatesNutritionalFactsTemplate
   info: {
     description: '';
     displayName: 'Nutritional Facts Template';
+  };
+  attributes: {};
+}
+
+export interface PdpTemplatesPlantPerfectionShoppableVideoTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_plant_perfection_shoppable_video_templates';
+  info: {
+    description: '';
+    displayName: 'Plant Perfection Shoppable Video template';
   };
   attributes: {};
 }
@@ -1327,6 +1347,27 @@ export interface PdpTemplatesWhySectionTemplate extends Struct.ComponentSchema {
     displayName: 'Why Section Template';
   };
   attributes: {};
+}
+
+export interface PdpTemplatesYummyTemplate extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_yummy_templates';
+  info: {
+    description: '';
+    displayName: 'Yummy Template';
+  };
+  attributes: {};
+}
+
+export interface PdpCleanPlantProtein extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_clean_plant_proteins';
+  info: {
+    displayName: 'Clean Plant Protein';
+  };
+  attributes: {
+    images: Schema.Attribute.Component<'media.icon', true>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
 }
 
 export interface PdpDeliveryOptions extends Struct.ComponentSchema {
@@ -1978,7 +2019,8 @@ export interface PlpPlantProteinRealReviewVideoItems
 export interface PlpPlantProteinYummySection extends Struct.ComponentSchema {
   collectionName: 'components_plp_plant_protein_yummy_sections';
   info: {
-    displayName: 'Plant Protein Yummy Section';
+    description: '';
+    displayName: 'Plant Protein Yummy';
   };
   attributes: {
     buttons: Schema.Attribute.Component<'elements.button', true>;
@@ -2824,16 +2866,20 @@ declare module '@strapi/strapi' {
       'media.video-web-and-mobile': MediaVideoWebAndMobile;
       'pdp-templates.banner-template': PdpTemplatesBannerTemplate;
       'pdp-templates.certificate-banner-template': PdpTemplatesCertificateBannerTemplate;
+      'pdp-templates.clean-plant-protein-template': PdpTemplatesCleanPlantProteinTemplate;
       'pdp-templates.got-a-question-template': PdpTemplatesGotAQuestionTemplate;
       'pdp-templates.ingredient-details-template': PdpTemplatesIngredientDetailsTemplate;
       'pdp-templates.key-features-template': PdpTemplatesKeyFeaturesTemplate;
       'pdp-templates.nutritional-facts-template': PdpTemplatesNutritionalFactsTemplate;
+      'pdp-templates.plant-perfection-shoppable-video-template': PdpTemplatesPlantPerfectionShoppableVideoTemplate;
       'pdp-templates.product-additional-description-template': PdpTemplatesProductAdditionalDescriptionTemplate;
       'pdp-templates.product-details-extra-template': PdpTemplatesProductDetailsExtraTemplate;
       'pdp-templates.quickly-added-template': PdpTemplatesQuicklyAddedTemplate;
       'pdp-templates.review-template': PdpTemplatesReviewTemplate;
       'pdp-templates.whats-inside-template': PdpTemplatesWhatsInsideTemplate;
       'pdp-templates.why-section-template': PdpTemplatesWhySectionTemplate;
+      'pdp-templates.yummy-template': PdpTemplatesYummyTemplate;
+      'pdp.clean-plant-protein': PdpCleanPlantProtein;
       'pdp.delivery-options': PdpDeliveryOptions;
       'pdp.ingredient-details': PdpIngredientDetails;
       'pdp.key-features': PdpKeyFeatures;

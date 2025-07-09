@@ -12,6 +12,9 @@ import { ProductAdditionalDescription } from '../../../../components/pdp/interfa
 import { SingleBanner } from '../../../../components/banner/interfaces/SingleBanner';
 import { Page } from '../../../page/content-types/page/page';
 import { Seo } from '../../../../components/shared/interfaces/Seo';
+import { PlantPerfectionShoppableVideos } from '../../../../components/pdp/interfaces/PlantPerfectionShoppableVideos';
+import { CleanPlantProtein } from '../../../../components/pdp/interfaces/CleanPlantProtein';
+import { PlantProteinYummySection } from '../../../../components/plp/interfaces/PlantProteinYummySection';
 import { ProductVariant_Plain } from '../../../product-variant/content-types/product-variant/product-variant';
 import { WhatsInside_Plain } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_Plain } from '../../../../components/pdp/interfaces/NutritionalFacts';
@@ -24,6 +27,9 @@ import { ProductAdditionalDescription_Plain } from '../../../../components/pdp/i
 import { SingleBanner_Plain } from '../../../../components/banner/interfaces/SingleBanner';
 import { Page_Plain } from '../../../page/content-types/page/page';
 import { Seo_Plain } from '../../../../components/shared/interfaces/Seo';
+import { PlantPerfectionShoppableVideos_Plain } from '../../../../components/pdp/interfaces/PlantPerfectionShoppableVideos';
+import { CleanPlantProtein_Plain } from '../../../../components/pdp/interfaces/CleanPlantProtein';
+import { PlantProteinYummySection_Plain } from '../../../../components/plp/interfaces/PlantProteinYummySection';
 import { WhatsInside_NoRelations } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_NoRelations } from '../../../../components/pdp/interfaces/NutritionalFacts';
 import { WhySection_NoRelations } from '../../../../components/pdp/interfaces/WhySection';
@@ -33,6 +39,9 @@ import { ProductDetailsExtra_NoRelations } from '../../../../components/pdp/inte
 import { ProductAdditionalDescription_NoRelations } from '../../../../components/pdp/interfaces/ProductAdditionalDescription';
 import { SingleBanner_NoRelations } from '../../../../components/banner/interfaces/SingleBanner';
 import { Seo_NoRelations } from '../../../../components/shared/interfaces/Seo';
+import { PlantPerfectionShoppableVideos_NoRelations } from '../../../../components/pdp/interfaces/PlantPerfectionShoppableVideos';
+import { CleanPlantProtein_NoRelations } from '../../../../components/pdp/interfaces/CleanPlantProtein';
+import { PlantProteinYummySection_NoRelations } from '../../../../components/plp/interfaces/PlantProteinYummySection';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export interface Product {
@@ -64,6 +73,9 @@ export interface Product {
   cross_selling_categories?: { data: Category[] };
   template?: { data: Page };
   seo?: Seo;
+  shoppable_videos?: PlantPerfectionShoppableVideos;
+  clean_plant_protein?: CleanPlantProtein;
+  yummy?: PlantProteinYummySection;
   locale: string;
   localizations?: { data: Product[] };
 }
@@ -96,6 +108,9 @@ export interface Product_Plain {
   cross_selling_categories?: Category_Plain[];
   template?: Page_Plain;
   seo?: Seo_Plain;
+  shoppable_videos?: PlantPerfectionShoppableVideos_Plain;
+  clean_plant_protein?: CleanPlantProtein_Plain;
+  yummy?: PlantProteinYummySection_Plain;
   locale: string;
   localizations?: Product_Plain[];
 }
@@ -129,6 +144,9 @@ export interface Product_NoRelations {
   cross_selling_categories?: number[];
   template?: number;
   seo?: Seo_NoRelations;
+  shoppable_videos?: PlantPerfectionShoppableVideos_NoRelations;
+  clean_plant_protein?: CleanPlantProtein_NoRelations;
+  yummy?: PlantProteinYummySection_NoRelations;
   locale: string;
   localizations?: Product[];
 }
@@ -162,6 +180,9 @@ export interface Product_AdminPanelLifeCycle {
   cross_selling_categories?: AdminPanelRelationPropertyModification<Category_Plain>;
   template?: AdminPanelRelationPropertyModification<Page_Plain>;
   seo?: Seo_Plain;
+  shoppable_videos?: PlantPerfectionShoppableVideos_Plain;
+  clean_plant_protein?: CleanPlantProtein_Plain;
+  yummy?: PlantProteinYummySection_Plain;
   locale: string;
   localizations?: Product[];
 }

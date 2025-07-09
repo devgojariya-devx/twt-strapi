@@ -135,7 +135,10 @@
         "common.bottom-nav-bar",
         "pdp-templates.banner-template",
         "plp.plant-protein-real-people-real-reviews",
-        "plp.plant-protein-yummy-section"
+        "plp.plant-protein-yummy-section",
+        "pdp-templates.plant-perfection-shoppable-video-template",
+        "pdp-templates.clean-plant-protein-template",
+        "pdp-templates.yummy-template"
       ]
     },
     "categories": {
