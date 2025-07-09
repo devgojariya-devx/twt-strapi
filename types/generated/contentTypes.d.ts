@@ -751,6 +751,8 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.collection-title',
         'common.whatsapp-icon',
         'common.bottom-nav-bar',
+        'pdp-templates.banner-template',
+        'plp.plant-protein-real-people-real-reviews',
       ]
     >;
     categories: Schema.Attribute.Relation<
@@ -865,7 +867,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     product_detail_extra: Schema.Attribute.Component<
       'pdp.product-details-extra',
-      false
+      true
     >;
     productType: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;

@@ -18,6 +18,13 @@
       "type": "component",
       "repeatable": false,
       "component": "media.image"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "auto_play": {
+      "type": "boolean",
+      "default": false
     }
   }
 }

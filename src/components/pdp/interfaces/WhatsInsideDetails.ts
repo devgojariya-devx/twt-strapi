@@ -11,16 +11,22 @@ export interface WhatsInsideDetails {
   title?: string;
   details: KeyValue[];
   image?: Image;
+  product_name?: string;
+  auto_play?: boolean;
 }
 export interface WhatsInsideDetails_Plain {
   title?: string;
   details: KeyValue_Plain[];
   image?: Image_Plain;
+  product_name?: string;
+  auto_play?: boolean;
 }
 
 export interface WhatsInsideDetails_NoRelations {
   title?: string;
   details: KeyValue_NoRelations[];
   image?: Image_NoRelations;
+  product_name?: string;
+  auto_play?: boolean;
 }
 

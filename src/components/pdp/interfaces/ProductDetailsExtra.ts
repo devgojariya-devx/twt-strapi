@@ -8,16 +8,19 @@ export interface ProductDetailsExtra {
   product_detail_extra_items: KeyValue[];
   title?: string;
   show_component: boolean;
+  product_name?: string;
 }
 export interface ProductDetailsExtra_Plain {
   product_detail_extra_items: KeyValue_Plain[];
   title?: string;
   show_component: boolean;
+  product_name?: string;
 }
 
 export interface ProductDetailsExtra_NoRelations {
   product_detail_extra_items: KeyValue_NoRelations[];
   title?: string;
   show_component: boolean;
+  product_name?: string;
 }
 

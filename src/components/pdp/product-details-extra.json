@@ -18,6 +18,9 @@
       "type": "boolean",
       "default": true,
       "required": true
+    },
+    "product_name": {
+      "type": "string"
     }
   }
 }

@@ -1211,6 +1211,16 @@ export interface MediaVideoWebAndMobile extends Struct.ComponentSchema {
   };
 }
 
+export interface PdpTemplatesBannerTemplate extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_banner_templates';
+  info: {
+    displayName: 'Banner Template';
+  };
+  attributes: {
+    position: Schema.Attribute.Integer;
+  };
+}
+
 export interface PdpTemplatesCertificateBannerTemplate
   extends Struct.ComponentSchema {
   collectionName: 'components_pdp_templates_certificate_banner_templates';
@@ -1376,6 +1386,7 @@ export interface PdpNutritionalFactDetails extends Struct.ComponentSchema {
       'pdp.nutritional-fact-items',
       true
     >;
+    product_name: Schema.Attribute.String;
   };
 }
 
@@ -1438,6 +1449,39 @@ export interface PdpOffer extends Struct.ComponentSchema {
   };
 }
 
+export interface PdpPlantPerfectionShoppableVideoItems
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_plant_perfection_shoppable_video_items';
+  info: {
+    description: '';
+    displayName: 'Plant Perfection Shoppable Video Items';
+  };
+  attributes: {
+    footer_text: Schema.Attribute.Text;
+    thumbnail_video: Schema.Attribute.Media<'videos'>;
+    video: Schema.Attribute.Media<'videos'>;
+  };
+}
+
+export interface PdpPlantPerfectionShoppableVideos
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_plant_perfection_shoppable_videos';
+  info: {
+    description: '';
+    displayName: 'Plant Perfection Shoppable Videos';
+  };
+  attributes: {
+    footer_bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+    videos: Schema.Attribute.Component<
+      'pdp.plant-perfection-shoppable-video-items',
+      true
+    >;
+  };
+}
+
 export interface PdpProductAdditionalDescription
   extends Struct.ComponentSchema {
   collectionName: 'components_pdp_product_additional_descriptions';
@@ -1468,6 +1512,7 @@ export interface PdpProductDetailsExtra extends Struct.ComponentSchema {
       'elements.key-value',
       true
     >;
+    product_name: Schema.Attribute.String;
     show_component: Schema.Attribute.Boolean &
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<true>;
@@ -1498,8 +1543,10 @@ export interface PdpWhatsInsideDetails extends Struct.ComponentSchema {
     displayName: 'Whats Inside Details';
   };
   attributes: {
+    auto_play: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     details: Schema.Attribute.Component<'elements.key-value', true>;
     image: Schema.Attribute.Component<'media.image', false>;
+    product_name: Schema.Attribute.String;
     title: Schema.Attribute.Text;
   };
 }
@@ -2737,6 +2784,7 @@ declare module '@strapi/strapi' {
       'media.tagged-banner-carousel': MediaTaggedBannerCarousel;
       'media.video': MediaVideo;
       'media.video-web-and-mobile': MediaVideoWebAndMobile;
+      'pdp-templates.banner-template': PdpTemplatesBannerTemplate;
       'pdp-templates.certificate-banner-template': PdpTemplatesCertificateBannerTemplate;
       'pdp-templates.got-a-question-template': PdpTemplatesGotAQuestionTemplate;
       'pdp-templates.ingredient-details-template': PdpTemplatesIngredientDetailsTemplate;
@@ -2756,6 +2804,8 @@ declare module '@strapi/strapi' {
       'pdp.nutritional-fact-sub-items': PdpNutritionalFactSubItems;
       'pdp.nutritional-facts': PdpNutritionalFacts;
       'pdp.offer': PdpOffer;
+      'pdp.plant-perfection-shoppable-video-items': PdpPlantPerfectionShoppableVideoItems;
+      'pdp.plant-perfection-shoppable-videos': PdpPlantPerfectionShoppableVideos;
       'pdp.product-additional-description': PdpProductAdditionalDescription;
       'pdp.product-details-extra': PdpProductDetailsExtra;
       'pdp.whats-inside': PdpWhatsInside;

@@ -111,7 +111,7 @@
     },
     "product_detail_extra": {
       "type": "component",
-      "repeatable": false,
+      "repeatable": true,
       "component": "pdp.product-details-extra"
     },
     "additional_description": {

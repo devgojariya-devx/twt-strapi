@@ -11,6 +11,9 @@
       "type": "component",
       "repeatable": true,
       "component": "pdp.nutritional-fact-items"
+    },
+    "product_name": {
+      "type": "string"
     }
   }
 }

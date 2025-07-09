@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_pdp_templates_banner_templates",
+  "info": {
+    "displayName": "Banner Template"
+  },
+  "options": {},
+  "attributes": {
+    "position": {
+      "type": "integer"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_pdp_plant_perfection_shoppable_videos",
+  "info": {
+    "displayName": "Plant Perfection Shoppable Videos",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "videos": {
+      "displayName": "Plant Perfection Shoppable Video Items",
+      "type": "component",
+      "repeatable": true,
+      "component": "pdp.plant-perfection-shoppable-video-items"
+    },
+    "footer_bg_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    }
+  }
+}

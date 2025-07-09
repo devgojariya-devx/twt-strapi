@@ -56,7 +56,7 @@ export interface Product {
   key_features?: KeyFeatures;
   show_review_navigation?: boolean;
   short_description?: string;
-  product_detail_extra?: ProductDetailsExtra;
+  product_detail_extra: ProductDetailsExtra[];
   additional_description?: ProductAdditionalDescription;
   show_delievery_option: boolean;
   banner_images: SingleBanner[];
@@ -88,7 +88,7 @@ export interface Product_Plain {
   key_features?: KeyFeatures_Plain;
   show_review_navigation?: boolean;
   short_description?: string;
-  product_detail_extra?: ProductDetailsExtra_Plain;
+  product_detail_extra: ProductDetailsExtra_Plain[];
   additional_description?: ProductAdditionalDescription_Plain;
   show_delievery_option: boolean;
   banner_images: SingleBanner_Plain[];
@@ -121,7 +121,7 @@ export interface Product_NoRelations {
   key_features?: KeyFeatures_NoRelations;
   show_review_navigation?: boolean;
   short_description?: string;
-  product_detail_extra?: ProductDetailsExtra_NoRelations;
+  product_detail_extra: ProductDetailsExtra_NoRelations[];
   additional_description?: ProductAdditionalDescription_NoRelations;
   show_delievery_option: boolean;
   banner_images: SingleBanner_NoRelations[];
@@ -154,7 +154,7 @@ export interface Product_AdminPanelLifeCycle {
   key_features?: KeyFeatures_Plain;
   show_review_navigation?: boolean;
   short_description?: string;
-  product_detail_extra?: ProductDetailsExtra_Plain;
+  product_detail_extra: ProductDetailsExtra_Plain[];
   additional_description?: ProductAdditionalDescription_Plain;
   show_delievery_option: boolean;
   banner_images: SingleBanner_Plain[];

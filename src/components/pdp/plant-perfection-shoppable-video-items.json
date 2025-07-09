@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_pdp_plant_perfection_shoppable_video_items",
+  "info": {
+    "displayName": "Plant Perfection Shoppable Video Items",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    },
+    "thumbnail_video": {
+      "allowedTypes": [
+        "videos"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "footer_text": {
+      "type": "text"
+    }
+  }
+}

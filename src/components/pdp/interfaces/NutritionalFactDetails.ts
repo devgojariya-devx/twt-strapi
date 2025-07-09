@@ -6,12 +6,15 @@ import { NutritionalFactItems_NoRelations } from './NutritionalFactItems';
 
 export interface NutritionalFactDetails {
   nutritional_fact_items: NutritionalFactItems[];
+  product_name?: string;
 }
 export interface NutritionalFactDetails_Plain {
   nutritional_fact_items: NutritionalFactItems_Plain[];
+  product_name?: string;
 }
 
 export interface NutritionalFactDetails_NoRelations {
   nutritional_fact_items: NutritionalFactItems_NoRelations[];
+  product_name?: string;
 }
 

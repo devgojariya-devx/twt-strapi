@@ -131,7 +131,9 @@
         "plp.breadcrumb",
         "plp.collection-title",
         "common.whatsapp-icon",
-        "common.bottom-nav-bar"
+        "common.bottom-nav-bar",
+        "pdp-templates.banner-template",
+        "plp.plant-protein-real-people-real-reviews"
       ]
     },
     "categories": {
