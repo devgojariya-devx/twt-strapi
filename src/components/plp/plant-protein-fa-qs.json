@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_plp_plant_protein_fa_qs",
+  "info": {
+    "displayName": "Plant Protein FAQs",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "faq_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "faqs.faq-items"
+    }
+  }
+}

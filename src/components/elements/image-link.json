@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_elements_image_links",
+  "info": {
+    "displayName": "Image Link"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "link": {
+      "type": "string"
+    }
+  }
+}

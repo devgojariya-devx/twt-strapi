@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_plp_sachet_pack_cards",
+  "info": {
+    "displayName": "Sachet Pack Card"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "link": {
+      "type": "string"
+    }
+  }
+}

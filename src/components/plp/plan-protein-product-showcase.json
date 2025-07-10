@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_plp_plan_protein_product_showcases",
+  "info": {
+    "displayName": "Plan Protein Product Showcase"
+  },
+  "options": {},
+  "attributes": {
+    "showcase_items": {
+      "displayName": "Image Link",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.image-link"
+    }
+  }
+}

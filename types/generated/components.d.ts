@@ -360,9 +360,15 @@ export interface CommonFlippableCardItems extends Struct.ComponentSchema {
 export interface CommonMarquee extends Struct.ComponentSchema {
   collectionName: 'components_common_marquees';
   info: {
+    description: '';
     displayName: 'Marquee';
   };
   attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    separator: Schema.Attribute.String;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     titles: Schema.Attribute.Component<'common.titles', true>;
   };
 }
@@ -606,6 +612,28 @@ export interface ElementsIconTitle extends Struct.ComponentSchema {
   attributes: {
     icon: Schema.Attribute.Media<'images'>;
     redirect_link: Schema.Attribute.Text;
+  };
+}
+
+export interface ElementsImageLink extends Struct.ComponentSchema {
+  collectionName: 'components_elements_image_links';
+  info: {
+    displayName: 'Image Link';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    link: Schema.Attribute.String;
+  };
+}
+
+export interface ElementsImageTitle extends Struct.ComponentSchema {
+  collectionName: 'components_elements_image_titles';
+  info: {
+    displayName: 'Image Title';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    title: Schema.Attribute.String;
   };
 }
 
@@ -1963,6 +1991,42 @@ export interface PlpPickYourProteinItems extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpPlanProteinProductShowcase extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plan_protein_product_showcases';
+  info: {
+    displayName: 'Plan Protein Product Showcase';
+  };
+  attributes: {
+    showcase_items: Schema.Attribute.Component<'elements.image-link', true>;
+  };
+}
+
+export interface PlpPlantProteinCleanSection extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_clean_sections';
+  info: {
+    displayName: 'Plant Protein Clean Section';
+  };
+  attributes: {
+    excluded_ingredients: Schema.Attribute.Component<'elements.header', true>;
+    feature_highlights: Schema.Attribute.Component<
+      'elements.image-title',
+      true
+    >;
+  };
+}
+
+export interface PlpPlantProteinFaQs extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_fa_qs';
+  info: {
+    description: '';
+    displayName: 'Plant Protein FAQs';
+  };
+  attributes: {
+    faq_items: Schema.Attribute.Component<'faqs.faq-items', true>;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface PlpPlantProteinGreenRevolution extends Struct.ComponentSchema {
   collectionName: 'components_plp_plant_protein_green_revolutions';
   info: {
@@ -1986,6 +2050,20 @@ export interface PlpPlantProteinGreenRevolutionItem
   attributes: {
     bg_image: Schema.Attribute.Component<'media.image', false>;
     description: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpPlantProteinPurityTestBanner
+  extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_purity_test_banners';
+  info: {
+    displayName: 'Plant Protein Purity Test Banner';
+  };
+  attributes: {
+    action_link: Schema.Attribute.Component<'elements.button', false>;
+    qr_image: Schema.Attribute.Media<'images'>;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -2013,6 +2091,20 @@ export interface PlpPlantProteinRealReviewVideoItems
   attributes: {
     thumbnail_image: Schema.Attribute.Media<'images'>;
     video: Schema.Attribute.Media<'videos'>;
+  };
+}
+
+export interface PlpPlantProteinSachetPackCard extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_protein_sachet_pack_cards';
+  info: {
+    displayName: 'Plant Protein Sachet Pack Card';
+  };
+  attributes: {
+    flavour_breakdown: Schema.Attribute.Component<
+      'plp.sachet-pack-flavour-info',
+      true
+    >;
+    sachet_pack_card: Schema.Attribute.Component<'plp.sachet-pack-card', false>;
   };
 }
 
@@ -2158,6 +2250,33 @@ export interface PlpSachetBanner extends Struct.ComponentSchema {
     image: Schema.Attribute.Media<'images'>;
     product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
     title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpSachetPackCard extends Struct.ComponentSchema {
+  collectionName: 'components_plp_sachet_pack_cards';
+  info: {
+    displayName: 'Sachet Pack Card';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    link: Schema.Attribute.String;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface PlpSachetPackFlavourInfo extends Struct.ComponentSchema {
+  collectionName: 'components_plp_sachet_pack_flavour_infos';
+  info: {
+    displayName: 'Sachet Pack Flavour Info';
+  };
+  attributes: {
+    color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    flavour_name: Schema.Attribute.String;
+    protein_grams: Schema.Attribute.String;
+    sachet_count: Schema.Attribute.String;
   };
 }
 
@@ -2848,6 +2967,8 @@ declare module '@strapi/strapi' {
       'elements.header': ElementsHeader;
       'elements.html-editor': ElementsHtmlEditor;
       'elements.icon-title': ElementsIconTitle;
+      'elements.image-link': ElementsImageLink;
+      'elements.image-title': ElementsImageTitle;
       'elements.key-value': ElementsKeyValue;
       'elements.link-text': ElementsLinkText;
       'elements.title': ElementsTitle;
@@ -2944,10 +3065,15 @@ declare module '@strapi/strapi' {
       'plp.peanut-butter-product-listing': PlpPeanutButterProductListing;
       'plp.pick-your-protein': PlpPickYourProtein;
       'plp.pick-your-protein-items': PlpPickYourProteinItems;
+      'plp.plan-protein-product-showcase': PlpPlanProteinProductShowcase;
+      'plp.plant-protein-clean-section': PlpPlantProteinCleanSection;
+      'plp.plant-protein-fa-qs': PlpPlantProteinFaQs;
       'plp.plant-protein-green-revolution': PlpPlantProteinGreenRevolution;
       'plp.plant-protein-green-revolution-item': PlpPlantProteinGreenRevolutionItem;
+      'plp.plant-protein-purity-test-banner': PlpPlantProteinPurityTestBanner;
       'plp.plant-protein-real-people-real-reviews': PlpPlantProteinRealPeopleRealReviews;
       'plp.plant-protein-real-review-video-items': PlpPlantProteinRealReviewVideoItems;
+      'plp.plant-protein-sachet-pack-card': PlpPlantProteinSachetPackCard;
       'plp.plant-protein-video-carousel': PlpPlantProteinVideoCarousel;
       'plp.plant-protein-video-carousel-item': PlpPlantProteinVideoCarouselItem;
       'plp.plant-protein-yummy-section': PlpPlantProteinYummySection;
@@ -2957,6 +3083,8 @@ declare module '@strapi/strapi' {
       'plp.real-people-real-review-comments': PlpRealPeopleRealReviewComments;
       'plp.review-comment-items': PlpReviewCommentItems;
       'plp.sachet-banner': PlpSachetBanner;
+      'plp.sachet-pack-card': PlpSachetPackCard;
+      'plp.sachet-pack-flavour-info': PlpSachetPackFlavourInfo;
       'plp.shop-chocolate': PlpShopChocolate;
       'plp.two-sided-product-banner': PlpTwoSidedProductBanner;
       'plp.unpacking-video': PlpUnpackingVideo;

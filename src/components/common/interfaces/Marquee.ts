@@ -6,12 +6,21 @@ import { Titles_NoRelations } from './Titles';
 
 export interface Marquee {
   titles: Titles[];
+  title_color?: any;
+  bg_color?: any;
+  separator?: string;
 }
 export interface Marquee_Plain {
   titles: Titles_Plain[];
+  title_color?: any;
+  bg_color?: any;
+  separator?: string;
 }
 
 export interface Marquee_NoRelations {
   titles: Titles_NoRelations[];
+  title_color?: any;
+  bg_color?: any;
+  separator?: string;
 }
 
