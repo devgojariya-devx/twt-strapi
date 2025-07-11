@@ -41,6 +41,10 @@
         "DYNAMIC"
       ],
       "default": "FIXED"
+    },
+    "show_offers": {
+      "type": "boolean",
+      "default": true
     }
   }
 }
