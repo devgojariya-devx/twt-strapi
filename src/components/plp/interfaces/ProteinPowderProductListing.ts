@@ -3,6 +3,10 @@
 import { Category } from '../../../api/category/content-types/category/category';
 import { Category_Plain } from '../../../api/category/content-types/category/category';
 
+export enum ProductCardWidthEnum {
+  Fixed = 'FIXED',
+  Dynamic = 'DYNAMIC',}
+
 export interface ProteinPowderProductListing {
   bg_color?: any;
   title?: string;
@@ -10,6 +14,7 @@ export interface ProteinPowderProductListing {
   title_color?: any;
   thumb_color?: any;
   track_color?: any;
+  product_card_width?: ProductCardWidthEnum;
 }
 export interface ProteinPowderProductListing_Plain {
   bg_color?: any;
@@ -18,6 +23,7 @@ export interface ProteinPowderProductListing_Plain {
   title_color?: any;
   thumb_color?: any;
   track_color?: any;
+  product_card_width?: ProductCardWidthEnum;
 }
 
 export interface ProteinPowderProductListing_NoRelations {
@@ -27,5 +33,6 @@ export interface ProteinPowderProductListing_NoRelations {
   title_color?: any;
   thumb_color?: any;
   track_color?: any;
+  product_card_width?: ProductCardWidthEnum;
 }
 
