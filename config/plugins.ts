@@ -7,7 +7,7 @@ export default ({ env }) => ({
       depthLimit: 25,
       amountLimit: 250,
       defaultLimit: 50,
-      maxLimit: 250,
+      maxLimit: 1000,
       apolloServer: {
         tracing: false,
         introspection: true,
