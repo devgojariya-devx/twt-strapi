@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "redirects",
+  "info": {
+    "singularName": "redirect",
+    "pluralName": "redirects",
+    "displayName": "Redirects"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "old_link": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "new_link": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
