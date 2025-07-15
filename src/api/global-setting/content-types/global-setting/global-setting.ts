@@ -6,18 +6,21 @@ import { Cashback } from '../../../../components/common/interfaces/Cashback';
 import { AnnouncementBar } from '../../../../components/common/interfaces/AnnouncementBar';
 import { PressLogoMarquee } from '../../../../components/common/interfaces/PressLogoMarquee';
 import { IconTitle } from '../../../../components/elements/interfaces/IconTitle';
+import { KeyValue } from '../../../../components/elements/interfaces/KeyValue';
 import { CertificateManager_Plain } from '../../../../components/certificates/interfaces/CertificateManager';
 import { RealPeopleReviews_Plain } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { Cashback_Plain } from '../../../../components/common/interfaces/Cashback';
 import { AnnouncementBar_Plain } from '../../../../components/common/interfaces/AnnouncementBar';
 import { PressLogoMarquee_Plain } from '../../../../components/common/interfaces/PressLogoMarquee';
 import { IconTitle_Plain } from '../../../../components/elements/interfaces/IconTitle';
+import { KeyValue_Plain } from '../../../../components/elements/interfaces/KeyValue';
 import { CertificateManager_NoRelations } from '../../../../components/certificates/interfaces/CertificateManager';
 import { RealPeopleReviews_NoRelations } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { Cashback_NoRelations } from '../../../../components/common/interfaces/Cashback';
 import { AnnouncementBar_NoRelations } from '../../../../components/common/interfaces/AnnouncementBar';
 import { PressLogoMarquee_NoRelations } from '../../../../components/common/interfaces/PressLogoMarquee';
 import { IconTitle_NoRelations } from '../../../../components/elements/interfaces/IconTitle';
+import { KeyValue_NoRelations } from '../../../../components/elements/interfaces/KeyValue';
 
 export interface GlobalSetting {
   documentId: string;
@@ -30,6 +33,8 @@ export interface GlobalSetting {
   press_logos?: PressLogoMarquee;
   note_on_price_for_bundles?: string;
   whatsapp_icon?: IconTitle;
+  same_day_delivery_rules: KeyValue[];
+  next_day_delivery_rules: KeyValue[];
 }
 export interface GlobalSetting_Plain {
   documentId: string;
@@ -42,6 +47,8 @@ export interface GlobalSetting_Plain {
   press_logos?: PressLogoMarquee_Plain;
   note_on_price_for_bundles?: string;
   whatsapp_icon?: IconTitle_Plain;
+  same_day_delivery_rules: KeyValue_Plain[];
+  next_day_delivery_rules: KeyValue_Plain[];
 }
 
 export interface GlobalSetting_NoRelations {
@@ -55,6 +62,8 @@ export interface GlobalSetting_NoRelations {
   press_logos?: PressLogoMarquee_NoRelations;
   note_on_price_for_bundles?: string;
   whatsapp_icon?: IconTitle_NoRelations;
+  same_day_delivery_rules: KeyValue_NoRelations[];
+  next_day_delivery_rules: KeyValue_NoRelations[];
 }
 
 export interface GlobalSetting_AdminPanelLifeCycle {
@@ -68,4 +77,6 @@ export interface GlobalSetting_AdminPanelLifeCycle {
   press_logos?: PressLogoMarquee_Plain;
   note_on_price_for_bundles?: string;
   whatsapp_icon?: IconTitle_Plain;
+  same_day_delivery_rules: KeyValue_Plain[];
+  next_day_delivery_rules: KeyValue_Plain[];
 }

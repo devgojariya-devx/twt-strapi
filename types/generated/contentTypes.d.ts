@@ -588,12 +588,20 @@ export interface ApiGlobalSettingGlobalSetting extends Struct.SingleTypeSchema {
       'api::global-setting.global-setting'
     > &
       Schema.Attribute.Private;
+    next_day_delivery_rules: Schema.Attribute.Component<
+      'elements.key-value',
+      true
+    >;
     note_on_price_for_bundles: Schema.Attribute.Text;
     press_logos: Schema.Attribute.Component<'common.press-logo-marquee', false>;
     publishedAt: Schema.Attribute.DateTime;
     real_people_reviews: Schema.Attribute.Component<
       'reviews.real-people-reviews',
       false
+    >;
+    same_day_delivery_rules: Schema.Attribute.Component<
+      'elements.key-value',
+      true
     >;
     tax_description: Schema.Attribute.Text;
     updatedAt: Schema.Attribute.DateTime;
@@ -764,6 +772,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'reviews.startup-fam',
         'reviews.stop-the-press',
         'surprise-qr.form',
+        'plp.floating-cta',
       ]
     >;
     categories: Schema.Attribute.Relation<

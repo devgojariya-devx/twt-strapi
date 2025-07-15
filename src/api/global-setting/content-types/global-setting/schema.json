@@ -51,6 +51,16 @@
       "type": "component",
       "repeatable": false,
       "component": "elements.icon-title"
+    },
+    "same_day_delivery_rules": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.key-value"
+    },
+    "next_day_delivery_rules": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.key-value"
     }
   }
 }

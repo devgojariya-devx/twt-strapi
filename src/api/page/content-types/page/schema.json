@@ -18,7 +18,13 @@
     },
     "page_type": {
       "type": "enumeration",
-      "enum": ["PAGE", "INDEX", "CATEGORY", "PRODUCT", "MARKET [Without Header-Footer]"],
+      "enum": [
+        "PAGE",
+        "INDEX",
+        "CATEGORY",
+        "PRODUCT",
+        "MARKET [Without Header-Footer]"
+      ],
       "required": true
     },
     "blocks": {
@@ -138,7 +144,8 @@
         "reviews.real-people-reviews",
         "reviews.startup-fam",
         "reviews.stop-the-press",
-        "surprise-qr.form"
+        "surprise-qr.form",
+        "plp.floating-cta"
       ]
     },
     "categories": {

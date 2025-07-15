@@ -327,7 +327,6 @@ export interface CommonCashback extends Struct.ComponentSchema {
   };
   attributes: {
     description: Schema.Attribute.Text;
-    icon: Schema.Attribute.Media<'images'>;
     tooltip: Schema.Attribute.Text;
   };
 }
@@ -1780,6 +1779,22 @@ export interface PlpFlavourProductItem extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpFloatingCta extends Struct.ComponentSchema {
+  collectionName: 'components_plp_floating_ctas';
+  info: {
+    displayName: 'Floating CTA';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    button_text: Schema.Attribute.String;
+    image: Schema.Attribute.Media<'images'>;
+    primary_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
+  };
+}
+
 export interface PlpHashtagComment extends Struct.ComponentSchema {
   collectionName: 'components_plp_hashtag_comments';
   info: {
@@ -3058,6 +3073,7 @@ declare module '@strapi/strapi' {
       'plp.flavour-ingredient-items': PlpFlavourIngredientItems;
       'plp.flavour-items': PlpFlavourItems;
       'plp.flavour-product-item': PlpFlavourProductItem;
+      'plp.floating-cta': PlpFloatingCta;
       'plp.hashtag-comment': PlpHashtagComment;
       'plp.indulgent-flavours': PlpIndulgentFlavours;
       'plp.just-ingredient-items': PlpJustIngredientItems;
