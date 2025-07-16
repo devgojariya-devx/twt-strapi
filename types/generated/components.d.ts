@@ -1782,6 +1782,7 @@ export interface PlpFlavourProductItem extends Struct.ComponentSchema {
 export interface PlpFloatingCta extends Struct.ComponentSchema {
   collectionName: 'components_plp_floating_ctas';
   info: {
+    description: '';
     displayName: 'Floating CTA';
   };
   attributes: {
@@ -1792,6 +1793,7 @@ export interface PlpFloatingCta extends Struct.ComponentSchema {
     primary_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
+    title: Schema.Attribute.Text;
   };
 }
 

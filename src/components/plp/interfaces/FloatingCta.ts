@@ -11,6 +11,7 @@ export interface FloatingCta {
   primary_color?: any;
   bg_color?: any;
   button_text?: string;
+  title?: string;
 }
 export interface FloatingCta_Plain {
   image?: Media_Plain;
@@ -18,6 +19,7 @@ export interface FloatingCta_Plain {
   primary_color?: any;
   bg_color?: any;
   button_text?: string;
+  title?: string;
 }
 
 export interface FloatingCta_NoRelations {
@@ -26,5 +28,6 @@ export interface FloatingCta_NoRelations {
   primary_color?: any;
   bg_color?: any;
   button_text?: string;
+  title?: string;
 }
 

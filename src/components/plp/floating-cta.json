@@ -1,16 +1,18 @@
 {
   "collectionName": "components_plp_floating_ctas",
   "info": {
-    "displayName": "Floating CTA"
+    "displayName": "Floating CTA",
+    "description": ""
   },
   "options": {},
   "attributes": {
     "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
       "allowedTypes": [
         "images"
-      ],
-      "type": "media",
-      "multiple": false
+      ]
     },
     "product": {
       "type": "relation",
@@ -29,6 +31,9 @@
     },
     "button_text": {
       "type": "string"
+    },
+    "title": {
+      "type": "text"
     }
   }
 }
