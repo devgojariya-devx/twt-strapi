@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_layout_footer_payment_providers",
+  "info": {
+    "displayName": "Footer Payment Providers",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "provider_images": {
+      "displayName": "Image",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.image"
+    },
+    "comment": {
+      "type": "text"
+    }
+  }
+}

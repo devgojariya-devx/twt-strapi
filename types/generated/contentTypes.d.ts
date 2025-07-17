@@ -34,6 +34,10 @@ export interface AdminApiToken extends Struct.CollectionTypeSchema {
         minLength: 1;
       }> &
       Schema.Attribute.DefaultTo<''>;
+    encryptedKey: Schema.Attribute.Text &
+      Schema.Attribute.SetMinMaxLength<{
+        minLength: 1;
+      }>;
     expiresAt: Schema.Attribute.DateTime;
     lastUsedAt: Schema.Attribute.DateTime;
     lifespan: Schema.Attribute.BigInteger;
@@ -550,6 +554,10 @@ export interface ApiFooterFooter extends Struct.SingleTypeSchema {
       'images' | 'files' | 'videos' | 'audios'
     >;
     newsletter_title: Schema.Attribute.String;
+    payment_providers: Schema.Attribute.Component<
+      'layout.footer-payment-providers',
+      false
+    >;
     publishedAt: Schema.Attribute.DateTime;
     social_media: Schema.Attribute.Component<'common.social-media', true>;
     updatedAt: Schema.Attribute.DateTime;

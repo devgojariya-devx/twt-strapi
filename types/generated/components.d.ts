@@ -614,6 +614,16 @@ export interface ElementsIconTitle extends Struct.ComponentSchema {
   };
 }
 
+export interface ElementsImage extends Struct.ComponentSchema {
+  collectionName: 'components_elements_images';
+  info: {
+    displayName: 'Image';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+  };
+}
+
 export interface ElementsImageLink extends Struct.ComponentSchema {
   collectionName: 'components_elements_image_links';
   info: {
@@ -1130,6 +1140,19 @@ export interface LayoutFooterMenu extends Struct.ComponentSchema {
   };
   attributes: {
     items: Schema.Attribute.Component<'elements.link-text', true>;
+  };
+}
+
+export interface LayoutFooterPaymentProviders extends Struct.ComponentSchema {
+  collectionName: 'components_layout_footer_payment_providers';
+  info: {
+    description: '';
+    displayName: 'Footer Payment Providers';
+  };
+  attributes: {
+    comment: Schema.Attribute.Text;
+    provider_images: Schema.Attribute.Component<'elements.image', true>;
+    title: Schema.Attribute.Text;
   };
 }
 
@@ -2991,6 +3014,7 @@ declare module '@strapi/strapi' {
       'elements.header': ElementsHeader;
       'elements.html-editor': ElementsHtmlEditor;
       'elements.icon-title': ElementsIconTitle;
+      'elements.image': ElementsImage;
       'elements.image-link': ElementsImageLink;
       'elements.image-title': ElementsImageTitle;
       'elements.key-value': ElementsKeyValue;
@@ -3027,6 +3051,7 @@ declare module '@strapi/strapi' {
       'kitchen.smoothie-collection': KitchenSmoothieCollection;
       'kitchen.web-header': KitchenWebHeader;
       'layout.footer-menu': LayoutFooterMenu;
+      'layout.footer-payment-providers': LayoutFooterPaymentProviders;
       'media.external-media-embed': MediaExternalMediaEmbed;
       'media.icon': MediaIcon;
       'media.image': MediaImage;

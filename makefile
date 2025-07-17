@@ -21,7 +21,7 @@ REPOSITORY_URI = $(ACCOUNT_ID).dkr.ecr.$(AWS_REGION).amazonaws.com/$(IMAGE_NAME)
 # Build Docker image
 build:
 	@echo "[INFO] ENV: $(ENV) | ACCOUNT_ID: $(ACCOUNT_ID) | AWS_PROFILE: $(AWS_PROFILE)"
-	docker build --platform linux/amd64 --no-cache -t $(IMAGE_NAME) .
+	docker build --platform linux/amd64 -t $(IMAGE_NAME) .
 
 # Tag image for ECR
 tag:

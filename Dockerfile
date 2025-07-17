@@ -5,7 +5,7 @@ FROM node:20-alpine
 WORKDIR /app
 
 # Install necessary dependencies
-RUN apk add --no-cache
+RUN apk add
 
 # Copy only dependency definitions
 COPY package.json ./
