@@ -2197,6 +2197,8 @@ export interface PlpProcessImages extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     images: Schema.Attribute.Component<'media.icon', true>;
+    static_title: Schema.Attribute.Enumeration<['NONE', 'STOP_THINKING']> &
+      Schema.Attribute.DefaultTo<'NONE'>;
     subtitle: Schema.Attribute.Text;
     subtitle_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;

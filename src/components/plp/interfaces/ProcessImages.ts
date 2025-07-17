@@ -4,6 +4,10 @@ import { Icon } from '../../media/interfaces/Icon';
 import { Icon_Plain } from '../../media/interfaces/Icon';
 import { Icon_NoRelations } from '../../media/interfaces/Icon';
 
+export enum StaticTitleEnum {
+  None = 'NONE',
+  StopThinking = 'STOP_THINKING',}
+
 export interface ProcessImages {
   subtitle?: string;
   images: Icon[];
@@ -11,6 +15,7 @@ export interface ProcessImages {
   title_color?: any;
   subtitle_color?: any;
   title?: any;
+  static_title?: StaticTitleEnum;
 }
 export interface ProcessImages_Plain {
   subtitle?: string;
@@ -19,6 +24,7 @@ export interface ProcessImages_Plain {
   title_color?: any;
   subtitle_color?: any;
   title?: any;
+  static_title?: StaticTitleEnum;
 }
 
 export interface ProcessImages_NoRelations {
@@ -28,5 +34,6 @@ export interface ProcessImages_NoRelations {
   title_color?: any;
   subtitle_color?: any;
   title?: any;
+  static_title?: StaticTitleEnum;
 }
 
