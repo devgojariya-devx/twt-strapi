@@ -10,22 +10,23 @@
   "options": {
     "draftAndPublish": true
   },
+  "pluginOptions": {},
   "attributes": {
     "handle": {
       "type": "string",
-      "unique": true,
-      "required": true
+      "required": true,
+      "unique": true
     },
     "page_type": {
       "type": "enumeration",
+      "required": true,
       "enum": [
         "PAGE",
         "INDEX",
         "CATEGORY",
         "PRODUCT",
         "MARKET [Without Header-Footer]"
-      ],
-      "required": true
+      ]
     },
     "blocks": {
       "type": "dynamiczone",
@@ -145,7 +146,8 @@
         "reviews.startup-fam",
         "reviews.stop-the-press",
         "surprise-qr.form",
-        "plp.floating-cta"
+        "plp.floating-cta",
+        "plp.atc-sticky-footer-cta"
       ]
     },
     "categories": {
@@ -162,8 +164,8 @@
     },
     "seo": {
       "type": "component",
-      "repeatable": false,
-      "component": "shared.seo"
+      "component": "shared.seo",
+      "repeatable": false
     }
   }
 }

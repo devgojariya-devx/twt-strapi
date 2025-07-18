@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_plp_atc_sticky_footer_ctas",
+  "info": {
+    "displayName": "ATC Sticky Footer CTA"
+  },
+  "options": {},
+  "attributes": {
+    "product": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::product.product"
+    }
+  },
+  "config": {}
+}

@@ -7,13 +7,13 @@
   "attributes": {
     "tag": {
       "type": "component",
-      "repeatable": false,
-      "component": "media.icon"
+      "component": "media.icon",
+      "repeatable": false
     },
     "images": {
       "type": "component",
-      "repeatable": true,
-      "component": "media.image"
+      "component": "banner.single-banner",
+      "repeatable": true
     }
   }
 }

@@ -26,13 +26,13 @@
     },
     "systemId": {
       "type": "string",
-      "unique": true,
-      "required": true,
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
-      }
+      },
+      "required": true,
+      "unique": true
     },
     "handle": {
       "type": "string"
@@ -48,30 +48,30 @@
     },
     "primary_color": {
       "type": "customField",
-      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
       "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
       "required": true
     },
     "bg_color": {
       "type": "customField",
+      "customField": "plugin::color-picker.color",
       "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
-      "required": true,
-      "customField": "plugin::color-picker.color"
+      "required": true
     },
     "whats_inside": {
       "type": "component",
-      "repeatable": false,
-      "component": "pdp.whats-inside"
+      "component": "pdp.whats-inside",
+      "repeatable": false
     },
     "nutritional_facts": {
       "type": "component",
-      "repeatable": false,
-      "component": "pdp.nutritional-facts"
+      "component": "pdp.nutritional-facts",
+      "repeatable": false
     },
     "show_certificates": {
       "type": "boolean",
-      "default": false,
-      "required": false
+      "required": false,
+      "default": false
     },
     "show_real_people_reviews": {
       "type": "boolean",
@@ -79,13 +79,13 @@
     },
     "why_section": {
       "type": "component",
-      "repeatable": false,
-      "component": "pdp.why-section"
+      "component": "pdp.why-section",
+      "repeatable": false
     },
     "faqs": {
       "type": "component",
-      "repeatable": false,
-      "component": "faqs.faqs"
+      "component": "faqs.faqs",
+      "repeatable": false
     },
     "quickly_added_category": {
       "type": "relation",
@@ -98,36 +98,36 @@
     },
     "key_features": {
       "type": "component",
-      "repeatable": false,
-      "component": "pdp.key-features"
+      "component": "pdp.key-features",
+      "repeatable": false
     },
     "show_review_navigation": {
       "type": "boolean",
-      "default": true,
-      "required": false
+      "required": false,
+      "default": true
     },
     "short_description": {
       "type": "text"
     },
     "product_detail_extra": {
       "type": "component",
-      "repeatable": true,
-      "component": "pdp.product-details-extra"
+      "component": "pdp.product-details-extra",
+      "repeatable": true
     },
     "additional_description": {
       "type": "component",
-      "repeatable": false,
-      "component": "pdp.product-additional-description"
+      "component": "pdp.product-additional-description",
+      "repeatable": false
     },
     "show_delievery_option": {
       "type": "boolean",
-      "default": true,
-      "required": true
+      "required": true,
+      "default": true
     },
     "banner_images": {
       "type": "component",
-      "repeatable": true,
-      "component": "banner.single-banner"
+      "component": "banner.single-banner",
+      "repeatable": true
     },
     "single_product_title": {
       "type": "text"
@@ -146,23 +146,31 @@
     },
     "seo": {
       "type": "component",
-      "repeatable": false,
-      "component": "shared.seo"
+      "component": "shared.seo",
+      "repeatable": false
     },
     "shoppable_videos": {
       "type": "component",
-      "repeatable": false,
-      "component": "pdp.plant-perfection-shoppable-videos"
+      "component": "pdp.plant-perfection-shoppable-videos",
+      "repeatable": false
     },
     "clean_plant_protein": {
       "type": "component",
-      "repeatable": false,
-      "component": "pdp.clean-plant-protein"
+      "component": "pdp.clean-plant-protein",
+      "repeatable": false
     },
     "yummy": {
       "type": "component",
-      "repeatable": false,
-      "component": "plp.plant-protein-yummy-section"
+      "component": "plp.plant-protein-yummy-section",
+      "repeatable": false
+    },
+    "product_unit_text": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
     }
   }
 }

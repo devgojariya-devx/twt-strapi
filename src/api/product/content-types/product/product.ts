@@ -76,6 +76,7 @@ export interface Product {
   shoppable_videos?: PlantPerfectionShoppableVideos;
   clean_plant_protein?: CleanPlantProtein;
   yummy?: PlantProteinYummySection;
+  product_unit_text?: string;
   locale: string;
   localizations?: { data: Product[] };
 }
@@ -111,6 +112,7 @@ export interface Product_Plain {
   shoppable_videos?: PlantPerfectionShoppableVideos_Plain;
   clean_plant_protein?: CleanPlantProtein_Plain;
   yummy?: PlantProteinYummySection_Plain;
+  product_unit_text?: string;
   locale: string;
   localizations?: Product_Plain[];
 }
@@ -147,6 +149,7 @@ export interface Product_NoRelations {
   shoppable_videos?: PlantPerfectionShoppableVideos_NoRelations;
   clean_plant_protein?: CleanPlantProtein_NoRelations;
   yummy?: PlantProteinYummySection_NoRelations;
+  product_unit_text?: string;
   locale: string;
   localizations?: Product[];
 }
@@ -183,6 +186,7 @@ export interface Product_AdminPanelLifeCycle {
   shoppable_videos?: PlantPerfectionShoppableVideos_Plain;
   clean_plant_protein?: CleanPlantProtein_Plain;
   yummy?: PlantProteinYummySection_Plain;
+  product_unit_text?: string;
   locale: string;
   localizations?: Product[];
 }

@@ -781,6 +781,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'reviews.stop-the-press',
         'surprise-qr.form',
         'plp.floating-cta',
+        'plp.atc-sticky-footer-cta',
       ]
     >;
     categories: Schema.Attribute.Relation<
@@ -901,6 +902,12 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'pdp.product-details-extra',
       true
     >;
+    product_unit_text: Schema.Attribute.Text &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }>;
     productType: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
     quickly_added_category: Schema.Attribute.Relation<

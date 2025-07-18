@@ -1227,7 +1227,7 @@ export interface MediaTaggedBannerCarousel extends Struct.ComponentSchema {
     displayName: 'Tagged Banner Carousel';
   };
   attributes: {
-    images: Schema.Attribute.Component<'media.image', true>;
+    images: Schema.Attribute.Component<'banner.single-banner', true>;
     tag: Schema.Attribute.Component<'media.icon', false>;
   };
 }
@@ -1659,6 +1659,16 @@ export interface PdpWhySection extends Struct.ComponentSchema {
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<true>;
     title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpAtcStickyFooterCta extends Struct.ComponentSchema {
+  collectionName: 'components_plp_atc_sticky_footer_ctas';
+  info: {
+    displayName: 'ATC Sticky Footer CTA';
+  };
+  attributes: {
+    product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
   };
 }
 
@@ -3093,6 +3103,7 @@ declare module '@strapi/strapi' {
       'pdp.whats-inside': PdpWhatsInside;
       'pdp.whats-inside-details': PdpWhatsInsideDetails;
       'pdp.why-section': PdpWhySection;
+      'plp.atc-sticky-footer-cta': PlpAtcStickyFooterCta;
       'plp.badaam-just-ingredients': PlpBadaamJustIngredients;
       'plp.badaam-product-listing': PlpBadaamProductListing;
       'plp.borderless-product-listing': PlpBorderlessProductListing;
