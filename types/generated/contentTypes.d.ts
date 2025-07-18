@@ -34,10 +34,6 @@ export interface AdminApiToken extends Struct.CollectionTypeSchema {
         minLength: 1;
       }> &
       Schema.Attribute.DefaultTo<''>;
-    encryptedKey: Schema.Attribute.Text &
-      Schema.Attribute.SetMinMaxLength<{
-        minLength: 1;
-      }>;
     expiresAt: Schema.Attribute.DateTime;
     lastUsedAt: Schema.Attribute.DateTime;
     lifespan: Schema.Attribute.BigInteger;
@@ -601,6 +597,8 @@ export interface ApiGlobalSettingGlobalSetting extends Struct.SingleTypeSchema {
       true
     >;
     note_on_price_for_bundles: Schema.Attribute.Text;
+    open_cart_drawer_on_actions: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<true>;
     press_logos: Schema.Attribute.Component<'common.press-logo-marquee', false>;
     publishedAt: Schema.Attribute.DateTime;
     real_people_reviews: Schema.Attribute.Component<

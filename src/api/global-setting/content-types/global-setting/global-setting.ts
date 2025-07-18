@@ -35,6 +35,7 @@ export interface GlobalSetting {
   whatsapp_icon?: IconTitle;
   same_day_delivery_rules: KeyValue[];
   next_day_delivery_rules: KeyValue[];
+  open_cart_drawer_on_actions?: boolean;
 }
 export interface GlobalSetting_Plain {
   documentId: string;
@@ -49,6 +50,7 @@ export interface GlobalSetting_Plain {
   whatsapp_icon?: IconTitle_Plain;
   same_day_delivery_rules: KeyValue_Plain[];
   next_day_delivery_rules: KeyValue_Plain[];
+  open_cart_drawer_on_actions?: boolean;
 }
 
 export interface GlobalSetting_NoRelations {
@@ -64,6 +66,7 @@ export interface GlobalSetting_NoRelations {
   whatsapp_icon?: IconTitle_NoRelations;
   same_day_delivery_rules: KeyValue_NoRelations[];
   next_day_delivery_rules: KeyValue_NoRelations[];
+  open_cart_drawer_on_actions?: boolean;
 }
 
 export interface GlobalSetting_AdminPanelLifeCycle {
@@ -79,4 +82,5 @@ export interface GlobalSetting_AdminPanelLifeCycle {
   whatsapp_icon?: IconTitle_Plain;
   same_day_delivery_rules: KeyValue_Plain[];
   next_day_delivery_rules: KeyValue_Plain[];
+  open_cart_drawer_on_actions?: boolean;
 }
