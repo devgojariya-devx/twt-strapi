@@ -1,6 +1,6 @@
 # Variables
 IMAGE_NAME = twt-strapi
-AWS_REGION = ap-south-1
+AWS_REGION ?= ap-south-1
 TAG = latest
 ENV ?= dev
 
@@ -29,9 +29,13 @@ tag:
 	docker tag $(IMAGE_NAME):$(TAG) $(REPOSITORY_URI):$(TAG)
 
 # Authenticate Docker to AWS ECR
+# login:
+# 	@echo "[INFO] Logging in to ECR for ENV: $(ENV) | AWS_PROFILE: $(AWS_PROFILE) | REPOSITORY_URI: $(REPOSITORY_URI)"
+# 	aws ecr get-login-password --region $(AWS_REGION) --profile $(AWS_PROFILE) | docker login --username AWS --password-stdin $(REPOSITORY_URI)
+
 login:
-	@echo "[INFO] Logging in to ECR for ENV: $(ENV) | AWS_PROFILE: $(AWS_PROFILE) | REPOSITORY_URI: $(REPOSITORY_URI)"
-	aws ecr get-login-password --region $(AWS_REGION) --profile $(AWS_PROFILE) | docker login --username AWS --password-stdin $(REPOSITORY_URI)
+	@echo "[INFO] Logging in to ECR for ENV: $(ENV) | REPOSITORY_URI: $(REPOSITORY_URI)"
+	aws ecr get-login-password --region $(AWS_REGION) | docker login --username AWS --password-stdin $(REPOSITORY_URI)
 
 # Push image to ECR
 push: build tag login

@@ -31,4 +31,4 @@ jobs:
           aws-region: ${{ secrets.AWS_REGION }}
 
       - name: Deploy using Makefile
-        run: make deploy ENV=${{ env.DEPLOY_ENV }}
+        run: make deploy ENV=${{ env.DEPLOY_ENV }} AWS_REGION=${{ secrets.AWS_REGION }}
