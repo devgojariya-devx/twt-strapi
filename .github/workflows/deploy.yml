@@ -9,6 +9,13 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+
+    environment:
+      name: ${{ github.ref == 'refs/heads/main' && 'uat' || 'prod' }}
+
+    env:
+      DEPLOY_ENV: ${{ github.ref == 'refs/heads/main' && 'uat' || 'prod' }}
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -16,34 +23,12 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
-      - name: Set up AWS CLI for UAT (main branch)
-        if: github.ref == 'refs/heads/main'
+      - name: Set up AWS CLI
         uses: aws-actions/configure-aws-credentials@v4
         with:
           aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-region: ${{ secrets.AWS_REGION }}
-        environment:
-          name: uat
 
-      - name: Set up AWS CLI for PROD (prod branch)
-        if: github.ref == 'refs/heads/prod'
-        uses: aws-actions/configure-aws-credentials@v4
-        with:
-          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
-          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-          aws-region: ${{ secrets.AWS_REGION }}
-        environment:
-          name: prod
-
-      - name: Run Makefile for UAT (main branch)
-        if: github.ref == 'refs/heads/main'
-        run: make deploy ENV=uat
-        environment:
-          name: uat
-
-      - name: Run Makefile for PROD (prod branch)
-        if: github.ref == 'refs/heads/prod'
-        run: make deploy ENV=prod
-        environment:
-          name: prod
+      - name: Deploy using Makefile
+        run: make deploy ENV=$DEPLOY_ENV
