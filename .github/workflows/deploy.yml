@@ -38,10 +38,8 @@ jobs:
 
       - name: Run Makefile for UAT (main branch)
         if: github.ref == 'refs/heads/main'
-        environment: uat
         run: make deploy ENV=uat
 
       - name: Run Makefile for PROD (prod branch)
         if: github.ref == 'refs/heads/prod'
-        environment: prod
         run: make deploy ENV=prod
