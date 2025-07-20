@@ -10,12 +10,11 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
 
+    environment:
+      name: ${{ github.ref == 'refs/heads/main' && 'uat' || 'prod' }}
+
     env:
       DEPLOY_ENV: ${{ github.ref == 'refs/heads/main' && 'uat' || 'prod' }}
-
-    environment:
-      name: $DEPLOY_ENV
-
 
     steps:
       - name: Checkout code
@@ -32,4 +31,4 @@ jobs:
           aws-region: ${{ secrets.AWS_REGION }}
 
       - name: Deploy using Makefile
-        run: make deploy ENV=$DEPLOY_ENV
+        run: make deploy ENV=${{ env.DEPLOY_ENV }}

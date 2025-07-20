@@ -6,10 +6,10 @@ ENV ?= dev
 
 ifeq ($(ENV),uat)
 	ACCOUNT_ID = 945596537743
-	AWS_PROFILE = twt-uat
+# AWS_PROFILE = twt-uat
 else ifeq ($(ENV),prod)
 	ACCOUNT_ID = 875228160823
-	AWS_PROFILE = twt-prod
+# AWS_PROFILE = twt-prod
 else
 	$(error Invalid ENV value '$(ENV)'. Use 'dev' or 'prod')
 endif
