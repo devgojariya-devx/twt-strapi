@@ -10,11 +10,12 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
 
-    environment:
-      name: ${{ github.ref == 'refs/heads/main' && 'uat' || 'prod' }}
-
     env:
       DEPLOY_ENV: ${{ github.ref == 'refs/heads/main' && 'uat' || 'prod' }}
+
+    environment:
+      name: $DEPLOY_ENV
+
 
     steps:
       - name: Checkout code
