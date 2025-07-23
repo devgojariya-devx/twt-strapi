@@ -2682,6 +2682,7 @@ export interface ReviewsLoveForContent extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     content_items: Schema.Attribute.Component<'reviews.content-items', true>;
+    youtube_link: Schema.Attribute.Text;
   };
 }
 

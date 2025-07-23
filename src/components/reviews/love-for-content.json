@@ -8,14 +8,16 @@
   "attributes": {
     "bg_color": {
       "type": "customField",
-      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
-      "customField": "plugin::color-picker.color"
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
     },
     "content_items": {
-      "displayName": "Content Items",
       "type": "component",
-      "repeatable": true,
-      "component": "reviews.content-items"
+      "component": "reviews.content-items",
+      "repeatable": true
+    },
+    "youtube_link": {
+      "type": "text"
     }
   }
 }

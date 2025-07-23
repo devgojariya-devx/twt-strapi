@@ -7,14 +7,17 @@ import { ContentItems_NoRelations } from './ContentItems';
 export interface LoveForContent {
   bg_color?: any;
   content_items: ContentItems[];
+  youtube_link?: string;
 }
 export interface LoveForContent_Plain {
   bg_color?: any;
   content_items: ContentItems_Plain[];
+  youtube_link?: string;
 }
 
 export interface LoveForContent_NoRelations {
   bg_color?: any;
   content_items: ContentItems_NoRelations[];
+  youtube_link?: string;
 }
 
