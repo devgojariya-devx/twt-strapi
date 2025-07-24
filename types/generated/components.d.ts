@@ -1380,6 +1380,15 @@ export interface PdpTemplatesReviewTemplate extends Struct.ComponentSchema {
   attributes: {};
 }
 
+export interface PdpTemplatesSachetBannerTemplate
+  extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_sachet_banner_templates';
+  info: {
+    displayName: 'Sachet Banner Template';
+  };
+  attributes: {};
+}
+
 export interface PdpTemplatesWhatsInsideTemplate
   extends Struct.ComponentSchema {
   collectionName: 'components_pdp_templates_whats_inside_templates';
@@ -1608,6 +1617,16 @@ export interface PdpProductDetailsExtra extends Struct.ComponentSchema {
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<true>;
     title: Schema.Attribute.String;
+  };
+}
+
+export interface PdpSachetBanner extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_sachet_banners';
+  info: {
+    displayName: 'Sachet Banner';
+  };
+  attributes: {
+    image: Schema.Attribute.Component<'banner.single-banner', false>;
   };
 }
 
@@ -3085,6 +3104,7 @@ declare module '@strapi/strapi' {
       'pdp-templates.product-details-extra-template': PdpTemplatesProductDetailsExtraTemplate;
       'pdp-templates.quickly-added-template': PdpTemplatesQuicklyAddedTemplate;
       'pdp-templates.review-template': PdpTemplatesReviewTemplate;
+      'pdp-templates.sachet-banner-template': PdpTemplatesSachetBannerTemplate;
       'pdp-templates.whats-inside-template': PdpTemplatesWhatsInsideTemplate;
       'pdp-templates.why-section-template': PdpTemplatesWhySectionTemplate;
       'pdp-templates.yummy-template': PdpTemplatesYummyTemplate;
@@ -3101,6 +3121,7 @@ declare module '@strapi/strapi' {
       'pdp.plant-perfection-shoppable-videos': PdpPlantPerfectionShoppableVideos;
       'pdp.product-additional-description': PdpProductAdditionalDescription;
       'pdp.product-details-extra': PdpProductDetailsExtra;
+      'pdp.sachet-banner': PdpSachetBanner;
       'pdp.whats-inside': PdpWhatsInside;
       'pdp.whats-inside-details': PdpWhatsInsideDetails;
       'pdp.why-section': PdpWhySection;

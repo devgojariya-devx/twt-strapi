@@ -171,6 +171,26 @@
           "localized": true
         }
       }
+    },
+    "sachet_banner": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "pdp.sachet-banner",
+      "repeatable": false
+    },
+    "real_people_real_reviews": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "reviews.real-people-reviews",
+      "repeatable": false
     }
   }
 }

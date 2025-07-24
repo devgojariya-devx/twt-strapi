@@ -784,6 +784,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'surprise-qr.form',
         'plp.floating-cta',
         'plp.atc-sticky-footer-cta',
+        'pdp-templates.sachet-banner-template',
       ]
     >;
     categories: Schema.Attribute.Relation<
@@ -916,6 +917,21 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'oneToOne',
       'api::category.category'
     >;
+    real_people_real_reviews: Schema.Attribute.Component<
+      'reviews.real-people-reviews',
+      false
+    > &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }>;
+    sachet_banner: Schema.Attribute.Component<'pdp.sachet-banner', false> &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }>;
     seo: Schema.Attribute.Component<'shared.seo', false>;
     shoppable_videos: Schema.Attribute.Component<
       'pdp.plant-perfection-shoppable-videos',

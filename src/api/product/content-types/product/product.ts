@@ -15,6 +15,8 @@ import { Seo } from '../../../../components/shared/interfaces/Seo';
 import { PlantPerfectionShoppableVideos } from '../../../../components/pdp/interfaces/PlantPerfectionShoppableVideos';
 import { CleanPlantProtein } from '../../../../components/pdp/interfaces/CleanPlantProtein';
 import { PlantProteinYummySection } from '../../../../components/plp/interfaces/PlantProteinYummySection';
+import { SachetBanner } from '../../../../components/pdp/interfaces/SachetBanner';
+import { RealPeopleReviews } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { ProductVariant_Plain } from '../../../product-variant/content-types/product-variant/product-variant';
 import { WhatsInside_Plain } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_Plain } from '../../../../components/pdp/interfaces/NutritionalFacts';
@@ -30,6 +32,8 @@ import { Seo_Plain } from '../../../../components/shared/interfaces/Seo';
 import { PlantPerfectionShoppableVideos_Plain } from '../../../../components/pdp/interfaces/PlantPerfectionShoppableVideos';
 import { CleanPlantProtein_Plain } from '../../../../components/pdp/interfaces/CleanPlantProtein';
 import { PlantProteinYummySection_Plain } from '../../../../components/plp/interfaces/PlantProteinYummySection';
+import { SachetBanner_Plain } from '../../../../components/pdp/interfaces/SachetBanner';
+import { RealPeopleReviews_Plain } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { WhatsInside_NoRelations } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_NoRelations } from '../../../../components/pdp/interfaces/NutritionalFacts';
 import { WhySection_NoRelations } from '../../../../components/pdp/interfaces/WhySection';
@@ -42,6 +46,8 @@ import { Seo_NoRelations } from '../../../../components/shared/interfaces/Seo';
 import { PlantPerfectionShoppableVideos_NoRelations } from '../../../../components/pdp/interfaces/PlantPerfectionShoppableVideos';
 import { CleanPlantProtein_NoRelations } from '../../../../components/pdp/interfaces/CleanPlantProtein';
 import { PlantProteinYummySection_NoRelations } from '../../../../components/plp/interfaces/PlantProteinYummySection';
+import { SachetBanner_NoRelations } from '../../../../components/pdp/interfaces/SachetBanner';
+import { RealPeopleReviews_NoRelations } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export interface Product {
@@ -77,6 +83,8 @@ export interface Product {
   clean_plant_protein?: CleanPlantProtein;
   yummy?: PlantProteinYummySection;
   product_unit_text?: string;
+  sachet_banner?: SachetBanner;
+  real_people_real_reviews?: RealPeopleReviews;
   locale: string;
   localizations?: { data: Product[] };
 }
@@ -113,6 +121,8 @@ export interface Product_Plain {
   clean_plant_protein?: CleanPlantProtein_Plain;
   yummy?: PlantProteinYummySection_Plain;
   product_unit_text?: string;
+  sachet_banner?: SachetBanner_Plain;
+  real_people_real_reviews?: RealPeopleReviews_Plain;
   locale: string;
   localizations?: Product_Plain[];
 }
@@ -150,6 +160,8 @@ export interface Product_NoRelations {
   clean_plant_protein?: CleanPlantProtein_NoRelations;
   yummy?: PlantProteinYummySection_NoRelations;
   product_unit_text?: string;
+  sachet_banner?: SachetBanner_NoRelations;
+  real_people_real_reviews?: RealPeopleReviews_NoRelations;
   locale: string;
   localizations?: Product[];
 }
@@ -187,6 +199,8 @@ export interface Product_AdminPanelLifeCycle {
   clean_plant_protein?: CleanPlantProtein_Plain;
   yummy?: PlantProteinYummySection_Plain;
   product_unit_text?: string;
+  sachet_banner?: SachetBanner_Plain;
+  real_people_real_reviews?: RealPeopleReviews_Plain;
   locale: string;
   localizations?: Product[];
 }

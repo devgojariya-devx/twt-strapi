@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_pdp_sachet_banners",
+  "info": {
+    "displayName": "Sachet Banner"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "component",
+      "component": "banner.single-banner",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

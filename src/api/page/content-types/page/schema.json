@@ -147,7 +147,8 @@
         "reviews.stop-the-press",
         "surprise-qr.form",
         "plp.floating-cta",
-        "plp.atc-sticky-footer-cta"
+        "plp.atc-sticky-footer-cta",
+        "pdp-templates.sachet-banner-template"
       ]
     },
     "categories": {
