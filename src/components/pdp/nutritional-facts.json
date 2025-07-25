@@ -10,13 +10,9 @@
       "type": "boolean"
     },
     "nutritional_fact_details": {
-      "displayName": "Nutritional Fact Details",
       "type": "component",
-      "repeatable": true,
-      "component": "pdp.nutritional-fact-details"
-    },
-    "description": {
-      "type": "text"
+      "component": "pdp.nutritional-fact-details",
+      "repeatable": true
     }
   }
 }

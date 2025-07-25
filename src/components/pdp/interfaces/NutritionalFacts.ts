@@ -7,17 +7,14 @@ import { NutritionalFactDetails_NoRelations } from './NutritionalFactDetails';
 export interface NutritionalFacts {
   show_component?: boolean;
   nutritional_fact_details: NutritionalFactDetails[];
-  description?: string;
 }
 export interface NutritionalFacts_Plain {
   show_component?: boolean;
   nutritional_fact_details: NutritionalFactDetails_Plain[];
-  description?: string;
 }
 
 export interface NutritionalFacts_NoRelations {
   show_component?: boolean;
   nutritional_fact_details: NutritionalFactDetails_NoRelations[];
-  description?: string;
 }
 
