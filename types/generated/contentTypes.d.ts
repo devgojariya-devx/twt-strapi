@@ -462,7 +462,13 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
   attributes: {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    breadcrumb: Schema.Attribute.Blocks;
+    breadcrumb: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -905,10 +911,6 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     primary_color: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
-    product_detail_extra: Schema.Attribute.Component<
-      'pdp.product-details-extra',
-      true
-    >;
     product_unit_text: Schema.Attribute.Text &
       Schema.Attribute.SetPluginOptions<{
         i18n: {

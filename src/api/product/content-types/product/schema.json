@@ -109,11 +109,6 @@
     "short_description": {
       "type": "text"
     },
-    "product_detail_extra": {
-      "type": "component",
-      "component": "pdp.product-details-extra",
-      "repeatable": true
-    },
     "additional_description": {
       "type": "component",
       "component": "pdp.product-additional-description",
