@@ -27,6 +27,10 @@ export default ({ env }) => ({
       destinationFolder: undefined,
     },
   },
+  revalidate: {
+    enabled: true,
+    resolve: "./src/plugins/revalidate",
+  },
   upload: {
     config: {
       provider: "aws-s3",
