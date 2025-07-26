@@ -23,8 +23,9 @@ const HomePage = () => {
   const bulkOptions = [
     { value: 'custom', label: '⚙️ Custom Path' },
     { value: 'all', label: '🌐 Whole Website' },
-    { value: 'categories', label: '🏷️ Category Pages' },
-    { value: 'products', label: '🛍️ Product Pages' },
+    // { value: 'categories', label: '🏷️ Category Pages' },
+    // { value: 'products', label: '🛍️ Product Pages' },
+    // { value: 'market', label: '🛍️ Market Pages' },
   ];
 
   useEffect(() => {
@@ -137,7 +138,7 @@ const HomePage = () => {
               <Field.Root error={error} hint="The specific URL path you want to revalidate">
                 <Field.Label>Enter Page Path</Field.Label>
                 <Field.Input
-                  placeholder="e.g., /products/water-bottle"
+                  placeholder="e.g., /products/pista-badaam-24g-plant-protein"
                   name="path"
                   onChange={(e: { target: { value: string } }) => setPath(e.target.value)}
                   value={path}
