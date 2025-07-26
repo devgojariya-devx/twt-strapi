@@ -2,8 +2,11 @@
 
 import { Product } from '../../../product/content-types/product/product';
 import { VariantTag } from '../../../variant-tag/content-types/variant-tag/variant-tag';
+import { ProductDetailsExtra } from '../../../../components/pdp/interfaces/ProductDetailsExtra';
 import { Product_Plain } from '../../../product/content-types/product/product';
 import { VariantTag_Plain } from '../../../variant-tag/content-types/variant-tag/variant-tag';
+import { ProductDetailsExtra_Plain } from '../../../../components/pdp/interfaces/ProductDetailsExtra';
+import { ProductDetailsExtra_NoRelations } from '../../../../components/pdp/interfaces/ProductDetailsExtra';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export interface ProductVariant {
@@ -15,6 +18,7 @@ export interface ProductVariant {
   product?: { data: Product };
   tag?: { data: VariantTag };
   product_weight_info?: string;
+  product_detail_extra?: ProductDetailsExtra;
 }
 export interface ProductVariant_Plain {
   documentId: string;
@@ -25,6 +29,7 @@ export interface ProductVariant_Plain {
   product?: Product_Plain;
   tag?: VariantTag_Plain;
   product_weight_info?: string;
+  product_detail_extra?: ProductDetailsExtra_Plain;
 }
 
 export interface ProductVariant_NoRelations {
@@ -36,6 +41,7 @@ export interface ProductVariant_NoRelations {
   product?: number;
   tag?: number;
   product_weight_info?: string;
+  product_detail_extra?: ProductDetailsExtra_NoRelations;
 }
 
 export interface ProductVariant_AdminPanelLifeCycle {
@@ -47,4 +53,5 @@ export interface ProductVariant_AdminPanelLifeCycle {
   product?: AdminPanelRelationPropertyModification<Product_Plain>;
   tag?: AdminPanelRelationPropertyModification<VariantTag_Plain>;
   product_weight_info?: string;
+  product_detail_extra?: ProductDetailsExtra_Plain;
 }

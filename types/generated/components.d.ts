@@ -1482,6 +1482,7 @@ export interface PdpNutritionalFactDetails extends Struct.ComponentSchema {
     displayName: 'Nutritional Fact Details';
   };
   attributes: {
+    description: Schema.Attribute.Text;
     nutritional_fact_items: Schema.Attribute.Component<
       'pdp.nutritional-fact-items',
       true
@@ -1525,7 +1526,6 @@ export interface PdpNutritionalFacts extends Struct.ComponentSchema {
     displayName: 'Nutritional Facts';
   };
   attributes: {
-    description: Schema.Attribute.Text;
     nutritional_fact_details: Schema.Attribute.Component<
       'pdp.nutritional-fact-details',
       true
