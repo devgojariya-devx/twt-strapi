@@ -896,6 +896,10 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'manyToMany',
       'api::category.category'
     >;
+    cross_selling_products: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::product.product'
+    >;
     faqs: Schema.Attribute.Component<'faqs.faqs', false>;
     handle: Schema.Attribute.String;
     key_features: Schema.Attribute.Component<'pdp.key-features', false>;
@@ -922,6 +926,10 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     quickly_added_category: Schema.Attribute.Relation<
       'oneToOne',
       'api::category.category'
+    >;
+    quickly_added_products: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::product.product'
     >;
     real_people_real_reviews: Schema.Attribute.Component<
       'reviews.real-people-reviews',
@@ -1045,6 +1053,63 @@ export interface ApiSearchSearch extends Struct.SingleTypeSchema {
       'search.search-upsell-collections',
       true
     >;
+  };
+}
+
+export interface ApiSystemSettingSystemSetting extends Struct.SingleTypeSchema {
+  collectionName: 'system_settings';
+  info: {
+    displayName: 'System Setting';
+    pluralName: 'system-settings';
+    singularName: 'system-setting';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    announcement_bar: Schema.Attribute.Component<
+      'common.announcement-bar',
+      false
+    >;
+    cashback: Schema.Attribute.Component<'common.cashback', false>;
+    certificates: Schema.Attribute.Component<
+      'certificates.certificate-manager',
+      true
+    >;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    global_related_products: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::product.product'
+    >;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::system-setting.system-setting'
+    > &
+      Schema.Attribute.Private;
+    next_day_delivery_rules: Schema.Attribute.Component<
+      'elements.key-value',
+      true
+    >;
+    note_on_price_for_bundles: Schema.Attribute.Text;
+    open_cart_drawer_on_actions: Schema.Attribute.Boolean;
+    press_logos: Schema.Attribute.Component<'common.press-logo-marquee', false>;
+    publishedAt: Schema.Attribute.DateTime;
+    real_people_real_reviews: Schema.Attribute.Component<
+      'reviews.real-people-reviews',
+      true
+    >;
+    same_day_delivery_rules: Schema.Attribute.Component<
+      'elements.key-value',
+      true
+    >;
+    tax_description: Schema.Attribute.Text;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    whatsapp_icon: Schema.Attribute.Component<'elements.icon-title', false>;
   };
 }
 
@@ -1600,6 +1665,7 @@ declare module '@strapi/strapi' {
       'api::product.product': ApiProductProduct;
       'api::redirect.redirect': ApiRedirectRedirect;
       'api::search.search': ApiSearchSearch;
+      'api::system-setting.system-setting': ApiSystemSettingSystemSetting;
       'api::variant-tag.variant-tag': ApiVariantTagVariantTag;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;

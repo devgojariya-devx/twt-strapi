@@ -186,6 +186,16 @@
       },
       "component": "reviews.real-people-reviews",
       "repeatable": false
+    },
+    "cross_selling_products": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product"
+    },
+    "quickly_added_products": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product"
     }
   }
 }

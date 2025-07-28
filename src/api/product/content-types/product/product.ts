@@ -81,6 +81,8 @@ export interface Product {
   product_unit_text?: string;
   sachet_banner?: SachetBanner;
   real_people_real_reviews?: RealPeopleReviews;
+  cross_selling_products: { data: Product[] };
+  quickly_added_products: { data: Product[] };
   locale: string;
   localizations?: { data: Product[] };
 }
@@ -118,6 +120,8 @@ export interface Product_Plain {
   product_unit_text?: string;
   sachet_banner?: SachetBanner_Plain;
   real_people_real_reviews?: RealPeopleReviews_Plain;
+  cross_selling_products: Product_Plain[];
+  quickly_added_products: Product_Plain[];
   locale: string;
   localizations?: Product_Plain[];
 }
@@ -156,6 +160,8 @@ export interface Product_NoRelations {
   product_unit_text?: string;
   sachet_banner?: SachetBanner_NoRelations;
   real_people_real_reviews?: RealPeopleReviews_NoRelations;
+  cross_selling_products: number[];
+  quickly_added_products: number[];
   locale: string;
   localizations?: Product[];
 }
@@ -194,6 +200,8 @@ export interface Product_AdminPanelLifeCycle {
   product_unit_text?: string;
   sachet_banner?: SachetBanner_Plain;
   real_people_real_reviews?: RealPeopleReviews_Plain;
+  cross_selling_products: AdminPanelRelationPropertyModification<Product_Plain>;
+  quickly_added_products: AdminPanelRelationPropertyModification<Product_Plain>;
   locale: string;
   localizations?: Product[];
 }
