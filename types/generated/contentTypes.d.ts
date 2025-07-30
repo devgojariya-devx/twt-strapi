@@ -1099,7 +1099,7 @@ export interface ApiSystemSettingSystemSetting extends Struct.SingleTypeSchema {
     publishedAt: Schema.Attribute.DateTime;
     real_people_real_reviews: Schema.Attribute.Component<
       'reviews.real-people-reviews',
-      true
+      false
     >;
     same_day_delivery_rules: Schema.Attribute.Component<
       'elements.key-value',

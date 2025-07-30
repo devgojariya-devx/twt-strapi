@@ -19,7 +19,7 @@
     "real_people_real_reviews": {
       "type": "component",
       "component": "reviews.real-people-reviews",
-      "repeatable": true
+      "repeatable": false
     },
     "tax_description": {
       "type": "text"
