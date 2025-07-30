@@ -29,7 +29,7 @@ export interface SystemSetting {
   documentId: string;
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   certificates: CertificateManager[];
-  real_people_real_reviews: RealPeopleReviews[];
+  real_people_real_reviews?: RealPeopleReviews;
   tax_description?: string;
   cashback?: Cashback;
   announcement_bar?: AnnouncementBar;
@@ -45,7 +45,7 @@ export interface SystemSetting_Plain {
   documentId: string;
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   certificates: CertificateManager_Plain[];
-  real_people_real_reviews: RealPeopleReviews_Plain[];
+  real_people_real_reviews?: RealPeopleReviews_Plain;
   tax_description?: string;
   cashback?: Cashback_Plain;
   announcement_bar?: AnnouncementBar_Plain;
@@ -62,7 +62,7 @@ export interface SystemSetting_NoRelations {
   documentId: string;
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   certificates: CertificateManager_NoRelations[];
-  real_people_real_reviews: RealPeopleReviews_NoRelations[];
+  real_people_real_reviews?: RealPeopleReviews_NoRelations;
   tax_description?: string;
   cashback?: Cashback_NoRelations;
   announcement_bar?: AnnouncementBar_NoRelations;
@@ -79,7 +79,7 @@ export interface SystemSetting_AdminPanelLifeCycle {
   documentId: string;
   createdAt: Date;  updatedAt: Date;  publishedAt?: Date;
   certificates: CertificateManager_Plain[];
-  real_people_real_reviews: RealPeopleReviews_Plain[];
+  real_people_real_reviews?: RealPeopleReviews_Plain;
   tax_description?: string;
   cashback?: Cashback_Plain;
   announcement_bar?: AnnouncementBar_Plain;
