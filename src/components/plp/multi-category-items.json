@@ -8,8 +8,8 @@
   "attributes": {
     "image": {
       "type": "component",
-      "repeatable": false,
-      "component": "media.icon"
+      "component": "media.icon",
+      "repeatable": false
     },
     "category": {
       "type": "relation",
@@ -24,8 +24,16 @@
     },
     "product_card_type": {
       "type": "enumeration",
-      "enum": ["VARIANT_BUTTONS", "VARIANT_DROPDOWN"],
-      "default": "VARIANT_BUTTONS"
+      "default": "VARIANT_BUTTONS",
+      "enum": [
+        "VARIANT_BUTTONS",
+        "VARIANT_DROPDOWN"
+      ]
+    },
+    "product": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::product.product"
     }
   }
 }

@@ -2,8 +2,10 @@
 
 import { Icon } from '../../media/interfaces/Icon';
 import { Category } from '../../../api/category/content-types/category/category';
+import { Product } from '../../../api/product/content-types/product/product';
 import { Icon_Plain } from '../../media/interfaces/Icon';
 import { Category_Plain } from '../../../api/category/content-types/category/category';
+import { Product_Plain } from '../../../api/product/content-types/product/product';
 import { Icon_NoRelations } from '../../media/interfaces/Icon';
 
 export enum ProductCardTypeEnum {
@@ -16,6 +18,7 @@ export interface MultiCategoryItems {
   subtitle?: string;
   title?: string;
   product_card_type?: ProductCardTypeEnum;
+  product?: { data: Product };
 }
 export interface MultiCategoryItems_Plain {
   image?: Icon_Plain;
@@ -23,6 +26,7 @@ export interface MultiCategoryItems_Plain {
   subtitle?: string;
   title?: string;
   product_card_type?: ProductCardTypeEnum;
+  product?: Product_Plain;
 }
 
 export interface MultiCategoryItems_NoRelations {
@@ -31,5 +35,6 @@ export interface MultiCategoryItems_NoRelations {
   subtitle?: string;
   title?: string;
   product_card_type?: ProductCardTypeEnum;
+  product?: number;
 }
 

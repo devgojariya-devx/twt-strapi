@@ -1989,6 +1989,7 @@ export interface PlpMultiCategoryItems extends Struct.ComponentSchema {
   attributes: {
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     image: Schema.Attribute.Component<'media.icon', false>;
+    product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
     product_card_type: Schema.Attribute.Enumeration<
       ['VARIANT_BUTTONS', 'VARIANT_DROPDOWN']
     > &
