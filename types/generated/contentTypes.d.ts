@@ -885,6 +885,18 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    breadcrumb: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      > &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }>;
     clean_plant_protein: Schema.Attribute.Component<
       'pdp.clean-plant-protein',
       false
