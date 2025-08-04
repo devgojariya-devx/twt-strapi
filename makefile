@@ -54,7 +54,7 @@ IMAGE_NAME = twt-strapi
 AWS_REGION ?= ap-south-1
 TAG = latest
 ENV ?= uat
-AWS_ACCOUNT_ID
+AWS_ACCOUNT_ID ?= ""
 
 REPOSITORY_URI = $(AWS_ACCOUNT_ID).dkr.ecr.$(AWS_REGION).amazonaws.com/$(IMAGE_NAME)
 
