@@ -3,7 +3,7 @@ name: Deploy Strapi
 on:
   push:
     branches:
-      - main
+      - uat
       - prod
 
 jobs:
@@ -11,10 +11,10 @@ jobs:
     runs-on: ubuntu-latest
 
     environment:
-      name: ${{ github.ref == 'refs/heads/main' && 'uat' || 'prod' }}
+      name: ${{ github.ref == 'refs/heads/uat' && 'uat' || 'prod' }}
 
     env:
-      DEPLOY_ENV: ${{ github.ref == 'refs/heads/main' && 'uat' || 'prod' }}
+      DEPLOY_ENV: ${{ github.ref == 'refs/heads/uat' && 'uat' || 'prod' }}
 
     steps:
       - name: Checkout code
@@ -31,4 +31,4 @@ jobs:
           aws-region: ${{ secrets.AWS_REGION }}
 
       - name: Deploy using Makefile
-        run: make deploy ENV=${{ env.DEPLOY_ENV }} AWS_REGION=${{ secrets.AWS_REGION }}
+        run: make deploy ENV=${{ env.DEPLOY_ENV }} AWS_REGION=${{ secrets.AWS_REGION }} AWS_ACCOUNT_ID=${{ secrets.AWS_ACCOUNT_ID }}

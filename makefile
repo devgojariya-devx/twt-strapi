@@ -2,25 +2,26 @@
 IMAGE_NAME = twt-strapi
 AWS_REGION ?= ap-south-1
 TAG = latest
-ENV ?= dev
+ENV ?= uat
+AWS_ACCOUNT_ID
 
 ifeq ($(ENV),uat)
-	ACCOUNT_ID = 945596537743
+# AWS_ACCOUNT_ID = 945596537743
 # AWS_PROFILE = twt-uat
 else ifeq ($(ENV),prod)
-	ACCOUNT_ID = 875228160823
+# AWS_ACCOUNT_ID = 875228160823
 # AWS_PROFILE = twt-prod
 else
 	$(error Invalid ENV value '$(ENV)'. Use 'dev' or 'prod')
 endif
 
-REPOSITORY_URI = $(ACCOUNT_ID).dkr.ecr.$(AWS_REGION).amazonaws.com/$(IMAGE_NAME)
+REPOSITORY_URI = $(AWS_ACCOUNT_ID).dkr.ecr.$(AWS_REGION).amazonaws.com/$(IMAGE_NAME)
 
 .PHONY: build tag login push deploy
 
 # Build Docker image
 build:
-	@echo "[INFO] ENV: $(ENV) | ACCOUNT_ID: $(ACCOUNT_ID) | AWS_PROFILE: $(AWS_PROFILE)"
+	@echo "[INFO] ENV: $(ENV) | AWS_ACCOUNT_ID: $(AWS_ACCOUNT_ID) | AWS_PROFILE: $(AWS_PROFILE)"
 	docker build --platform linux/amd64 -t $(IMAGE_NAME) .
 
 # Tag image for ECR
