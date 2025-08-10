@@ -19,6 +19,7 @@ export interface MultiCategoryItems {
   title?: string;
   product_card_type?: ProductCardTypeEnum;
   product?: { data: Product };
+  color?: any;
 }
 export interface MultiCategoryItems_Plain {
   image?: Icon_Plain;
@@ -27,6 +28,7 @@ export interface MultiCategoryItems_Plain {
   title?: string;
   product_card_type?: ProductCardTypeEnum;
   product?: Product_Plain;
+  color?: any;
 }
 
 export interface MultiCategoryItems_NoRelations {
@@ -36,5 +38,6 @@ export interface MultiCategoryItems_NoRelations {
   title?: string;
   product_card_type?: ProductCardTypeEnum;
   product?: number;
+  color?: any;
 }
 

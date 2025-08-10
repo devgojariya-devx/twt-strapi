@@ -8,15 +8,15 @@
   "attributes": {
     "title": {
       "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
       "options": {
         "preset": "defaultHtml"
-      },
-      "customField": "plugin::ckeditor5.CKEditor"
+      }
     },
     "keyword_items": {
       "type": "component",
-      "repeatable": true,
-      "component": "common.titles"
+      "component": "elements.link-text",
+      "repeatable": true
     }
   }
 }

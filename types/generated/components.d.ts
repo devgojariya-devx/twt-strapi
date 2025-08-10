@@ -1794,6 +1794,17 @@ export interface PlpFlavourIngredientItems extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpFlavourItemTitleIcon extends Struct.ComponentSchema {
+  collectionName: 'components_plp_flavour_item_title_icons';
+  info: {
+    displayName: 'Flavour Item Title Icon';
+  };
+  attributes: {
+    active_image: Schema.Attribute.Media<'images'>;
+    image: Schema.Attribute.Media<'images'>;
+  };
+}
+
 export interface PlpFlavourItems extends Struct.ComponentSchema {
   collectionName: 'components_plp_flavour_items';
   info: {
@@ -1813,7 +1824,10 @@ export interface PlpFlavourItems extends Struct.ComponentSchema {
       true
     >;
     title: Schema.Attribute.Text;
-    title_icon: Schema.Attribute.Component<'media.icon', false>;
+    title_icon: Schema.Attribute.Component<
+      'plp.flavour-item-title-icon',
+      false
+    >;
   };
 }
 
@@ -1988,6 +2002,8 @@ export interface PlpMultiCategoryItems extends Struct.ComponentSchema {
   };
   attributes: {
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     image: Schema.Attribute.Component<'media.icon', false>;
     product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
     product_card_type: Schema.Attribute.Enumeration<
@@ -2875,7 +2891,7 @@ export interface SearchSearchKeywords extends Struct.ComponentSchema {
     displayName: 'Search Keywords';
   };
   attributes: {
-    keyword_items: Schema.Attribute.Component<'common.titles', true>;
+    keyword_items: Schema.Attribute.Component<'elements.link-text', true>;
     title: Schema.Attribute.RichText &
       Schema.Attribute.CustomField<
         'plugin::ckeditor5.CKEditor',
@@ -3134,6 +3150,7 @@ declare module '@strapi/strapi' {
       'plp.collection-title': PlpCollectionTitle;
       'plp.dark-chocolate-product-listing': PlpDarkChocolateProductListing;
       'plp.flavour-ingredient-items': PlpFlavourIngredientItems;
+      'plp.flavour-item-title-icon': PlpFlavourItemTitleIcon;
       'plp.flavour-items': PlpFlavourItems;
       'plp.flavour-product-item': PlpFlavourProductItem;
       'plp.floating-cta': PlpFloatingCta;

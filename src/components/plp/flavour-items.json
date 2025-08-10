@@ -9,32 +9,30 @@
     "title": {
       "type": "text"
     },
-    "title_icon": {
-      "type": "component",
-      "repeatable": false,
-      "component": "media.icon"
-    },
     "bg_color": {
       "type": "customField",
-      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
-      "customField": "plugin::color-picker.color"
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "title_icon": {
+      "type": "component",
+      "component": "plp.flavour-item-title-icon",
+      "repeatable": false
     },
     "flavour_product_item": {
-      "displayName": "Flavour Product Item",
       "type": "component",
-      "repeatable": false,
-      "component": "plp.flavour-product-item"
+      "component": "plp.flavour-product-item",
+      "repeatable": false
     },
     "ingredient_items": {
-      "displayName": "Flavour Ingredient Items",
       "type": "component",
-      "repeatable": true,
-      "component": "plp.flavour-ingredient-items"
+      "component": "plp.flavour-ingredient-items",
+      "repeatable": true
     },
     "button": {
       "type": "component",
-      "repeatable": false,
-      "component": "elements.button"
+      "component": "elements.button",
+      "repeatable": false
     }
   }
 }
