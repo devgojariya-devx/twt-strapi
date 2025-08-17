@@ -187,6 +187,16 @@
       "component": "reviews.real-people-reviews",
       "repeatable": false
     },
+    "what_more": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "pdp.what-more",
+      "repeatable": false
+    },
     "cross_selling_products": {
       "type": "relation",
       "relation": "oneToMany",

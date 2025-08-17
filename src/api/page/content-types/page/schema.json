@@ -20,13 +20,7 @@
     "page_type": {
       "type": "enumeration",
       "required": true,
-      "enum": [
-        "PAGE",
-        "INDEX",
-        "CATEGORY",
-        "PRODUCT",
-        "MARKET [Without Header-Footer]"
-      ]
+      "enum": ["PAGE", "INDEX", "CATEGORY", "PRODUCT", "MARKET [Without Header-Footer]"]
     },
     "blocks": {
       "type": "dynamiczone",
@@ -94,15 +88,19 @@
         "pdp-templates.product-details-extra-template",
         "pdp-templates.quickly-added-template",
         "pdp-templates.review-template",
+        "pdp-templates.sachet-banner-template",
         "pdp-templates.whats-inside-template",
         "pdp-templates.why-section-template",
         "pdp-templates.yummy-template",
+        "pdp.what-more",
+        "plp.atc-sticky-footer-cta",
         "plp.badaam-just-ingredients",
         "plp.badaam-product-listing",
         "plp.borderless-product-listing",
         "plp.breadcrumb",
         "plp.collection-title",
         "plp.dark-chocolate-product-listing",
+        "plp.floating-cta",
         "plp.hashtag-comment",
         "plp.indulgent-flavours",
         "plp.just-ingredients",
@@ -145,10 +143,7 @@
         "reviews.real-people-reviews",
         "reviews.startup-fam",
         "reviews.stop-the-press",
-        "surprise-qr.form",
-        "plp.floating-cta",
-        "plp.atc-sticky-footer-cta",
-        "pdp-templates.sachet-banner-template"
+        "surprise-qr.form"
       ]
     },
     "categories": {

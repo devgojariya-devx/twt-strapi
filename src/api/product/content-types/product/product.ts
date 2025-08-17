@@ -16,6 +16,7 @@ import { CleanPlantProtein } from '../../../../components/pdp/interfaces/CleanPl
 import { PlantProteinYummySection } from '../../../../components/plp/interfaces/PlantProteinYummySection';
 import { SachetBanner } from '../../../../components/pdp/interfaces/SachetBanner';
 import { RealPeopleReviews } from '../../../../components/reviews/interfaces/RealPeopleReviews';
+import { WhatMore } from '../../../../components/pdp/interfaces/WhatMore';
 import { ProductVariant_Plain } from '../../../product-variant/content-types/product-variant/product-variant';
 import { WhatsInside_Plain } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_Plain } from '../../../../components/pdp/interfaces/NutritionalFacts';
@@ -32,6 +33,7 @@ import { CleanPlantProtein_Plain } from '../../../../components/pdp/interfaces/C
 import { PlantProteinYummySection_Plain } from '../../../../components/plp/interfaces/PlantProteinYummySection';
 import { SachetBanner_Plain } from '../../../../components/pdp/interfaces/SachetBanner';
 import { RealPeopleReviews_Plain } from '../../../../components/reviews/interfaces/RealPeopleReviews';
+import { WhatMore_Plain } from '../../../../components/pdp/interfaces/WhatMore';
 import { WhatsInside_NoRelations } from '../../../../components/pdp/interfaces/WhatsInside';
 import { NutritionalFacts_NoRelations } from '../../../../components/pdp/interfaces/NutritionalFacts';
 import { WhySection_NoRelations } from '../../../../components/pdp/interfaces/WhySection';
@@ -45,6 +47,7 @@ import { CleanPlantProtein_NoRelations } from '../../../../components/pdp/interf
 import { PlantProteinYummySection_NoRelations } from '../../../../components/plp/interfaces/PlantProteinYummySection';
 import { SachetBanner_NoRelations } from '../../../../components/pdp/interfaces/SachetBanner';
 import { RealPeopleReviews_NoRelations } from '../../../../components/reviews/interfaces/RealPeopleReviews';
+import { WhatMore_NoRelations } from '../../../../components/pdp/interfaces/WhatMore';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export interface Product {
@@ -81,6 +84,7 @@ export interface Product {
   product_unit_text?: string;
   sachet_banner?: SachetBanner;
   real_people_real_reviews?: RealPeopleReviews;
+  what_more?: WhatMore;
   cross_selling_products: { data: Product[] };
   quickly_added_products: { data: Product[] };
   breadcrumb?: any;
@@ -121,6 +125,7 @@ export interface Product_Plain {
   product_unit_text?: string;
   sachet_banner?: SachetBanner_Plain;
   real_people_real_reviews?: RealPeopleReviews_Plain;
+  what_more?: WhatMore_Plain;
   cross_selling_products: Product_Plain[];
   quickly_added_products: Product_Plain[];
   breadcrumb?: any;
@@ -162,6 +167,7 @@ export interface Product_NoRelations {
   product_unit_text?: string;
   sachet_banner?: SachetBanner_NoRelations;
   real_people_real_reviews?: RealPeopleReviews_NoRelations;
+  what_more?: WhatMore_NoRelations;
   cross_selling_products: number[];
   quickly_added_products: number[];
   breadcrumb?: any;
@@ -203,6 +209,7 @@ export interface Product_AdminPanelLifeCycle {
   product_unit_text?: string;
   sachet_banner?: SachetBanner_Plain;
   real_people_real_reviews?: RealPeopleReviews_Plain;
+  what_more?: WhatMore_Plain;
   cross_selling_products: AdminPanelRelationPropertyModification<Product_Plain>;
   quickly_added_products: AdminPanelRelationPropertyModification<Product_Plain>;
   breadcrumb?: any;

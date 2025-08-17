@@ -1630,6 +1630,18 @@ export interface PdpSachetBanner extends Struct.ComponentSchema {
   };
 }
 
+export interface PdpWhatMore extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_what_mores';
+  info: {
+    displayName: 'What More';
+  };
+  attributes: {
+    collection_id: Schema.Attribute.String;
+    subtitle: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface PdpWhatsInside extends Struct.ComponentSchema {
   collectionName: 'components_pdp_whats_insides';
   info: {
@@ -3139,6 +3151,7 @@ declare module '@strapi/strapi' {
       'pdp.product-additional-description': PdpProductAdditionalDescription;
       'pdp.product-details-extra': PdpProductDetailsExtra;
       'pdp.sachet-banner': PdpSachetBanner;
+      'pdp.what-more': PdpWhatMore;
       'pdp.whats-inside': PdpWhatsInside;
       'pdp.whats-inside-details': PdpWhatsInsideDetails;
       'pdp.why-section': PdpWhySection;

@@ -736,15 +736,19 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'pdp-templates.product-details-extra-template',
         'pdp-templates.quickly-added-template',
         'pdp-templates.review-template',
+        'pdp-templates.sachet-banner-template',
         'pdp-templates.whats-inside-template',
         'pdp-templates.why-section-template',
         'pdp-templates.yummy-template',
+        'pdp.what-more',
+        'plp.atc-sticky-footer-cta',
         'plp.badaam-just-ingredients',
         'plp.badaam-product-listing',
         'plp.borderless-product-listing',
         'plp.breadcrumb',
         'plp.collection-title',
         'plp.dark-chocolate-product-listing',
+        'plp.floating-cta',
         'plp.hashtag-comment',
         'plp.indulgent-flavours',
         'plp.just-ingredients',
@@ -788,9 +792,6 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'reviews.startup-fam',
         'reviews.stop-the-press',
         'surprise-qr.form',
-        'plp.floating-cta',
-        'plp.atc-sticky-footer-cta',
-        'pdp-templates.sachet-banner-template',
       ]
     >;
     categories: Schema.Attribute.Relation<
@@ -998,6 +999,12 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'oneToMany',
       'api::product-variant.product-variant'
     >;
+    what_more: Schema.Attribute.Component<'pdp.what-more', false> &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }>;
     whats_inside: Schema.Attribute.Component<'pdp.whats-inside', false>;
     why_section: Schema.Attribute.Component<'pdp.why-section', false>;
     yummy: Schema.Attribute.Component<'plp.plant-protein-yummy-section', false>;

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_pdp_what_mores",
+  "info": {
+    "displayName": "What More"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "collection_id": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
