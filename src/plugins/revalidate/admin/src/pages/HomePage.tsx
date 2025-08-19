@@ -23,9 +23,9 @@ const HomePage = () => {
   const bulkOptions = [
     { value: 'custom', label: '⚙️ Custom Path' },
     { value: 'all', label: '🌐 Whole Website' },
-    // { value: 'categories', label: '🏷️ Category Pages' },
-    // { value: 'products', label: '🛍️ Product Pages' },
-    // { value: 'market', label: '🛍️ Market Pages' },
+    { value: 'categories', label: '🏷️ Category Pages' },
+    { value: 'products', label: '🛍️ Product Pages' },
+    { value: 'market', label: '🏪 Market Pages' },
   ];
 
   useEffect(() => {

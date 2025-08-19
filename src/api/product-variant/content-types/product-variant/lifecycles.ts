@@ -23,15 +23,12 @@ const variantRevalidate = async (handle) => {
 
 module.exports = {
   async afterUpdate(event) {
-    const document = await strapi
-      .documents("api::product-variant.product-variant")
-      .findOne({
-        documentId: event.result.documentId,
-        populate: ["product"],
-        fields: ["sku"],
-      });
-    console.log("afterUpdate event :>> ", document);
-    if (document && document.product && document.product.handle) {
+    const document = await strapi.documents("api::product-variant.product-variant").findOne({
+      documentId: event.result.documentId,
+      populate: ["product"],
+      fields: ["sku"],
+    });
+    if (document?.product?.handle) {
       await variantRevalidate(document.product.handle);
     }
   },
