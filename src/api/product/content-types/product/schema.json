@@ -218,6 +218,15 @@
       "options": {
         "preset": "defaultHtml"
       }
+    },
+    "hide_product": {
+      "type": "boolean",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      },
+      "default": false
     }
   }
 }

@@ -915,6 +915,13 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     >;
     faqs: Schema.Attribute.Component<'faqs.faqs', false>;
     handle: Schema.Attribute.String;
+    hide_product: Schema.Attribute.Boolean &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: false;
+        };
+      }> &
+      Schema.Attribute.DefaultTo<false>;
     key_features: Schema.Attribute.Component<'pdp.key-features', false>;
     locale: Schema.Attribute.String;
     localizations: Schema.Attribute.Relation<

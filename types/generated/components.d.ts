@@ -56,6 +56,7 @@ export interface BannerSingleBanner extends Struct.ComponentSchema {
   };
   attributes: {
     action_link: Schema.Attribute.Text;
+    is_external: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     mobile: Schema.Attribute.Media<'images' | 'files'>;
     mobile_ratio: Schema.Attribute.Relation<
       'oneToOne',

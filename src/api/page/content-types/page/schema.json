@@ -20,7 +20,13 @@
     "page_type": {
       "type": "enumeration",
       "required": true,
-      "enum": ["PAGE", "INDEX", "CATEGORY", "PRODUCT", "MARKET [Without Header-Footer]"]
+      "enum": [
+        "PAGE",
+        "INDEX",
+        "CATEGORY",
+        "PRODUCT",
+        "MARKET [Without Header-Footer]"
+      ]
     },
     "blocks": {
       "type": "dynamiczone",

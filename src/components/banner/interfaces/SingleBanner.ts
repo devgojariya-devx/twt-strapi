@@ -11,6 +11,7 @@ export interface SingleBanner {
   action_link?: string;
   web_ratio?: { data: BannersAspectRatio };
   mobile_ratio?: { data: BannersAspectRatio };
+  is_external?: boolean;
 }
 export interface SingleBanner_Plain {
   web?: Media_Plain;
@@ -18,6 +19,7 @@ export interface SingleBanner_Plain {
   action_link?: string;
   web_ratio?: BannersAspectRatio_Plain;
   mobile_ratio?: BannersAspectRatio_Plain;
+  is_external?: boolean;
 }
 
 export interface SingleBanner_NoRelations {
@@ -26,5 +28,6 @@ export interface SingleBanner_NoRelations {
   action_link?: string;
   web_ratio?: number;
   mobile_ratio?: number;
+  is_external?: boolean;
 }
 

@@ -88,6 +88,7 @@ export interface Product {
   cross_selling_products: { data: Product[] };
   quickly_added_products: { data: Product[] };
   breadcrumb?: any;
+  hide_product?: boolean;
   locale: string;
   localizations?: { data: Product[] };
 }
@@ -129,6 +130,7 @@ export interface Product_Plain {
   cross_selling_products: Product_Plain[];
   quickly_added_products: Product_Plain[];
   breadcrumb?: any;
+  hide_product?: boolean;
   locale: string;
   localizations?: Product_Plain[];
 }
@@ -171,6 +173,7 @@ export interface Product_NoRelations {
   cross_selling_products: number[];
   quickly_added_products: number[];
   breadcrumb?: any;
+  hide_product?: boolean;
   locale: string;
   localizations?: Product[];
 }
@@ -213,6 +216,7 @@ export interface Product_AdminPanelLifeCycle {
   cross_selling_products: AdminPanelRelationPropertyModification<Product_Plain>;
   quickly_added_products: AdminPanelRelationPropertyModification<Product_Plain>;
   breadcrumb?: any;
+  hide_product?: boolean;
   locale: string;
   localizations?: Product[];
 }
