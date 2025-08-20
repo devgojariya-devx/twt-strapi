@@ -40,7 +40,7 @@
     "product_detail_extra": {
       "type": "component",
       "component": "pdp.product-details-extra",
-      "repeatable": false
+      "repeatable": true
     }
   }
 }

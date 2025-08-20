@@ -845,7 +845,7 @@ export interface ApiProductVariantProductVariant
     product: Schema.Attribute.Relation<'manyToOne', 'api::product.product'>;
     product_detail_extra: Schema.Attribute.Component<
       'pdp.product-details-extra',
-      false
+      true
     >;
     product_weight_info: Schema.Attribute.Text;
     publishedAt: Schema.Attribute.DateTime;
