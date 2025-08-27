@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_pdp_policy_type_cards",
+  "info": {
+    "displayName": "Policy Type Card"
+  },
+  "options": {},
+  "attributes": {
+    "policy_type_title": {
+      "type": "string"
+    },
+    "policy_description": {
+      "type": "string"
+    },
+    "policy_icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

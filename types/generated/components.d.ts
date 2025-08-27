@@ -1583,6 +1583,56 @@ export interface PdpPlantPerfectionShoppableVideos
   };
 }
 
+export interface PdpPolicyInfo extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_policy_infos';
+  info: {
+    displayName: 'Policy Info';
+  };
+  attributes: {
+    return_policy_modal: Schema.Attribute.Component<
+      'pdp.return-policy-modal',
+      false
+    >;
+    return_policy_title: Schema.Attribute.String;
+    shipping_policy_title: Schema.Attribute.String;
+  };
+}
+
+export interface PdpPolicyRule extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_policy_rules';
+  info: {
+    displayName: 'Policy Rule';
+  };
+  attributes: {
+    rule_text: Schema.Attribute.String;
+  };
+}
+
+export interface PdpPolicySection extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_policy_sections';
+  info: {
+    displayName: 'Policy Section';
+  };
+  attributes: {
+    policy_rules: Schema.Attribute.Component<'pdp.policy-rule', true>;
+    section_title: Schema.Attribute.String;
+  };
+}
+
+export interface PdpPolicyTypeCard extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_policy_type_cards';
+  info: {
+    displayName: 'Policy Type Card';
+  };
+  attributes: {
+    policy_description: Schema.Attribute.String;
+    policy_icon: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    policy_type_title: Schema.Attribute.String;
+  };
+}
+
 export interface PdpProductAdditionalDescription
   extends Struct.ComponentSchema {
   collectionName: 'components_pdp_product_additional_descriptions';
@@ -1618,6 +1668,18 @@ export interface PdpProductDetailsExtra extends Struct.ComponentSchema {
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<true>;
     title: Schema.Attribute.String;
+  };
+}
+
+export interface PdpReturnPolicyModal extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_return_policy_modals';
+  info: {
+    displayName: 'Return Policy Modal';
+  };
+  attributes: {
+    modal_title: Schema.Attribute.String;
+    policy_sections: Schema.Attribute.Component<'pdp.policy-section', true>;
+    policy_type_cards: Schema.Attribute.Component<'pdp.policy-type-card', true>;
   };
 }
 
@@ -3149,8 +3211,13 @@ declare module '@strapi/strapi' {
       'pdp.offer': PdpOffer;
       'pdp.plant-perfection-shoppable-video-items': PdpPlantPerfectionShoppableVideoItems;
       'pdp.plant-perfection-shoppable-videos': PdpPlantPerfectionShoppableVideos;
+      'pdp.policy-info': PdpPolicyInfo;
+      'pdp.policy-rule': PdpPolicyRule;
+      'pdp.policy-section': PdpPolicySection;
+      'pdp.policy-type-card': PdpPolicyTypeCard;
       'pdp.product-additional-description': PdpProductAdditionalDescription;
       'pdp.product-details-extra': PdpProductDetailsExtra;
+      'pdp.return-policy-modal': PdpReturnPolicyModal;
       'pdp.sachet-banner': PdpSachetBanner;
       'pdp.what-more': PdpWhatMore;
       'pdp.whats-inside': PdpWhatsInside;

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_pdp_policy_infos",
+  "info": {
+    "displayName": "Policy Info"
+  },
+  "options": {},
+  "attributes": {
+    "shipping_policy_title": {
+      "type": "string"
+    },
+    "return_policy_title": {
+      "type": "string"
+    },
+    "return_policy_modal": {
+      "type": "component",
+      "component": "pdp.return-policy-modal",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

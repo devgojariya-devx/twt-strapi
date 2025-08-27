@@ -1121,6 +1121,7 @@ export interface ApiSystemSettingSystemSetting extends Struct.SingleTypeSchema {
     >;
     note_on_price_for_bundles: Schema.Attribute.Text;
     open_cart_drawer_on_actions: Schema.Attribute.Boolean;
+    policy_info: Schema.Attribute.Component<'pdp.policy-info', false>;
     press_logos: Schema.Attribute.Component<'common.press-logo-marquee', false>;
     publishedAt: Schema.Attribute.DateTime;
     real_people_real_reviews: Schema.Attribute.Component<
