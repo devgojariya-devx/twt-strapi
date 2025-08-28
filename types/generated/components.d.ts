@@ -1342,6 +1342,14 @@ export interface PdpTemplatesPlantPerfectionShoppableVideoTemplate
   attributes: {};
 }
 
+export interface PdpTemplatesPolicyInfoTemplate extends Struct.ComponentSchema {
+  collectionName: 'components_pdp_templates_policy_info_templates';
+  info: {
+    displayName: 'Policy Info Template';
+  };
+  attributes: {};
+}
+
 export interface PdpTemplatesProductAdditionalDescriptionTemplate
   extends Struct.ComponentSchema {
   collectionName: 'components_pdp_templates_product_additional_description_templates';
@@ -3192,6 +3200,7 @@ declare module '@strapi/strapi' {
       'pdp-templates.key-features-template': PdpTemplatesKeyFeaturesTemplate;
       'pdp-templates.nutritional-facts-template': PdpTemplatesNutritionalFactsTemplate;
       'pdp-templates.plant-perfection-shoppable-video-template': PdpTemplatesPlantPerfectionShoppableVideoTemplate;
+      'pdp-templates.policy-info-template': PdpTemplatesPolicyInfoTemplate;
       'pdp-templates.product-additional-description-template': PdpTemplatesProductAdditionalDescriptionTemplate;
       'pdp-templates.product-details-extra-template': PdpTemplatesProductDetailsExtraTemplate;
       'pdp-templates.quickly-added-template': PdpTemplatesQuicklyAddedTemplate;
