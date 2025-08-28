@@ -1604,7 +1604,7 @@ export interface PdpPolicyRule extends Struct.ComponentSchema {
     displayName: 'Policy Rule';
   };
   attributes: {
-    rule_text: Schema.Attribute.String;
+    rule_text: Schema.Attribute.Text;
   };
 }
 
@@ -1625,7 +1625,7 @@ export interface PdpPolicyTypeCard extends Struct.ComponentSchema {
     displayName: 'Policy Type Card';
   };
   attributes: {
-    policy_description: Schema.Attribute.String;
+    policy_description: Schema.Attribute.Text;
     policy_icon: Schema.Attribute.Media<
       'images' | 'files' | 'videos' | 'audios'
     >;

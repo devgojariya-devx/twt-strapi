@@ -9,7 +9,7 @@
       "type": "string"
     },
     "policy_description": {
-      "type": "string"
+      "type": "text"
     },
     "policy_icon": {
       "type": "media",
