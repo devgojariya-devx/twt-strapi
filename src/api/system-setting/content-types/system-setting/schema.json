@@ -64,6 +64,11 @@
       "type": "relation",
       "relation": "oneToMany",
       "target": "api::product.product"
+    },
+    "policy_info": {
+      "type": "component",
+      "component": "pdp.policy-info",
+      "repeatable": false
     }
   }
 }

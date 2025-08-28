@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_pdp_return_policy_modals",
+  "info": {
+    "displayName": "Return Policy Modal"
+  },
+  "options": {},
+  "attributes": {
+    "modal_title": {
+      "type": "string"
+    },
+    "policy_type_cards": {
+      "type": "component",
+      "component": "pdp.policy-type-card",
+      "repeatable": true
+    },
+    "policy_sections": {
+      "type": "component",
+      "component": "pdp.policy-section",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

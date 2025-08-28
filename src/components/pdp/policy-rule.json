@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_pdp_policy_rules",
+  "info": {
+    "displayName": "Policy Rule"
+  },
+  "options": {},
+  "attributes": {
+    "rule_text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
