@@ -2308,6 +2308,16 @@ export interface PlpPlantProteinYummySection extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpPlantVsWheyComparison extends Struct.ComponentSchema {
+  collectionName: 'components_plp_plant_vs_whey_comparisons';
+  info: {
+    displayName: 'Plant Vs Whey Comparison';
+  };
+  attributes: {
+    comparison_image: Schema.Attribute.Component<'media.image', false>;
+  };
+}
+
 export interface PlpProcessImages extends Struct.ComponentSchema {
   collectionName: 'components_plp_process_images';
   info: {
@@ -3261,6 +3271,7 @@ declare module '@strapi/strapi' {
       'plp.plant-protein-video-carousel': PlpPlantProteinVideoCarousel;
       'plp.plant-protein-video-carousel-item': PlpPlantProteinVideoCarouselItem;
       'plp.plant-protein-yummy-section': PlpPlantProteinYummySection;
+      'plp.plant-vs-whey-comparison': PlpPlantVsWheyComparison;
       'plp.process-images': PlpProcessImages;
       'plp.protein-bar-pro-product-listing': PlpProteinBarProProductListing;
       'plp.protein-powder-product-listing': PlpProteinPowderProductListing;

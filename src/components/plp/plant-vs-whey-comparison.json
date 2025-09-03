@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_plp_plant_vs_whey_comparisons",
+  "info": {
+    "displayName": "Plant Vs Whey Comparison"
+  },
+  "options": {},
+  "attributes": {
+    "comparison_image": {
+      "type": "component",
+      "component": "media.image",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}
