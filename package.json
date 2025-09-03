@@ -16,14 +16,15 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
-    "@4very/strapi-plugin-schemas-to-ts": "^2.0.2",
     "@_sh/strapi-plugin-ckeditor": "^6.0.1",
+    "@4very/strapi-plugin-schemas-to-ts": "^2.0.2",
     "@davideddr/strapi-plugin-title-formatter": "^1.0.4",
     "@strapi/plugin-cloud": "5.12.7",
     "@strapi/plugin-color-picker": "^5.13.0",
     "@strapi/plugin-graphql": "^5.13.0",
     "@strapi/plugin-seo": "^2.0.8",
     "@strapi/plugin-users-permissions": "5.12.7",
+    "@strapi/provider-email-nodemailer": "^5.23.1",
     "@strapi/provider-upload-aws-s3": "^5.14.0",
     "@strapi/strapi": "5.17.0",
     "better-sqlite3": "^11.10.0",
