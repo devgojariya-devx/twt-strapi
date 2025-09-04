@@ -63,7 +63,7 @@ export default ({ env }) => ({
       providerOptions: {
         host: env("SMTP_HOST"),
         port: env.int("SMTP_PORT", 587),
-        secure: env.bool("SMTP_SECURE", false),
+        secure: env.bool("SMTP_SECURE", env.int("SMTP_PORT", 587) === 465),
         auth: {
           user: env("SMTP_USER"),
           pass: env("SMTP_PASS"),
@@ -71,6 +71,9 @@ export default ({ env }) => ({
         pool: env.bool("SMTP_POOL", true),
         maxConnections: env.int("SMTP_MAX_CONNECTIONS", 5),
         maxMessages: env.int("SMTP_MAX_MESSAGES", 100),
+        connectionTimeout: env.int("SMTP_CONNECTION_TIMEOUT_MS", 10000),
+        greetingTimeout: env.int("SMTP_GREETING_TIMEOUT_MS", 10000),
+        socketTimeout: env.int("SMTP_SOCKET_TIMEOUT_MS", 60000),
       },
       settings: {
         defaultFrom: env("SMTP_FROM"),
