@@ -62,16 +62,19 @@ export default ({ env }) => ({
       provider: "nodemailer",
       providerOptions: {
         host: env("SMTP_HOST"),
-        port: env("SMTP_PORT"),
-        secure: env.bool("SMTP_SECURE"),
+        port: env.int("SMTP_PORT", 587),
+        secure: env.bool("SMTP_SECURE", false),
         auth: {
           user: env("SMTP_USER"),
           pass: env("SMTP_PASS"),
         },
+        pool: env.bool("SMTP_POOL", true),
+        maxConnections: env.int("SMTP_MAX_CONNECTIONS", 5),
+        maxMessages: env.int("SMTP_MAX_MESSAGES", 100),
       },
       settings: {
         defaultFrom: env("SMTP_FROM"),
-        defaultReplyTo: env("SMTP_FROM"),
+        defaultReplyTo: env("SMTP_REPLY_TO", env("SMTP_FROM")),
       },
     },
   },
