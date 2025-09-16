@@ -2394,6 +2394,14 @@ export interface PlpProteinPowderProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpProteinScratchCard extends Struct.ComponentSchema {
+  collectionName: 'components_plp_protein_scratch_cards';
+  info: {
+    displayName: 'Protein Scratch Card Template';
+  };
+  attributes: {};
+}
+
 export interface PlpProteinTruth extends Struct.ComponentSchema {
   collectionName: 'components_plp_protein_truths';
   info: {
@@ -3311,6 +3319,7 @@ declare module '@strapi/strapi' {
       'plp.process-images': PlpProcessImages;
       'plp.protein-bar-pro-product-listing': PlpProteinBarProProductListing;
       'plp.protein-powder-product-listing': PlpProteinPowderProductListing;
+      'plp.protein-scratch-card': PlpProteinScratchCard;
       'plp.protein-truth': PlpProteinTruth;
       'plp.real-people-real-review-comments': PlpRealPeopleRealReviewComments;
       'plp.reveal-points': PlpRevealPoints;

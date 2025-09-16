@@ -795,6 +795,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.plant-vs-whey-comparison',
         'plp.protein-truth',
         'plp.chemical-warning-banner',
+        'plp.protein-scratch-card',
       ]
     >;
     categories: Schema.Attribute.Relation<
