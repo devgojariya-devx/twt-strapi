@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_plp_reveal_points",
+  "info": {
+    "displayName": "Reveal Points"
+  },
+  "options": {},
+  "attributes": {
+    "point_text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

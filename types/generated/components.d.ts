@@ -57,7 +57,7 @@ export interface BannerSingleBanner extends Struct.ComponentSchema {
   attributes: {
     action_link: Schema.Attribute.Text;
     is_external: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
-    mobile: Schema.Attribute.Media<'images' | 'files'>;
+    mobile: Schema.Attribute.Media<'images' | 'files' | 'videos'>;
     mobile_ratio: Schema.Attribute.Relation<
       'oneToOne',
       'api::banners-aspect-ratio.banners-aspect-ratio'
@@ -1830,6 +1830,16 @@ export interface PlpBreadcrumb extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpChemicalWarningBanner extends Struct.ComponentSchema {
+  collectionName: 'components_plp_chemical_warning_banners';
+  info: {
+    displayName: 'Chemical Warning Banner';
+  };
+  attributes: {
+    warning_image: Schema.Attribute.Component<'media.image', false>;
+  };
+}
+
 export interface PlpCollectionTitle extends Struct.ComponentSchema {
   collectionName: 'components_plp_collection_titles';
   info: {
@@ -2384,6 +2394,21 @@ export interface PlpProteinPowderProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpProteinTruth extends Struct.ComponentSchema {
+  collectionName: 'components_plp_protein_truths';
+  info: {
+    displayName: 'Protein Truth';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    call_to_action_text: Schema.Attribute.String;
+    heading: Schema.Attribute.String;
+    reveal_point: Schema.Attribute.Component<'plp.reveal-points', true>;
+    youtube_url: Schema.Attribute.Text;
+  };
+}
+
 export interface PlpRealPeopleRealReviewComments
   extends Struct.ComponentSchema {
   collectionName: 'components_plp_real_people_real_review_comments';
@@ -2396,6 +2421,16 @@ export interface PlpRealPeopleRealReviewComments
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     comment_items: Schema.Attribute.Component<'plp.review-comment-items', true>;
     title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpRevealPoints extends Struct.ComponentSchema {
+  collectionName: 'components_plp_reveal_points';
+  info: {
+    displayName: 'Reveal Points';
+  };
+  attributes: {
+    point_text: Schema.Attribute.Text;
   };
 }
 
@@ -3238,6 +3273,7 @@ declare module '@strapi/strapi' {
       'plp.badaam-product-listing': PlpBadaamProductListing;
       'plp.borderless-product-listing': PlpBorderlessProductListing;
       'plp.breadcrumb': PlpBreadcrumb;
+      'plp.chemical-warning-banner': PlpChemicalWarningBanner;
       'plp.collection-title': PlpCollectionTitle;
       'plp.dark-chocolate-product-listing': PlpDarkChocolateProductListing;
       'plp.flavour-ingredient-items': PlpFlavourIngredientItems;
@@ -3275,7 +3311,9 @@ declare module '@strapi/strapi' {
       'plp.process-images': PlpProcessImages;
       'plp.protein-bar-pro-product-listing': PlpProteinBarProProductListing;
       'plp.protein-powder-product-listing': PlpProteinPowderProductListing;
+      'plp.protein-truth': PlpProteinTruth;
       'plp.real-people-real-review-comments': PlpRealPeopleRealReviewComments;
+      'plp.reveal-points': PlpRevealPoints;
       'plp.review-comment-items': PlpReviewCommentItems;
       'plp.sachet-banner': PlpSachetBanner;
       'plp.sachet-pack-card': PlpSachetPackCard;

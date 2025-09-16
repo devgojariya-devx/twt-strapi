@@ -150,7 +150,9 @@
         "reviews.startup-fam",
         "reviews.stop-the-press",
         "surprise-qr.form",
-        "plp.plant-vs-whey-comparison"
+        "plp.plant-vs-whey-comparison",
+        "plp.protein-truth",
+        "plp.chemical-warning-banner"
       ]
     },
     "categories": {
