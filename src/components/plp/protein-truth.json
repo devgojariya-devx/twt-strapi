@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_plp_protein_truths",
+  "info": {
+    "displayName": "Protein Truth"
+  },
+  "options": {},
+  "attributes": {
+    "bg_color": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "call_to_action_text": {
+      "type": "string"
+    },
+    "youtube_url": {
+      "type": "text"
+    },
+    "reveal_point": {
+      "type": "component",
+      "component": "plp.reveal-points",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

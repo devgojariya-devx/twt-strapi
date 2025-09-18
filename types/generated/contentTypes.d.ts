@@ -793,6 +793,9 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'reviews.stop-the-press',
         'surprise-qr.form',
         'plp.plant-vs-whey-comparison',
+        'plp.protein-truth',
+        'plp.chemical-warning-banner',
+        'plp.protein-scratch-card',
       ]
     >;
     categories: Schema.Attribute.Relation<

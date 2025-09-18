@@ -22,7 +22,8 @@
       "required": false,
       "allowedTypes": [
         "images",
-        "files"
+        "files",
+        "videos"
       ]
     },
     "action_link": {
