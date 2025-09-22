@@ -15,6 +15,26 @@ export default ({ env }) => ({
       },
     },
   },
+  "strapi-cache": {
+    enabled: env("ENABLE_STRAPI_CACHE", "false") === "true",
+    config: {
+      debug: true, // Enable debug logs
+      // max: 1000, // Maximum number of items in the cache (only for memory cache)
+      ttl: 24 * 1000 * 60 * 60, // Time to live for cache items (1 day)
+      // size: 1024 * 1024 * 1024, // Maximum size of the cache (1 GB) (only for memory cache)
+      allowStale: false, // Allow stale cache items (only for memory cache)
+      cacheableRoutes: [], // Caches routes which start with these paths (if empty array, all '/api' routes are cached)
+      provider: "redis", // Cache provider ('memory' or 'redis')
+      redisConfig: env("REDIS_URL") || {
+        host: env("REDIS_HOST", "localhost"),
+        port: env.int("REDIS_PORT", 6379),
+        username: env("REDIS_USERNAME", "default"),
+        password: env("REDIS_PASSWORD", ""),
+      }, // Redis config takes either a string or an object see https://ioredis.readthedocs.io/en/stable/README for references to what object is available, the object or string is passed directly to ioredis client (if using Redis)
+      cacheHeaders: true, // Plugin also stores response headers in the cache (set to false if you don't want to cache headers)
+      cacheAuthorizedRequests: true,
+    },
+  },
   "schemas-to-ts": {
     enabled: true,
     config: {
