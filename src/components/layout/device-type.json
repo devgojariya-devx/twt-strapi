@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_layout_device_types",
+  "info": {
+    "displayName": "DeviceType"
+  },
+  "options": {},
+  "attributes": {
+    "device_name": {
+      "type": "string"
+    },
+    "download_media": {
+      "type": "component",
+      "component": "banner.single-banner",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}
