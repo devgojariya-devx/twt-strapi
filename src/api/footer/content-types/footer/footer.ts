@@ -4,13 +4,16 @@ import { Media } from '../../../../common/schemas-to-ts/Media';
 import { SocialMedia } from '../../../../components/common/interfaces/SocialMedia';
 import { FooterMenu } from '../../../../components/layout/interfaces/FooterMenu';
 import { FooterPaymentProviders } from '../../../../components/layout/interfaces/FooterPaymentProviders';
+import { FoodSafetyApp } from '../../../../components/layout/interfaces/FoodSafetyApp';
 import { Media_Plain } from '../../../../common/schemas-to-ts/Media';
 import { SocialMedia_Plain } from '../../../../components/common/interfaces/SocialMedia';
 import { FooterMenu_Plain } from '../../../../components/layout/interfaces/FooterMenu';
 import { FooterPaymentProviders_Plain } from '../../../../components/layout/interfaces/FooterPaymentProviders';
+import { FoodSafetyApp_Plain } from '../../../../components/layout/interfaces/FoodSafetyApp';
 import { SocialMedia_NoRelations } from '../../../../components/common/interfaces/SocialMedia';
 import { FooterMenu_NoRelations } from '../../../../components/layout/interfaces/FooterMenu';
 import { FooterPaymentProviders_NoRelations } from '../../../../components/layout/interfaces/FooterPaymentProviders';
+import { FoodSafetyApp_NoRelations } from '../../../../components/layout/interfaces/FoodSafetyApp';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export interface Footer {
@@ -23,6 +26,7 @@ export interface Footer {
   newsletter_icon?: { data: Media };
   footer_links: FooterMenu[];
   payment_providers?: FooterPaymentProviders;
+  food_safety_app?: FoodSafetyApp;
 }
 export interface Footer_Plain {
   documentId: string;
@@ -34,6 +38,7 @@ export interface Footer_Plain {
   newsletter_icon?: Media_Plain;
   footer_links: FooterMenu_Plain[];
   payment_providers?: FooterPaymentProviders_Plain;
+  food_safety_app?: FoodSafetyApp_Plain;
 }
 
 export interface Footer_NoRelations {
@@ -46,6 +51,7 @@ export interface Footer_NoRelations {
   newsletter_icon?: number;
   footer_links: FooterMenu_NoRelations[];
   payment_providers?: FooterPaymentProviders_NoRelations;
+  food_safety_app?: FoodSafetyApp_NoRelations;
 }
 
 export interface Footer_AdminPanelLifeCycle {
@@ -58,4 +64,5 @@ export interface Footer_AdminPanelLifeCycle {
   newsletter_icon?: AdminPanelRelationPropertyModification<Media_Plain>;
   footer_links: FooterMenu_Plain[];
   payment_providers?: FooterPaymentProviders_Plain;
+  food_safety_app?: FoodSafetyApp_Plain;
 }

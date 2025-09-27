@@ -1133,6 +1133,29 @@ export interface KitchenWebHeader extends Struct.ComponentSchema {
   };
 }
 
+export interface LayoutDeviceType extends Struct.ComponentSchema {
+  collectionName: 'components_layout_device_types';
+  info: {
+    displayName: 'DeviceType';
+  };
+  attributes: {
+    device_name: Schema.Attribute.String;
+    download_media: Schema.Attribute.Component<'banner.single-banner', false>;
+  };
+}
+
+export interface LayoutFoodSafetyApp extends Struct.ComponentSchema {
+  collectionName: 'components_layout_food_safety_apps';
+  info: {
+    displayName: 'Food Safety App';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    device_type: Schema.Attribute.Component<'layout.device-type', true>;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface LayoutFooterMenu extends Struct.ComponentSchema {
   collectionName: 'components_layout_footer_menus';
   info: {
@@ -3227,6 +3250,8 @@ declare module '@strapi/strapi' {
       'kitchen.promises': KitchenPromises;
       'kitchen.smoothie-collection': KitchenSmoothieCollection;
       'kitchen.web-header': KitchenWebHeader;
+      'layout.device-type': LayoutDeviceType;
+      'layout.food-safety-app': LayoutFoodSafetyApp;
       'layout.footer-menu': LayoutFooterMenu;
       'layout.footer-payment-providers': LayoutFooterPaymentProviders;
       'media.external-media-embed': MediaExternalMediaEmbed;

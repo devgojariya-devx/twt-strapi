@@ -10,6 +10,7 @@
   "options": {
     "draftAndPublish": true
   },
+  "pluginOptions": {},
   "attributes": {
     "logo": {
       "type": "media",
@@ -26,10 +27,9 @@
       "type": "text"
     },
     "social_media": {
-      "displayName": "social_media",
       "type": "component",
-      "repeatable": true,
-      "component": "common.social-media"
+      "component": "common.social-media",
+      "repeatable": true
     },
     "newsletter_icon": {
       "type": "media",
@@ -44,14 +44,18 @@
     },
     "footer_links": {
       "type": "component",
-      "repeatable": true,
-      "component": "layout.footer-menu"
+      "component": "layout.footer-menu",
+      "repeatable": true
     },
     "payment_providers": {
-      "displayName": "Footer Payment Providers",
       "type": "component",
-      "repeatable": false,
-      "component": "layout.footer-payment-providers"
+      "component": "layout.footer-payment-providers",
+      "repeatable": false
+    },
+    "food_safety_app": {
+      "type": "component",
+      "component": "layout.food-safety-app",
+      "repeatable": false
     }
   }
 }

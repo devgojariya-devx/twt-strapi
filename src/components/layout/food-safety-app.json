@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_layout_food_safety_apps",
+  "info": {
+    "displayName": "Food Safety App"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "device_type": {
+      "type": "component",
+      "component": "layout.device-type",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
