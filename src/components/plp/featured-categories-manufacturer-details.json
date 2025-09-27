@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_plp_featured_categories_manufacturer_details",
+  "info": {
+    "displayName": "Featured Categories Manufacturer Details"
+  },
+  "options": {},
+  "attributes": {
+    "category_title": {
+      "type": "string"
+    },
+    "tab_title": {
+      "type": "string"
+    },
+    "manufacturer_details_card": {
+      "type": "component",
+      "component": "plp.manufacturer-details-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

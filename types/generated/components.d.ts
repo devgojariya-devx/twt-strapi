@@ -1889,6 +1889,22 @@ export interface PlpDarkChocolateProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpFeaturedCategoriesManufacturerDetails
+  extends Struct.ComponentSchema {
+  collectionName: 'components_plp_featured_categories_manufacturer_details';
+  info: {
+    displayName: 'Featured Categories Manufacturer Details';
+  };
+  attributes: {
+    category_title: Schema.Attribute.String;
+    manufacturer_details_card: Schema.Attribute.Component<
+      'plp.manufacturer-details-card',
+      true
+    >;
+    tab_title: Schema.Attribute.String;
+  };
+}
+
 export interface PlpFlavourIngredientItems extends Struct.ComponentSchema {
   collectionName: 'components_plp_flavour_ingredient_items';
   info: {
@@ -2049,6 +2065,39 @@ export interface PlpLoverOfMovement extends Struct.ComponentSchema {
     image: Schema.Attribute.Component<'banner.single-banner', false>;
     subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
+  };
+}
+
+export interface PlpManufacturerDetails extends Struct.ComponentSchema {
+  collectionName: 'components_plp_manufacturer_details';
+  info: {
+    displayName: 'Manufacturer Details';
+  };
+  attributes: {
+    card_details_wrapper_bg: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    card_title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    featured_categories_manufacturer_details: Schema.Attribute.Component<
+      'plp.featured-categories-manufacturer-details',
+      true
+    >;
+    section_bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    tab_heading_bg: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
+export interface PlpManufacturerDetailsCard extends Struct.ComponentSchema {
+  collectionName: 'components_plp_manufacturer_details_cards';
+  info: {
+    displayName: 'Manufacturer Details Card';
+  };
+  attributes: {
+    card_details: Schema.Attribute.Text;
+    card_title: Schema.Attribute.Text;
+    fssai_lic_no: Schema.Attribute.Text;
   };
 }
 
@@ -3309,6 +3358,7 @@ declare module '@strapi/strapi' {
       'plp.chemical-warning-banner': PlpChemicalWarningBanner;
       'plp.collection-title': PlpCollectionTitle;
       'plp.dark-chocolate-product-listing': PlpDarkChocolateProductListing;
+      'plp.featured-categories-manufacturer-details': PlpFeaturedCategoriesManufacturerDetails;
       'plp.flavour-ingredient-items': PlpFlavourIngredientItems;
       'plp.flavour-item-title-icon': PlpFlavourItemTitleIcon;
       'plp.flavour-items': PlpFlavourItems;
@@ -3320,6 +3370,8 @@ declare module '@strapi/strapi' {
       'plp.just-ingredients': PlpJustIngredients;
       'plp.long-description': PlpLongDescription;
       'plp.lover-of-movement': PlpLoverOfMovement;
+      'plp.manufacturer-details': PlpManufacturerDetails;
+      'plp.manufacturer-details-card': PlpManufacturerDetailsCard;
       'plp.milk-chocolate-product-listing': PlpMilkChocolateProductListing;
       'plp.muesli-product-listing': PlpMuesliProductListing;
       'plp.multi-categories': PlpMultiCategories;

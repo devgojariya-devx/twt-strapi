@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_plp_manufacturer_details",
+  "info": {
+    "displayName": "Manufacturer Details"
+  },
+  "options": {},
+  "attributes": {
+    "tab_heading_bg": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "section_bg_color": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "card_details_wrapper_bg": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "card_title_color": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "featured_categories_manufacturer_details": {
+      "type": "component",
+      "component": "plp.featured-categories-manufacturer-details",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

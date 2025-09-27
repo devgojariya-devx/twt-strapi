@@ -153,7 +153,8 @@
         "plp.plant-vs-whey-comparison",
         "plp.protein-truth",
         "plp.chemical-warning-banner",
-        "plp.protein-scratch-card"
+        "plp.protein-scratch-card",
+        "plp.manufacturer-details"
       ]
     },
     "categories": {
