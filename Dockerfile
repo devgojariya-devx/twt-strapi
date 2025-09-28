@@ -4,14 +4,14 @@ FROM node:20-alpine
 # Set working directory
 WORKDIR /app
 
-# Install necessary dependencies
-RUN apk add --no-cache
+# Install build dependencies for native modules
+RUN apk add --no-cache python3 make g++ libc6-compat
 
-# Copy only dependency definitions
-COPY package.json ./
+# Copy dependency definitions
+COPY package.json package-lock.json ./
 
-# Install dependencies
-RUN npm install
+# Install dependencies with memory limits and clean install
+RUN NODE_OPTIONS="--max-old-space-size=4096" npm ci
 
 # Copy rest of the app
 COPY . .
