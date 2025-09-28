@@ -1,11 +1,15 @@
-# Base image
-FROM node:20-alpine
+# Base image - Ubuntu for better native module compatibility
+FROM node:20-slim
 
 # Set working directory
 WORKDIR /app
 
 # Install build dependencies for native modules
-RUN apk add --no-cache python3 make g++ libc6-compat
+RUN apt-get update && apt-get install -y \
+    python3 \
+    make \
+    g++ \
+    && rm -rf /var/lib/apt/lists/*
 
 # Copy dependency definitions
 COPY package.json package-lock.json ./
