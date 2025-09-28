@@ -800,6 +800,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.protein-truth',
         'plp.chemical-warning-banner',
         'plp.protein-scratch-card',
+        'plp.manufacturer-details',
       ]
     >;
     categories: Schema.Attribute.Relation<

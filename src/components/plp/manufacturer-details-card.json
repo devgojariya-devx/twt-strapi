@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_plp_manufacturer_details_cards",
+  "info": {
+    "displayName": "Manufacturer Details Card"
+  },
+  "options": {},
+  "attributes": {
+    "card_title": {
+      "type": "text"
+    },
+    "card_details": {
+      "type": "text"
+    },
+    "fssai_lic_no": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
