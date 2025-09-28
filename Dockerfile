@@ -1,21 +1,17 @@
-# Base image - Ubuntu for better native module compatibility
-FROM node:20-slim
+# Base image
+FROM node:20-alpine
 
 # Set working directory
 WORKDIR /app
 
-# Install build dependencies for native modules
-RUN apt-get update && apt-get install -y \
-    python3 \
-    make \
-    g++ \
-    && rm -rf /var/lib/apt/lists/*
+# Install necessary dependencies
+RUN apk add --no-cache
 
-# Copy dependency definitions
-COPY package.json package-lock.json ./
+# Copy only dependency definitions
+COPY package.json ./
 
-# Install dependencies with memory limits and clean install
-RUN NODE_OPTIONS="--max-old-space-size=4096" npm ci
+# Install dependencies
+RUN npm install
 
 # Copy rest of the app
 COPY . .
