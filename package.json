@@ -5,7 +5,7 @@
   "description": "A Strapi application",
   "scripts": {
     "build": "npm run build:plugin && strapi build",
-    "build:plugin": "cd src/plugins/revalidate && npm run build",
+    "build:plugin": "cd src/plugins/revalidate && npm i && npm run build",
     "console": "strapi console",
     "deploy": "strapi deploy",
     "dev": "npm run build:plugin && strapi develop",
