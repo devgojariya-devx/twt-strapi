@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_homepage_barkhana_tabs",
+  "info": {
+    "displayName": "Barkhana Tabs"
+  },
+  "options": {},
+  "attributes": {
+    "tab_title": {
+      "type": "text"
+    },
+    "barkhana_thumbnail": {
+      "type": "component",
+      "component": "banner.single-banner",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

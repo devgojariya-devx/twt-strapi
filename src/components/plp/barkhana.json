@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_plp_barkhanas",
+  "info": {
+    "displayName": "Barkhana"
+  },
+  "options": {},
+  "attributes": {
+    "long_description": {
+      "type": "text"
+    },
+    "short_description": {
+      "type": "text"
+    },
+    "bg_color": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "barkhana_title": {
+      "type": "text"
+    },
+    "barkhana_description": {
+      "type": "text"
+    },
+    "barkhana_thumbnail": {
+      "type": "component",
+      "component": "banner.single-banner",
+      "repeatable": false
+    },
+    "cta_text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

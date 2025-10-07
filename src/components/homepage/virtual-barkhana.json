@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_homepage_virtual_barkhanas",
+  "info": {
+    "displayName": "Virtual Barkhana"
+  },
+  "options": {},
+  "attributes": {
+    "bg_color": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "sub_heading": {
+      "type": "string"
+    },
+    "cta_text": {
+      "type": "string"
+    },
+    "barkhana_tabs": {
+      "type": "component",
+      "component": "homepage.barkhana-tabs",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

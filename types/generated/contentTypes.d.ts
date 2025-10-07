@@ -801,6 +801,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.chemical-warning-banner',
         'plp.protein-scratch-card',
         'plp.manufacturer-details',
+        'plp.barkhana',
       ]
     >;
     categories: Schema.Attribute.Relation<

@@ -12,20 +12,15 @@
     "short_description": {
       "type": "text"
     },
-    "image": {
-      "type": "component",
-      "repeatable": false,
-      "component": "media.icon"
-    },
-    "button_to_barkhana": {
-      "type": "component",
-      "repeatable": false,
-      "component": "elements.button"
-    },
     "secret_ingredient": {
       "type": "component",
-      "repeatable": false,
-      "component": "homepage.big-food-did-item"
+      "component": "homepage.big-food-did-item",
+      "repeatable": false
+    },
+    "virtual_barkhana": {
+      "type": "component",
+      "component": "homepage.virtual-barkhana",
+      "repeatable": false
     }
   }
 }

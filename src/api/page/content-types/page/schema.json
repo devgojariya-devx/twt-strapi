@@ -154,7 +154,8 @@
         "plp.protein-truth",
         "plp.chemical-warning-banner",
         "plp.protein-scratch-card",
-        "plp.manufacturer-details"
+        "plp.manufacturer-details",
+        "plp.barkhana"
       ]
     },
     "categories": {

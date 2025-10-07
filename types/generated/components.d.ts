@@ -764,6 +764,20 @@ export interface HeaderMenuItems extends Struct.ComponentSchema {
   };
 }
 
+export interface HomepageBarkhanaTabs extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_barkhana_tabs';
+  info: {
+    displayName: 'Barkhana Tabs';
+  };
+  attributes: {
+    barkhana_thumbnail: Schema.Attribute.Component<
+      'banner.single-banner',
+      false
+    >;
+    tab_title: Schema.Attribute.Text;
+  };
+}
+
 export interface HomepageBigFoodDidItem extends Struct.ComponentSchema {
   collectionName: 'components_homepage_big_food_did_items';
   info: {
@@ -861,14 +875,16 @@ export interface HomepageRealFood extends Struct.ComponentSchema {
     displayName: 'Real Food';
   };
   attributes: {
-    button_to_barkhana: Schema.Attribute.Component<'elements.button', false>;
-    image: Schema.Attribute.Component<'media.icon', false>;
     long_description: Schema.Attribute.Text;
     secret_ingredient: Schema.Attribute.Component<
       'homepage.big-food-did-item',
       false
     >;
     short_description: Schema.Attribute.Text;
+    virtual_barkhana: Schema.Attribute.Component<
+      'homepage.virtual-barkhana',
+      false
+    >;
   };
 }
 
@@ -983,6 +999,21 @@ export interface HomepageTrustBuildingFoodItems extends Struct.ComponentSchema {
       Schema.Attribute.Required;
     primary_image: Schema.Attribute.Media<'images'>;
     secondary_image: Schema.Attribute.Media<'images'>;
+  };
+}
+
+export interface HomepageVirtualBarkhana extends Struct.ComponentSchema {
+  collectionName: 'components_homepage_virtual_barkhanas';
+  info: {
+    displayName: 'Virtual Barkhana';
+  };
+  attributes: {
+    barkhana_tabs: Schema.Attribute.Component<'homepage.barkhana-tabs', true>;
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    cta_text: Schema.Attribute.String;
+    heading: Schema.Attribute.String;
+    sub_heading: Schema.Attribute.String;
   };
 }
 
@@ -1823,6 +1854,26 @@ export interface PlpBadaamProductListing extends Struct.ComponentSchema {
     title: Schema.Attribute.Text;
     title_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
+export interface PlpBarkhana extends Struct.ComponentSchema {
+  collectionName: 'components_plp_barkhanas';
+  info: {
+    displayName: 'Barkhana';
+  };
+  attributes: {
+    barkhana_description: Schema.Attribute.Text;
+    barkhana_thumbnail: Schema.Attribute.Component<
+      'banner.single-banner',
+      false
+    >;
+    barkhana_title: Schema.Attribute.Text;
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    cta_text: Schema.Attribute.Text;
+    long_description: Schema.Attribute.Text;
+    short_description: Schema.Attribute.Text;
   };
 }
 
@@ -3275,6 +3326,7 @@ declare module '@strapi/strapi' {
       'header.external-links': HeaderExternalLinks;
       'header.header-menu': HeaderHeaderMenu;
       'header.menu-items': HeaderMenuItems;
+      'homepage.barkhana-tabs': HomepageBarkhanaTabs;
       'homepage.big-food-did-item': HomepageBigFoodDidItem;
       'homepage.fixing-food': HomepageFixingFood;
       'homepage.flawed-video-items': HomepageFlawedVideoItems;
@@ -3289,6 +3341,7 @@ declare module '@strapi/strapi' {
       'homepage.stars-love-us': HomepageStarsLoveUs;
       'homepage.stop-the-press': HomepageStopThePress;
       'homepage.trust-building-food-items': HomepageTrustBuildingFoodItems;
+      'homepage.virtual-barkhana': HomepageVirtualBarkhana;
       'homepage.who-broke-trust': HomepageWhoBrokeTrust;
       'kitchen.delivery': KitchenDelivery;
       'kitchen.experiment': KitchenExperiment;
@@ -3353,6 +3406,7 @@ declare module '@strapi/strapi' {
       'plp.atc-sticky-footer-cta': PlpAtcStickyFooterCta;
       'plp.badaam-just-ingredients': PlpBadaamJustIngredients;
       'plp.badaam-product-listing': PlpBadaamProductListing;
+      'plp.barkhana': PlpBarkhana;
       'plp.borderless-product-listing': PlpBorderlessProductListing;
       'plp.breadcrumb': PlpBreadcrumb;
       'plp.chemical-warning-banner': PlpChemicalWarningBanner;
