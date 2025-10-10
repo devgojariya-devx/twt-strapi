@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_plp_diwali_gift_note_cards",
+  "info": {
+    "displayName": "Diwali Gift Note Card"
+  },
+  "options": {},
+  "attributes": {
+    "bg_color": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "title": {
+      "type": "text"
+    },
+    "title_color": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "festival_message_card": {
+      "type": "component",
+      "component": "media.image",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

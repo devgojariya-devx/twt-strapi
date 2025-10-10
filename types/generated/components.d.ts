@@ -1940,6 +1940,85 @@ export interface PlpDarkChocolateProductListing extends Struct.ComponentSchema {
   };
 }
 
+export interface PlpDiwaliGiftBenefits extends Struct.ComponentSchema {
+  collectionName: 'components_plp_diwali_gift_benefits';
+  info: {
+    displayName: 'Diwali Gift Benefits';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    gift_benefit_card_images: Schema.Attribute.Component<'media.icon', true>;
+    thumb_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    track_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
+export interface PlpDiwaliGiftCollection extends Struct.ComponentSchema {
+  collectionName: 'components_plp_diwali_gift_collections';
+  info: {
+    displayName: 'Diwali Gift Collection';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    festive_hamper_images: Schema.Attribute.Component<'media.icon', true>;
+    subtitle: Schema.Attribute.Text;
+    subtitle_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    thumb_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    track_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
+export interface PlpDiwaliGiftNoteCard extends Struct.ComponentSchema {
+  collectionName: 'components_plp_diwali_gift_note_cards';
+  info: {
+    displayName: 'Diwali Gift Note Card';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    festival_message_card: Schema.Attribute.Component<'media.image', false>;
+    title: Schema.Attribute.Text;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
+export interface PlpDiwaliProductListing extends Struct.ComponentSchema {
+  collectionName: 'components_plp_diwali_product_listings';
+  info: {
+    displayName: 'Diwali Product Listing';
+  };
+  attributes: {
+    bg_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
+    mobile_header_image: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    show_offers: Schema.Attribute.Boolean;
+    thumb_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    title: Schema.Attribute.String;
+    title_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+    track_color: Schema.Attribute.String &
+      Schema.Attribute.CustomField<'plugin::color-picker.color'>;
+  };
+}
+
 export interface PlpFeaturedCategoriesManufacturerDetails
   extends Struct.ComponentSchema {
   collectionName: 'components_plp_featured_categories_manufacturer_details';
@@ -3412,6 +3491,10 @@ declare module '@strapi/strapi' {
       'plp.chemical-warning-banner': PlpChemicalWarningBanner;
       'plp.collection-title': PlpCollectionTitle;
       'plp.dark-chocolate-product-listing': PlpDarkChocolateProductListing;
+      'plp.diwali-gift-benefits': PlpDiwaliGiftBenefits;
+      'plp.diwali-gift-collection': PlpDiwaliGiftCollection;
+      'plp.diwali-gift-note-card': PlpDiwaliGiftNoteCard;
+      'plp.diwali-product-listing': PlpDiwaliProductListing;
       'plp.featured-categories-manufacturer-details': PlpFeaturedCategoriesManufacturerDetails;
       'plp.flavour-ingredient-items': PlpFlavourIngredientItems;
       'plp.flavour-item-title-icon': PlpFlavourItemTitleIcon;

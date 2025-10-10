@@ -802,6 +802,10 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'plp.protein-scratch-card',
         'plp.manufacturer-details',
         'plp.barkhana',
+        'plp.diwali-gift-benefits',
+        'plp.diwali-gift-collection',
+        'plp.diwali-gift-note-card',
+        'plp.diwali-product-listing',
       ]
     >;
     categories: Schema.Attribute.Relation<
