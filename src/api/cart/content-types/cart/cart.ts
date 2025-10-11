@@ -4,13 +4,16 @@ import { Media } from '../../../../common/schemas-to-ts/Media';
 import { SearchUpsellCollections } from '../../../../components/search/interfaces/SearchUpsellCollections';
 import { Button } from '../../../../components/elements/interfaces/Button';
 import { CartAnnouncementBar } from '../../../../components/cart/interfaces/CartAnnouncementBar';
+import { DiscountProgressTracker } from '../../../../components/cart/interfaces/DiscountProgressTracker';
 import { Media_Plain } from '../../../../common/schemas-to-ts/Media';
 import { SearchUpsellCollections_Plain } from '../../../../components/search/interfaces/SearchUpsellCollections';
 import { Button_Plain } from '../../../../components/elements/interfaces/Button';
 import { CartAnnouncementBar_Plain } from '../../../../components/cart/interfaces/CartAnnouncementBar';
+import { DiscountProgressTracker_Plain } from '../../../../components/cart/interfaces/DiscountProgressTracker';
 import { SearchUpsellCollections_NoRelations } from '../../../../components/search/interfaces/SearchUpsellCollections';
 import { Button_NoRelations } from '../../../../components/elements/interfaces/Button';
 import { CartAnnouncementBar_NoRelations } from '../../../../components/cart/interfaces/CartAnnouncementBar';
+import { DiscountProgressTracker_NoRelations } from '../../../../components/cart/interfaces/DiscountProgressTracker';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export interface Cart {
@@ -23,6 +26,8 @@ export interface Cart {
   button?: Button;
   top_announcement_bar?: CartAnnouncementBar;
   bottom_announcement_bar?: CartAnnouncementBar;
+  discount_progress_tracker: DiscountProgressTracker[];
+  show_discount_progress_tracker?: boolean;
 }
 export interface Cart_Plain {
   documentId: string;
@@ -34,6 +39,8 @@ export interface Cart_Plain {
   button?: Button_Plain;
   top_announcement_bar?: CartAnnouncementBar_Plain;
   bottom_announcement_bar?: CartAnnouncementBar_Plain;
+  discount_progress_tracker: DiscountProgressTracker_Plain[];
+  show_discount_progress_tracker?: boolean;
 }
 
 export interface Cart_NoRelations {
@@ -46,6 +53,8 @@ export interface Cart_NoRelations {
   button?: Button_NoRelations;
   top_announcement_bar?: CartAnnouncementBar_NoRelations;
   bottom_announcement_bar?: CartAnnouncementBar_NoRelations;
+  discount_progress_tracker: DiscountProgressTracker_NoRelations[];
+  show_discount_progress_tracker?: boolean;
 }
 
 export interface Cart_AdminPanelLifeCycle {
@@ -58,4 +67,6 @@ export interface Cart_AdminPanelLifeCycle {
   button?: Button_Plain;
   top_announcement_bar?: CartAnnouncementBar_Plain;
   bottom_announcement_bar?: CartAnnouncementBar_Plain;
+  discount_progress_tracker: DiscountProgressTracker_Plain[];
+  show_discount_progress_tracker?: boolean;
 }

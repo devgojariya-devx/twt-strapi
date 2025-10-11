@@ -273,6 +273,16 @@ export interface CartCartAnnouncementBar extends Struct.ComponentSchema {
   };
 }
 
+export interface CartDiscountProgressTracker extends Struct.ComponentSchema {
+  collectionName: 'components_cart_discount_progress_trackers';
+  info: {
+    displayName: 'Discount Progress Tracker';
+  };
+  attributes: {
+    coupon_code: Schema.Attribute.Text;
+  };
+}
+
 export interface CertificatesCertificateItems extends Struct.ComponentSchema {
   collectionName: 'components_certificates_certificate_items';
   info: {
@@ -3367,6 +3377,7 @@ declare module '@strapi/strapi' {
       'career.whole-gang': CareerWholeGang;
       'career.youtube-banner': CareerYoutubeBanner;
       'cart.cart-announcement-bar': CartCartAnnouncementBar;
+      'cart.discount-progress-tracker': CartDiscountProgressTracker;
       'certificates.certificate-items': CertificatesCertificateItems;
       'certificates.certificate-manager': CertificatesCertificateManager;
       'common.announcement-bar': CommonAnnouncementBar;

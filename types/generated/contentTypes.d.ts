@@ -428,11 +428,16 @@ export interface ApiCartCart extends Struct.SingleTypeSchema {
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     description: Schema.Attribute.Text;
+    discount_progress_tracker: Schema.Attribute.Component<
+      'cart.discount-progress-tracker',
+      true
+    >;
     icon: Schema.Attribute.Media<'images'>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::cart.cart'> &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    show_discount_progress_tracker: Schema.Attribute.Boolean;
     title: Schema.Attribute.Text;
     top_announcement_bar: Schema.Attribute.Component<
       'cart.cart-announcement-bar',

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_cart_discount_progress_trackers",
+  "info": {
+    "displayName": "Discount Progress Tracker"
+  },
+  "options": {},
+  "attributes": {
+    "coupon_code": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

@@ -10,6 +10,7 @@
   "options": {
     "draftAndPublish": true
   },
+  "pluginOptions": {},
   "attributes": {
     "title": {
       "type": "text"
@@ -27,25 +28,31 @@
     },
     "upsell_categories": {
       "type": "component",
-      "repeatable": true,
-      "component": "search.search-upsell-collections"
+      "component": "search.search-upsell-collections",
+      "repeatable": true
     },
     "button": {
-      "displayName": "Button",
       "type": "component",
-      "repeatable": false,
-      "component": "elements.button"
+      "component": "elements.button",
+      "repeatable": false
     },
     "top_announcement_bar": {
-      "displayName": "Cart Announcement Bar",
       "type": "component",
-      "repeatable": false,
-      "component": "cart.cart-announcement-bar"
+      "component": "cart.cart-announcement-bar",
+      "repeatable": false
     },
     "bottom_announcement_bar": {
       "type": "component",
-      "repeatable": false,
-      "component": "cart.cart-announcement-bar"
+      "component": "cart.cart-announcement-bar",
+      "repeatable": false
+    },
+    "discount_progress_tracker": {
+      "type": "component",
+      "component": "cart.discount-progress-tracker",
+      "repeatable": true
+    },
+    "show_discount_progress_tracker": {
+      "type": "boolean"
     }
   }
 }
