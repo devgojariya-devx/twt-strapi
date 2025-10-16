@@ -2596,6 +2596,7 @@ export interface PlpProteinPowderProductListing extends Struct.ComponentSchema {
     product_card_width: Schema.Attribute.Enumeration<['FIXED', 'DYNAMIC']> &
       Schema.Attribute.DefaultTo<'FIXED'>;
     show_offers: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
+    show_rating: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
     thumb_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     title: Schema.Attribute.Text;
