@@ -2307,6 +2307,7 @@ export interface PlpMultiCategoryItems extends Struct.ComponentSchema {
       ['VARIANT_BUTTONS', 'VARIANT_DROPDOWN']
     > &
       Schema.Attribute.DefaultTo<'VARIANT_BUTTONS'>;
+    show_rating: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
     subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
   };
