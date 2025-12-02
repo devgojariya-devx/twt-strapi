@@ -8,6 +8,9 @@
     "card_title": {
       "type": "text"
     },
+    "manufacturing_facility_code": {
+      "type": "text"
+    },
     "card_details": {
       "type": "text"
     },

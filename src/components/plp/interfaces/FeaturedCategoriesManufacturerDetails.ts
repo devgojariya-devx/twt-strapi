@@ -7,17 +7,20 @@ import { ManufacturerDetailsCard_NoRelations } from './ManufacturerDetailsCard';
 export interface FeaturedCategoriesManufacturerDetails {
   category_title?: string;
   tab_title?: string;
+  description?: any;
   manufacturer_details_card: ManufacturerDetailsCard[];
 }
 export interface FeaturedCategoriesManufacturerDetails_Plain {
   category_title?: string;
   tab_title?: string;
+  description?: any;
   manufacturer_details_card: ManufacturerDetailsCard_Plain[];
 }
 
 export interface FeaturedCategoriesManufacturerDetails_NoRelations {
   category_title?: string;
   tab_title?: string;
+  description?: any;
   manufacturer_details_card: ManufacturerDetailsCard_NoRelations[];
 }
 

@@ -2037,6 +2037,13 @@ export interface PlpFeaturedCategoriesManufacturerDetails
   };
   attributes: {
     category_title: Schema.Attribute.String;
+    description: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        'plugin::ckeditor5.CKEditor',
+        {
+          preset: 'defaultHtml';
+        }
+      >;
     manufacturer_details_card: Schema.Attribute.Component<
       'plp.manufacturer-details-card',
       true
@@ -2238,6 +2245,7 @@ export interface PlpManufacturerDetailsCard extends Struct.ComponentSchema {
     card_details: Schema.Attribute.Text;
     card_title: Schema.Attribute.Text;
     fssai_lic_no: Schema.Attribute.Text;
+    manufacturing_facility_code: Schema.Attribute.Text;
   };
 }
 

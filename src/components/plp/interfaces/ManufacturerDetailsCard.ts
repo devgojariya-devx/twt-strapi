@@ -2,17 +2,20 @@
 
 export interface ManufacturerDetailsCard {
   card_title?: string;
+  manufacturing_facility_code?: string;
   card_details?: string;
   fssai_lic_no?: string;
 }
 export interface ManufacturerDetailsCard_Plain {
   card_title?: string;
+  manufacturing_facility_code?: string;
   card_details?: string;
   fssai_lic_no?: string;
 }
 
 export interface ManufacturerDetailsCard_NoRelations {
   card_title?: string;
+  manufacturing_facility_code?: string;
   card_details?: string;
   fssai_lic_no?: string;
 }
