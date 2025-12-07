@@ -9,6 +9,7 @@ import { IconTitle } from '../../../../components/elements/interfaces/IconTitle'
 import { KeyValue } from '../../../../components/elements/interfaces/KeyValue';
 import { Product } from '../../../product/content-types/product/product';
 import { PolicyInfo } from '../../../../components/pdp/interfaces/PolicyInfo';
+import { ReviewConfig } from '../../../../components/reviews/interfaces/ReviewConfig';
 import { CertificateManager_Plain } from '../../../../components/certificates/interfaces/CertificateManager';
 import { RealPeopleReviews_Plain } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { Cashback_Plain } from '../../../../components/common/interfaces/Cashback';
@@ -18,6 +19,7 @@ import { IconTitle_Plain } from '../../../../components/elements/interfaces/Icon
 import { KeyValue_Plain } from '../../../../components/elements/interfaces/KeyValue';
 import { Product_Plain } from '../../../product/content-types/product/product';
 import { PolicyInfo_Plain } from '../../../../components/pdp/interfaces/PolicyInfo';
+import { ReviewConfig_Plain } from '../../../../components/reviews/interfaces/ReviewConfig';
 import { CertificateManager_NoRelations } from '../../../../components/certificates/interfaces/CertificateManager';
 import { RealPeopleReviews_NoRelations } from '../../../../components/reviews/interfaces/RealPeopleReviews';
 import { Cashback_NoRelations } from '../../../../components/common/interfaces/Cashback';
@@ -26,6 +28,7 @@ import { PressLogoMarquee_NoRelations } from '../../../../components/common/inte
 import { IconTitle_NoRelations } from '../../../../components/elements/interfaces/IconTitle';
 import { KeyValue_NoRelations } from '../../../../components/elements/interfaces/KeyValue';
 import { PolicyInfo_NoRelations } from '../../../../components/pdp/interfaces/PolicyInfo';
+import { ReviewConfig_NoRelations } from '../../../../components/reviews/interfaces/ReviewConfig';
 import { AdminPanelRelationPropertyModification } from '../../../../common/schemas-to-ts/AdminPanelRelationPropertyModification';
 
 export interface SystemSetting {
@@ -44,6 +47,7 @@ export interface SystemSetting {
   open_cart_drawer_on_actions?: boolean;
   global_related_products: { data: Product[] };
   policy_info?: PolicyInfo;
+  review_config?: ReviewConfig;
 }
 export interface SystemSetting_Plain {
   documentId: string;
@@ -61,6 +65,7 @@ export interface SystemSetting_Plain {
   open_cart_drawer_on_actions?: boolean;
   global_related_products: Product_Plain[];
   policy_info?: PolicyInfo_Plain;
+  review_config?: ReviewConfig_Plain;
 }
 
 export interface SystemSetting_NoRelations {
@@ -79,6 +84,7 @@ export interface SystemSetting_NoRelations {
   open_cart_drawer_on_actions?: boolean;
   global_related_products: number[];
   policy_info?: PolicyInfo_NoRelations;
+  review_config?: ReviewConfig_NoRelations;
 }
 
 export interface SystemSetting_AdminPanelLifeCycle {
@@ -97,4 +103,5 @@ export interface SystemSetting_AdminPanelLifeCycle {
   open_cart_drawer_on_actions?: boolean;
   global_related_products: AdminPanelRelationPropertyModification<Product_Plain>;
   policy_info?: PolicyInfo_Plain;
+  review_config?: ReviewConfig_Plain;
 }
