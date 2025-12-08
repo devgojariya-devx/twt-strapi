@@ -3156,6 +3156,21 @@ export interface ReviewsRealPeopleReviews extends Struct.ComponentSchema {
   };
 }
 
+export interface ReviewsReviewConfig extends Struct.ComponentSchema {
+  collectionName: 'components_reviews_review_configs';
+  info: {
+    displayName: 'Review Configurations';
+  };
+  attributes: {
+    review_popup_image: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    review_promo_code: Schema.Attribute.String;
+    review_promo_popup: Schema.Attribute.Blocks;
+    review_thankyou_popup: Schema.Attribute.Blocks;
+  };
+}
+
 export interface ReviewsStars extends Struct.ComponentSchema {
   collectionName: 'components_reviews_stars';
   info: {
@@ -3590,6 +3605,7 @@ declare module '@strapi/strapi' {
       'reviews.our-community': ReviewsOurCommunity;
       'reviews.press-quote-items': ReviewsPressQuoteItems;
       'reviews.real-people-reviews': ReviewsRealPeopleReviews;
+      'reviews.review-config': ReviewsReviewConfig;
       'reviews.stars': ReviewsStars;
       'reviews.startup-fam': ReviewsStartupFam;
       'reviews.stop-the-press': ReviewsStopThePress;
