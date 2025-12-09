@@ -1147,7 +1147,6 @@ export interface ApiSystemSettingSystemSetting extends Struct.SingleTypeSchema {
       'reviews.real-people-reviews',
       false
     >;
-    review_config: Schema.Attribute.Component<'reviews.review-config', false>;
     same_day_delivery_rules: Schema.Attribute.Component<
       'elements.key-value',
       true

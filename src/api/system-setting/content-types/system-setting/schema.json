@@ -69,11 +69,6 @@
       "type": "component",
       "component": "pdp.policy-info",
       "repeatable": false
-    },
-    "review_config": {
-      "type": "component",
-      "component": "reviews.review-config",
-      "repeatable": false
     }
   }
 }
