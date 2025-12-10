@@ -15,6 +15,13 @@ export default ({ env }) => ({
       },
     },
   },
+  sentry: {
+    enabled: env("SENTRY_ENABLED", "false") === "true",
+    config: {
+      dsn: env("SENTRY_DSN"),
+      sendMetadata: true,
+    },
+  },
   "strapi-cache": {
     enabled: env("ENABLE_STRAPI_CACHE", "false") === "true",
     config: {
