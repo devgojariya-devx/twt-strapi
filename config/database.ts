@@ -25,13 +25,25 @@ export default ({ env }) => {
       },
       pool: {
         min: env.int("DATABASE_POOL_MIN", 2),
-        max: env.int("DATABASE_POOL_MAX", 100),
-        acquireTimeoutMillis: env.int("DATABASE_POOL_ACQUIRE_TIMEOUT_MILLIS", 300000),
-        createTimeoutMillis: env.int("DATABASE_POOL_CREATE_TIMEOUT_MILLIS", 300000),
-        destroyTimeoutMillis: env.int("DATABASE_POOL_DESTROY_TIMEOUT_MILLIS", 300000),
+        max: env.int("DATABASE_POOL_MAX", 10),
+        acquireTimeoutMillis: env.int(
+          "DATABASE_POOL_ACQUIRE_TIMEOUT_MILLIS",
+          300000
+        ),
+        createTimeoutMillis: env.int(
+          "DATABASE_POOL_CREATE_TIMEOUT_MILLIS",
+          300000
+        ),
+        destroyTimeoutMillis: env.int(
+          "DATABASE_POOL_DESTROY_TIMEOUT_MILLIS",
+          300000
+        ),
         idleTimeoutMillis: env.int("DATABASE_POOL_IDLE_TIMEOUT_MILLIS", 30000),
         reapIntervalMillis: env.int("DATABASE_POOL_REAP_INTERVAL_MILLIS", 1000),
-        createRetryIntervalMillis: env.int("DATABASE_POOL_CREATE_RETRY_INTERVAL_MILLIS", 2000),
+        createRetryIntervalMillis: env.int(
+          "DATABASE_POOL_CREATE_RETRY_INTERVAL_MILLIS",
+          2000
+        ),
       },
     },
     postgres: {
@@ -57,13 +69,25 @@ export default ({ env }) => {
       },
       pool: {
         min: env.int("DATABASE_POOL_MIN", 2),
-        max: env.int("DATABASE_POOL_MAX", 100),
-        acquireTimeoutMillis: env.int("DATABASE_POOL_ACQUIRE_TIMEOUT_MILLIS", 300000),
-        createTimeoutMillis: env.int("DATABASE_POOL_CREATE_TIMEOUT_MILLIS", 300000),
-        destroyTimeoutMillis: env.int("DATABASE_POOL_DESTROY_TIMEOUT_MILLIS", 300000),
+        max: env.int("DATABASE_POOL_MAX", 10),
+        acquireTimeoutMillis: env.int(
+          "DATABASE_POOL_ACQUIRE_TIMEOUT_MILLIS",
+          300000
+        ),
+        createTimeoutMillis: env.int(
+          "DATABASE_POOL_CREATE_TIMEOUT_MILLIS",
+          300000
+        ),
+        destroyTimeoutMillis: env.int(
+          "DATABASE_POOL_DESTROY_TIMEOUT_MILLIS",
+          300000
+        ),
         idleTimeoutMillis: env.int("DATABASE_POOL_IDLE_TIMEOUT_MILLIS", 30000),
         reapIntervalMillis: env.int("DATABASE_POOL_REAP_INTERVAL_MILLIS", 1000),
-        createRetryIntervalMillis: env.int("DATABASE_POOL_CREATE_RETRY_INTERVAL_MILLIS", 2000),
+        createRetryIntervalMillis: env.int(
+          "DATABASE_POOL_CREATE_RETRY_INTERVAL_MILLIS",
+          2000
+        ),
       },
     },
     sqlite: {
