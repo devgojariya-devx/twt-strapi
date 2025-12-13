@@ -16,6 +16,9 @@ RUN npm install
 # Copy rest of the app
 COPY . .
 
+# Remove .strapi folder for clean build
+RUN rm -rf .strapi
+
 # Build the admin panel with increased memory limit
 RUN NODE_OPTIONS="--max-old-space-size=4096" npm run build
 
