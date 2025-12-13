@@ -4,8 +4,8 @@ FROM node:20-alpine
 # Set working directory
 WORKDIR /app
 
-# Install necessary dependencies
-RUN apk add --no-cache
+# Install necessary dependencies for native module compilation (better-sqlite3)
+RUN apk add --no-cache python3 make g++ gcc
 
 # Copy only dependency definitions
 COPY package.json ./
