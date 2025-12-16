@@ -1,4 +1,4 @@
-name: Deploy Strapi
+name: Deploy to ECR
 
 on:
   push:
@@ -13,22 +13,89 @@ jobs:
     environment:
       name: ${{ github.ref == 'refs/heads/uat' && 'uat' || 'prod' }}
 
-    env:
-      DEPLOY_ENV: ${{ github.ref == 'refs/heads/uat' && 'uat' || 'prod' }}
+    permissions:
+      id-token: write
+      contents: read
 
+    env:
+      IMAGE_NAME: twt-strapi
+      AWS_REGION: ap-south-1
+      DEPLOY_ENV: ${{ github.ref == 'refs/heads/uat' && 'uat' || 'prod' }}
+      AWS_ACCOUNT_ID: ${{ github.ref == 'refs/heads/uat' && secrets.AWS_ACCOUNT_ID_UAT || secrets.AWS_ACCOUNT_ID_PROD }}
+      AWS_ROLE_ARN: ${{ github.ref == 'refs/heads/uat' && secrets.AWS_ROLE_ARN_UAT || secrets.AWS_ROLE_ARN_PROD }}
+    
     steps:
+      # -----------------------------
+      # Checkout code
+      # -----------------------------
       - name: Checkout code
         uses: actions/checkout@v4
 
+      # -----------------------------
+      # Setup Docker Buildx
+      # -----------------------------
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
-      - name: Set up AWS CLI
+      - name: Get Git SHA
+        id: git_sha
+        run: |
+          echo "GIT_SHA_SHORT=$(git rev-parse --short HEAD)" >> $GITHUB_ENV
+          echo "GIT_SHA_FULL=$(git rev-parse HEAD)" >> $GITHUB_ENV
+
+
+      # -----------------------------
+      # Configure AWS credentials (OIDC)
+      # -----------------------------
+      - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
-          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
-          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-          aws-region: ${{ secrets.AWS_REGION }}
+          role-to-assume: ${{ env.AWS_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
 
-      - name: Deploy using Makefile
-        run: make deploy ENV=${{ env.DEPLOY_ENV }} AWS_REGION=${{ secrets.AWS_REGION }} AWS_ACCOUNT_ID=${{ secrets.AWS_ACCOUNT_ID }}
+      # -----------------------------
+      # Login to Amazon ECR
+      # -----------------------------
+      - name: Login to Amazon ECR
+        run: |
+          aws ecr get-login-password --region $AWS_REGION \
+          | docker login --username AWS --password-stdin \
+            $AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com
+
+      # -----------------------------
+      # Build Docker image
+      # (equivalent to: make build)
+      # -----------------------------
+      - name: Build Docker image
+        run: |
+          docker build \
+            --platform linux/amd64 \
+            -t $IMAGE_NAME:$GIT_SHA_SHORT .
+
+      # -----------------------------
+      # Tag Docker image for ECR
+      # (equivalent to: make tag)
+      # -----------------------------
+      - name: Tag Docker image
+        run: |
+          docker tag \
+            $IMAGE_NAME:$GIT_SHA_SHORT \
+            $AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com/$IMAGE_NAME:$GIT_SHA_SHORT
+
+      # -----------------------------
+      # Push image to ECR
+      # (equivalent to: make push)
+      # -----------------------------
+      - name: Push Docker image to ECR
+        run: |
+          docker push \
+            $AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com/$IMAGE_NAME:$GIT_SHA_SHORT
+
+      # -----------------------------
+      # Done
+      # -----------------------------
+      - name: Deploy complete
+        run: |
+          echo "[INFO] Deploy complete"
+          echo "ENV: $DEPLOY_ENV"
+          echo "IMAGE: $AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com/$IMAGE_NAME:$GIT_SHA_SHORT
