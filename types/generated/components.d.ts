@@ -1897,7 +1897,6 @@ export interface PlpBorderlessProductListing extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
-    show_get_it_for_strip: Schema.Attribute.Boolean;
     title: Schema.Attribute.String;
     title_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
@@ -1945,7 +1944,6 @@ export interface PlpDarkChocolateProductListing extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
-    show_get_it_for_strip: Schema.Attribute.Boolean;
     title: Schema.Attribute.Text;
     title_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
@@ -2317,7 +2315,6 @@ export interface PlpMultiCategoryItems extends Struct.ComponentSchema {
       ['VARIANT_BUTTONS', 'VARIANT_DROPDOWN']
     > &
       Schema.Attribute.DefaultTo<'VARIANT_BUTTONS'>;
-    show_get_it_for_strip: Schema.Attribute.Boolean;
     show_rating: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
     subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
@@ -2355,7 +2352,6 @@ export interface PlpPeanutButterProductListing extends Struct.ComponentSchema {
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     description: Schema.Attribute.Text;
     footer_image: Schema.Attribute.Component<'media.icon', false>;
-    show_get_it_for_strip: Schema.Attribute.Boolean;
     subtitle: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
   };
@@ -2590,7 +2586,6 @@ export interface PlpProteinBarProProductListing extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
-    show_get_it_for_strip: Schema.Attribute.Boolean;
     title: Schema.Attribute.Text;
     title_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
@@ -2609,7 +2604,6 @@ export interface PlpProteinPowderProductListing extends Struct.ComponentSchema {
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
     product_card_width: Schema.Attribute.Enumeration<['FIXED', 'DYNAMIC']> &
       Schema.Attribute.DefaultTo<'FIXED'>;
-    show_get_it_for_strip: Schema.Attribute.Boolean;
     show_offers: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
     show_rating: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
     thumb_color: Schema.Attribute.String &

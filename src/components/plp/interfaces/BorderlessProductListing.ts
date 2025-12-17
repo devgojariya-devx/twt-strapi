@@ -8,14 +8,12 @@ export interface BorderlessProductListing {
   title?: string;
   bg_color?: any;
   title_color?: any;
-  show_get_it_for_strip?: boolean;
 }
 export interface BorderlessProductListing_Plain {
   category?: Category_Plain;
   title?: string;
   bg_color?: any;
   title_color?: any;
-  show_get_it_for_strip?: boolean;
 }
 
 export interface BorderlessProductListing_NoRelations {
@@ -23,6 +21,5 @@ export interface BorderlessProductListing_NoRelations {
   title?: string;
   bg_color?: any;
   title_color?: any;
-  show_get_it_for_strip?: boolean;
 }
 
