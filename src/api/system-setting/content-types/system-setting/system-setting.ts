@@ -48,6 +48,7 @@ export interface SystemSetting {
   global_related_products: { data: Product[] };
   policy_info?: PolicyInfo;
   review_config?: ReviewConfig;
+  show_get_it_for_strip?: boolean;
 }
 export interface SystemSetting_Plain {
   documentId: string;
@@ -66,6 +67,7 @@ export interface SystemSetting_Plain {
   global_related_products: Product_Plain[];
   policy_info?: PolicyInfo_Plain;
   review_config?: ReviewConfig_Plain;
+  show_get_it_for_strip?: boolean;
 }
 
 export interface SystemSetting_NoRelations {
@@ -85,6 +87,7 @@ export interface SystemSetting_NoRelations {
   global_related_products: number[];
   policy_info?: PolicyInfo_NoRelations;
   review_config?: ReviewConfig_NoRelations;
+  show_get_it_for_strip?: boolean;
 }
 
 export interface SystemSetting_AdminPanelLifeCycle {
@@ -104,4 +107,5 @@ export interface SystemSetting_AdminPanelLifeCycle {
   global_related_products: AdminPanelRelationPropertyModification<Product_Plain>;
   policy_info?: PolicyInfo_Plain;
   review_config?: ReviewConfig_Plain;
+  show_get_it_for_strip?: boolean;
 }
