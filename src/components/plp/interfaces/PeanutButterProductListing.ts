@@ -14,7 +14,6 @@ export interface PeanutButterProductListing {
   footer_image?: Icon;
   subtitle?: string;
   description?: string;
-  show_get_it_for_strip?: boolean;
 }
 export interface PeanutButterProductListing_Plain {
   title?: string;
@@ -24,7 +23,6 @@ export interface PeanutButterProductListing_Plain {
   footer_image?: Icon_Plain;
   subtitle?: string;
   description?: string;
-  show_get_it_for_strip?: boolean;
 }
 
 export interface PeanutButterProductListing_NoRelations {
@@ -35,6 +33,5 @@ export interface PeanutButterProductListing_NoRelations {
   footer_image?: Icon_NoRelations;
   subtitle?: string;
   description?: string;
-  show_get_it_for_strip?: boolean;
 }
 

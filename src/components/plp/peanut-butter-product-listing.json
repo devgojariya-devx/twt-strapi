@@ -16,27 +16,24 @@
     },
     "card_upper_bg_color": {
       "type": "customField",
-      "customField": "plugin::color-picker.color",
-      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
     },
     "card_lower_bg_color": {
       "type": "customField",
-      "customField": "plugin::color-picker.color",
-      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
     },
     "footer_image": {
       "type": "component",
-      "component": "media.icon",
-      "repeatable": false
+      "repeatable": false,
+      "component": "media.icon"
     },
     "subtitle": {
       "type": "text"
     },
     "description": {
       "type": "text"
-    },
-    "show_get_it_for_strip": {
-      "type": "boolean"
     }
   }
 }
