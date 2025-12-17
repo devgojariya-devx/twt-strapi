@@ -8,14 +8,12 @@ export interface BadaamProductListing {
   bg_color?: any;
   category?: { data: Category };
   title_color?: any;
-  show_get_it_for_strip?: boolean;
 }
 export interface BadaamProductListing_Plain {
   title?: string;
   bg_color?: any;
   category?: Category_Plain;
   title_color?: any;
-  show_get_it_for_strip?: boolean;
 }
 
 export interface BadaamProductListing_NoRelations {
@@ -23,6 +21,5 @@ export interface BadaamProductListing_NoRelations {
   bg_color?: any;
   category?: number;
   title_color?: any;
-  show_get_it_for_strip?: boolean;
 }
 

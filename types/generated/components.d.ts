@@ -1861,8 +1861,6 @@ export interface PlpBadaamProductListing extends Struct.ComponentSchema {
     bg_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
     category: Schema.Attribute.Relation<'oneToOne', 'api::category.category'>;
-    show_get_it_for_strip: Schema.Attribute.Boolean &
-      Schema.Attribute.DefaultTo<true>;
     title: Schema.Attribute.Text;
     title_color: Schema.Attribute.String &
       Schema.Attribute.CustomField<'plugin::color-picker.color'>;
