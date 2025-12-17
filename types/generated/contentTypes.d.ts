@@ -1152,6 +1152,8 @@ export interface ApiSystemSettingSystemSetting extends Struct.SingleTypeSchema {
       'elements.key-value',
       true
     >;
+    show_get_it_for_strip: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<false>;
     tax_description: Schema.Attribute.Text;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &

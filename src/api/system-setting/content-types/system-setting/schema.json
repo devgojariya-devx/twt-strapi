@@ -74,6 +74,10 @@
       "type": "component",
       "component": "reviews.review-config",
       "repeatable": false
+    },
+    "show_get_it_for_strip": {
+      "type": "boolean",
+      "default": false
     }
   }
 }
