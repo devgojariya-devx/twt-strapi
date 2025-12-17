@@ -43,6 +43,9 @@
     "show_rating": {
       "type": "boolean",
       "default": true
+    },
+    "show_get_it_for_strip": {
+      "type": "boolean"
     }
   }
 }

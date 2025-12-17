@@ -17,6 +17,7 @@ export interface ProteinPowderProductListing {
   product_card_width?: ProductCardWidthEnum;
   show_offers?: boolean;
   show_rating?: boolean;
+  show_get_it_for_strip?: boolean;
 }
 export interface ProteinPowderProductListing_Plain {
   bg_color?: any;
@@ -28,6 +29,7 @@ export interface ProteinPowderProductListing_Plain {
   product_card_width?: ProductCardWidthEnum;
   show_offers?: boolean;
   show_rating?: boolean;
+  show_get_it_for_strip?: boolean;
 }
 
 export interface ProteinPowderProductListing_NoRelations {
@@ -40,5 +42,6 @@ export interface ProteinPowderProductListing_NoRelations {
   product_card_width?: ProductCardWidthEnum;
   show_offers?: boolean;
   show_rating?: boolean;
+  show_get_it_for_strip?: boolean;
 }
 

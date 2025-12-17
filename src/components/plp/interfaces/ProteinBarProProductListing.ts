@@ -8,12 +8,14 @@ export interface ProteinBarProProductListing {
   category?: { data: Category };
   bg_color?: any;
   title_color?: any;
+  show_get_it_for_strip?: boolean;
 }
 export interface ProteinBarProProductListing_Plain {
   title?: string;
   category?: Category_Plain;
   bg_color?: any;
   title_color?: any;
+  show_get_it_for_strip?: boolean;
 }
 
 export interface ProteinBarProProductListing_NoRelations {
@@ -21,5 +23,6 @@ export interface ProteinBarProProductListing_NoRelations {
   category?: number;
   bg_color?: any;
   title_color?: any;
+  show_get_it_for_strip?: boolean;
 }
 

@@ -21,6 +21,7 @@ export interface MultiCategoryItems {
   product?: { data: Product };
   color?: any;
   show_rating?: boolean;
+  show_get_it_for_strip?: boolean;
 }
 export interface MultiCategoryItems_Plain {
   image?: Icon_Plain;
@@ -31,6 +32,7 @@ export interface MultiCategoryItems_Plain {
   product?: Product_Plain;
   color?: any;
   show_rating?: boolean;
+  show_get_it_for_strip?: boolean;
 }
 
 export interface MultiCategoryItems_NoRelations {
@@ -42,5 +44,6 @@ export interface MultiCategoryItems_NoRelations {
   product?: number;
   color?: any;
   show_rating?: boolean;
+  show_get_it_for_strip?: boolean;
 }
 
